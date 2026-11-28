@@ -5,7 +5,7 @@ window.CONFIG_EXAMENES = {
   baterias: [
     {
       id: "Secuencia_01",
-      titulo: "30 verbos irregulares",
+      titulo: "25 verbos irregulares",
       archivo: "Ord_I_Verbos_Irregulares_30.js",
       ruta: "Baterias"
     }
