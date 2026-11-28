@@ -29,11 +29,6 @@ window.CONFIG_EJERCICIOS = {
     { id: 22, elementos: ["Throw", "threw", "thrown"] },
     { id: 23, elementos: ["Wake", "woke", "woken"] },
     { id: 24, elementos: ["Wear", "wore", "worn"] },
-    { id: 25, elementos: ["Write", "wrote", "written"] },
-    { id: 26, elementos: ["Cost", "cost", "cost"] },
-    { id: 27, elementos: ["Cut", "cut", "cut"] },
-    { id: 28, elementos: ["Hurt", "hurt", "hurt"] },
-    { id: 29, elementos: ["Let", "let", "let"] },
-    { id: 30, elementos: ["Put", "put", "put"] }
+    { id: 25, elementos: ["Write", "wrote", "written"] }
   ]
 };
