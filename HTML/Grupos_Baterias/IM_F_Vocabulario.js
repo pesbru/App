@@ -20,6 +20,12 @@ var CONFIG_EXAMENES = {
             titulo: "Adjetivos PEP-8",
             archivo: "IM_F_PEP8_Adjetivos.js", 
             ruta: "Baterias" 
+        },
+        {
+            id: "Cifras_04",
+            titulo: "Adjetivos PEP-8",
+            archivo: "IM_F_Vocabulario_PEP8-Escuela.js", 
+            ruta: "Baterias" 
         }
     ]
 };
