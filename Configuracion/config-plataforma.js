@@ -192,11 +192,6 @@ const MENU_DATA = [
             rutaBase: "Ruta1"
         },
         {
-            titulo: "Vocabulario con imagen - Escuela",
-            url: "HTML/T_Imagenes.html?config=IM_F_Vocabulario_PEP8-Escuela&rutaConfig=Grupos_Baterias", 
-            rutaBase: "Ruta1"
-        },
-        {
             titulo: "Test Texto",
             url: "HTML/Test_Ayuda.html?config=FR_Vocabulario&rutaConfig=Grupos_Baterias", 
             rutaBase: "Ruta1"
