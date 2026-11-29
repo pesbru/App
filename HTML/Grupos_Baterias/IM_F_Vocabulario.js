@@ -23,7 +23,7 @@ var CONFIG_EXAMENES = {
         },
         {
             id: "Cifras_04",
-            titulo: "Adjetivos PEP-8",
+            titulo: "Vocabulario PEP-8 - Escuela",
             archivo: "IM_F_Vocabulario_PEP8-Escuela.js", 
             ruta: "Baterias" 
         }
