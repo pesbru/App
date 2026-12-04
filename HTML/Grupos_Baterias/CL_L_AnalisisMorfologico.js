@@ -55,6 +55,12 @@ var CONFIG_EXAMENES = {
             titulo: "Clasifica las palabras según categoría",
             archivo: "CL_L_Analisis_Morfologico.js", // ¡CORREGIDO! Añadido el .js al final
             ruta: "Baterias" 
+        },
+        {
+            id: "LG_010",
+            titulo: "Clasifica las palabras por sílaba tónica",
+            archivo: "CL_L_Aguda_llana_esdr_sobreesdr.js", // ¡CORREGIDO! Añadido el .js al final
+            ruta: "Baterias" 
         }
 
 
