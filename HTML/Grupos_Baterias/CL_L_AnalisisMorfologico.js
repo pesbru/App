@@ -58,7 +58,7 @@ var CONFIG_EXAMENES = {
         },
         {
             id: "LG_010",
-            titulo: "Clasifica las palabras por sílaba tónica",
+            titulo: "PEP8-Clasifica las palabras por sílaba tónica",
             archivo: "CL_L_Aguda_llana_esdr_sobreesdr.js", // ¡CORREGIDO! Añadido el .js al final
             ruta: "Baterias" 
         }
