@@ -15,6 +15,12 @@ var CONFIG_EXAMENES = {
             titulo: "Identificar cifras: UM-C-D-U-d-c-m",
             archivo: "M_CifrasEnterasDecimales.js", // Este estaba perfecto
             ruta: "Baterias"
+        },
+        {
+            id: "Cifras_03",
+            titulo: "Jerarquía de operaciones: suma,  resta,  multiplicación y división",
+            archivo: "M_CifrasEnterasDecimales.js", // Este estaba perfecto
+            ruta: "Baterias"
         }
     ]
 };
