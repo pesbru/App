@@ -47,7 +47,7 @@ const MENU_DATA = [
             rutaBase: "Ruta1"
         },
         {
-            titulo: "Problemas",
+            titulo: "Operacions y problemas",
             url: "HTML/Test_Ayuda.html?config=M_Problemas&rutaConfig=Grupos_Baterias", 
             rutaBase: "Ruta1"
         },
