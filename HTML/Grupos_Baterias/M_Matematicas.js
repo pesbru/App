@@ -19,7 +19,7 @@ var CONFIG_EXAMENES = {
         {
             id: "Cifras_03",
             titulo: "Jerarquía de operaciones: suma,  resta,  multiplicación y división",
-            archivo: "M_CifrasEnterasDecimales.js", // Este estaba perfecto
+            archivo: "M_Jerarquia_operaciones.js", // Este estaba perfecto
             ruta: "Baterias"
         }
     ]
