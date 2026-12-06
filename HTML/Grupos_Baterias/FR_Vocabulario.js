@@ -38,6 +38,12 @@ var CONFIG_EXAMENES = {
             titulo: "PEP8 - Verbos regulares",
             archivo: "FR_Verbos_Regulares.js", 
             ruta: "Baterias" 
+        },
+        {
+            id: "Cifras_07",
+            titulo: "PEP8 - Verbos",
+            archivo: "FR_Verbos.js", 
+            ruta: "Baterias" 
         }
     ]
 };
