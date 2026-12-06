@@ -32,6 +32,12 @@ var CONFIG_EXAMENES = {
             titulo: "PEP8 - Expresiones con avoir / être",
             archivo: "FR_Expresiones_avoir-etre.js", 
             ruta: "Baterias" 
+        },
+        {
+            id: "Cifras_06",
+            titulo: "PEP8 - Verbos regulares",
+            archivo: "FR_Verbos_Regulares.js", 
+            ruta: "Baterias" 
         }
     ]
 };
