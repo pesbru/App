@@ -9,7 +9,9 @@ var DATOS_BATERIA = [
  { id: 7, enunciado: "¿Cuántos sacramentos hay?", opciones: ["7", "10", "5", "12"], correcta: 0, observaciones: "" },
  { id: 8, enunciado: "¿Cuál de estos es el primer sacramento de la lista?", opciones: ["Bautismo", "Reconciliación", "Confirmación", "Eucaristía"], correcta: 0, observaciones: "" },
  { id: 9, enunciado: "¿Cuál de las siguientes opciones NO es uno de los 7 sacramentos?", opciones: ["Unción de enfermos", "Catequesis", "Orden sacerdotal", "Matrimonio"], correcta: 1, observaciones: "" },
- { id: 10, enunciado: "¿Cuál de las siguientes opciones SÍ es uno de los 7 sacramentos?", opciones: ["Bautizo", "Adviento", "Reconciliación", "Primera Comunión"], correcta: 2, observaciones: "" },
+ 
+ { id: 10, enunciado: "¿Cuál de las siguientes opciones NO es uno de los 7 sacramentos?", opciones: ["Bautizo", "Adviento", "Reconciliación", "Comunión"], correcta: 2, observaciones: "" },
+ 
  { id: 11, enunciado: "¿Cuál de estos sacramentos está relacionado con las personas que están enfermas?", opciones: ["Confirmación", "Unción de enfermos", "Matrimonio", "Orden sacerdotal"], correcta: 1, observaciones: "" },
  { id: 12, enunciado: "¿Cuál de estos grupos contiene únicamente sacramentos?", opciones: ["Orden sacerdotal, Pascua y Confirmación.", "Matrimonio, Navidad y Reconciliación.", "Bautismo, Cuaresma y Pentecostés.", "Bautismo, Confirmación y Eucaristía."], correcta: 3, observaciones: "" },
  { id: 13, enunciado: "Completa la lista de los 7 sacramentos: Bautismo, Confirmación, Eucaristía, Reconciliación, Unción de enfermos, ________ y Matrimonio.", opciones: ["Misa", "Penitencia", "Orden sacerdotal", "Consagración"], correcta: 2, observaciones: "" },
