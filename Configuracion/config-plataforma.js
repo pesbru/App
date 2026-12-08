@@ -219,7 +219,19 @@ const MENU_DATA = [
             rutaBase: "Ruta1"
            }
        ]           
-   },  
+   },
+
+
+  // Religión
+
+   {titulo: "Religión",
+       submenus: [
+           {titulo: "PEP-8: Los Sacramentos",
+            url: "HTML/Test_Ayuda.html?config=REL_PEP8&rutaConfig=Grupos_Baterias", 
+            rutaBase: "Ruta1"
+           }
+       ]           
+   },   
     
     
     
