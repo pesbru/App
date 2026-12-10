@@ -13,6 +13,12 @@ var CONFIG_EXAMENES = {
             titulo: "Conjugación verbos IREEGULARES",
             archivo: "CL_Fr_Verbos_Irregulares.js", // ¡CORREGIDO! Añadido el .js al final
             ruta: "Baterias" 
+        },
+        {
+            id: "Fr_003",
+            titulo: "Verbos Regulares",
+            archivo: "CL_Fr_Verbos_Regulares.js", // ¡CORREGIDO! Añadido el .js al final
+            ruta: "Baterias" 
         }
     ]
 };
