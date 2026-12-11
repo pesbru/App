@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entrenador Lógico Paso a Paso</title>
+  <style>
+    /* =========================================================================
+       BLOQUE 1: ESTILOS GENERALES Y VARIABLES DE DISEÑO
+       ========================================================================= */
+    :root {
+      --bg-app: #f1f5f9;
+      --bg-card: #ffffff;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --success: #16a34a;
+      --success-bg: #dcfce7;
+      --danger: #dc2626;
+      --danger-bg: #fee2e2;
+      --warning: #d97706;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border: #cbd5e1;
+      --radius: 12px;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-app);
+      color: var(--text-main);
+      min-height: 100vh;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .contenedor-principal {
+      width: 100%;
+      max-width: 920px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* =========================================================================
+       BLOQUE 2: CABECERA Y PANEL DE CONFIGURACIÓN
+       ========================================================================= */
+    header {
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: white;
+      padding: 22px 28px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+
+    .badge-asignatura {
+      background: rgba(255, 255, 255, 0.2);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .tarjeta {
+      background: var(--bg-card);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      border: 1px solid #e2e8f0;
+    }
+
+    .grid-controles {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .grupo-control {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .grupo-control label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    select {
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1.5px solid var(--border);
+      font-size: 1rem;
+      background-color: #fff;
+      color: var(--text-main);
+      cursor: pointer;
+      transition: border-color 0.2s;
+    }
+
+    select:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .barra-botones {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 8px;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    button {
+      padding: 10px 18px;
+      border: none;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.1s, background-color 0.2s, opacity 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    button:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primario {
+      background-color: var(--primary);
+      color: white;
+    }
+    .btn-primario:hover { background-color: var(--primary-hover); }
+
+    .btn-secundario {
+      background-color: #e2e8f0;
+      color: var(--text-main);
+    }
+    .btn-secundario:hover { background-color: #cbd5e1; }
+
+    .btn-trofeos {
+      background-color: #fef3c7;
+      color: #92400e;
+      border: 1px solid #f59e0b;
+    }
+    .btn-trofeos:hover { background-color: #fde68a; }
+
+    .btn-peligro {
+      background-color: var(--danger-bg);
+      color: var(--danger);
+      border: 1px solid #fca5a5;
+    }
+    .btn-peligro:hover { background-color: #fecaca; }
+
+    /* =========================================================================
+       BLOQUE 3: ZONA DE EJERCICIO GUIADO PASO A PASO
+       ========================================================================= */
+    .oculto {
+      display: none !important;
+    }
+
+    .cabecera-ejercicio {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid #e2e8f0;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .indicador-progreso {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 1.05rem;
+    }
+
+    .indicador-estadisticas {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .caja-enunciado {
+      background: #eff6ff;
+      border-left: 5px solid var(--primary);
+      padding: 18px 20px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+    }
+
+    .caja-enunciado .etiqueta {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .caja-enunciado .texto-enunciado {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    /* Cadena acumulativa de resultados intermedios */
+    .lista-resultados-parciales {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .item-resultado {
+      background: var(--success-bg);
+      border-left: 4px solid var(--success);
+      padding: 10px 16px;
+      border-radius: 6px;
+      color: #14532d;
+      font-weight: 600;
+      font-size: 1.05rem;
+      animation: aparecer 0.25s ease-out;
+    }
+
+    @keyframes aparecer {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .caja-pregunta-actual {
+      background: #f8fafc;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .titulo-pregunta {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      color: var(--text-main);
+    }
+
+    .grid-opciones {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .btn-opcion {
+      width: 100%;
+      text-align: left;
+      justify-content: flex-start;
+      background: #ffffff;
+      border: 2px solid #cbd5e1;
+      padding: 14px 16px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--text-main);
+      transition: all 0.15s;
+    }
+
+    .btn-opcion:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: #eff6ff;
+    }
+
+    .btn-opcion.opcion-error {
+      border-color: var(--danger);
+      background: var(--danger-bg);
+      color: #7f1d1d;
+    }
+
+    .btn-opcion.opcion-acierto {
+      border-color: var(--success);
+      background: var(--success-bg);
+      color: #14532d;
+      font-weight: 700;
+    }
+
+    .letra-opcion {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #e2e8f0;
+      font-weight: 700;
+      font-size: 0.9rem;
+      flex-shrink: 0;
+      margin-right: 8px;
+    }
+
+    /* Ayuda en rojo mostrada debajo al fallar */
+    .caja-ayuda-error {
+      margin-top: 14px;
+      padding: 12px 16px;
+      background: #fef2f2;
+      border: 1.5px solid #f87171;
+      border-radius: 8px;
+      color: #dc2626;
+      font-weight: 700;
+      font-size: 0.98rem;
+    }
+
+    .pie-ejercicio {
+      margin-top: 18px;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    /* =========================================================================
+       BLOQUE 4: RESUMEN FINAL, HISTORIAL Y SALA DE TROFEOS
+       ========================================================================= */
+    .resumen-final {
+      text-align: center;
+      padding: 20px 10px;
+    }
+
+    .nota-grande {
+      font-size: 3rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin: 12px 0;
+    }
+
+    .tabla-historial {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 14px;
+      font-size: 0.95rem;
+    }
+
+    .tabla-historial th,
+    .tabla-historial td {
+      padding: 10px 12px;
+      text-align: left;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .tabla-historial th {
+      background: #f8fafc;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .btn-papelera {
+      background: transparent;
+      color: var(--danger);
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 1.1rem;
+    }
+    .btn-papelera:hover {
+      background: var(--danger-bg);
+    }
+
+    .grid-trofeos {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .tarjeta-trofeo {
+      background: linear-gradient(145deg, #fffbeb, #fef3c7);
+      border: 2px solid #f59e0b;
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+      box-shadow: 0 3px 10px rgba(245, 158, 11, 0.15);
+    }
+
+    .icono-trofeo {
+      font-size: 2.6rem;
+      margin-bottom: 8px;
+    }
+
+    .titulo-trofeo {
+      font-weight: 700;
+      color: #78350f;
+      margin-bottom: 4px;
+    }
+
+    .fecha-trofeo {
+      font-size: 0.85rem;
+      color: #92400e;
+    }
+
+    .mensaje-alerta {
+      padding: 14px 18px;
+      border-radius: 8px;
+      background: #fef3c7;
+      border: 1px solid #f59e0b;
+      color: #92400e;
+      font-weight: 600;
+    }
+
+    /* =========================================================================
+       BLOQUE 5: OVERLAY DE FUEGOS ARTIFICIALES (5 SEGUNDOS AL 100% SIN FALLOS)
+       ========================================================================= */
+    #overlay-fuegos {
+      position: fixed;
+      inset: 0;
+      background: #000000;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #canvas-fuegos {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .texto-celebracion {
+      position: relative;
+      z-index: 2;
+      color: #ffffff;
+      text-align: center;
+      pointer-events: none;
+      text-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+      padding: 20px;
+    }
+
+    .texto-celebracion h2 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      color: #fde047;
+    }
+
+    .texto-celebracion p {
+      font-size: 1.3rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="contenedor-principal">
+    <!-- CABECERA -->
+    <header>
+      <div>
+        <h1>Entrenador de Razonamiento Paso a Paso</h1>
+        <small id="subtitulo-grupo">Cargando configuración...</small>
+      </div>
+      <span id="badge-asignatura" class="badge-asignatura">Asignatura</span>
+    </header>
+
+    <!-- PANEL DE CONTROLES PRINCIPALES -->
+    <section class="tarjeta" id="panel-configuracion">
+      <div id="aviso-carga" class="mensaje-alerta oculto"></div>
+
+      <div class="grid-controles">
+        <div class="grupo-control">
+          <label for="select-usuario">Alumno / Usuario</label>
+          <select id="select-usuario"></select>
+        </div>
+
+        <div class="grupo-control">
+          <label for="select-bateria">Batería de Ejercicios</label>
+          <select id="select-bateria"></select>
+        </div>
+
+        <div class="grupo-control">
+          <label for="select-cantidad">Nº de Ejercicios Consecutivos</label>
+          <select id="select-cantidad">
+            <option value="5">5 ejercicios</option>
+            <option value="10">10 ejercicios</option>
+            <option value="15">15 ejercicios</option>
+            <option value="20">20 ejercicios</option>
+            <option value="25">25 ejercicios</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="barra-botones">
+        <button id="btn-comenzar" class="btn-primario">▶ Comenzar</button>
+        <button id="btn-historial" class="btn-secundario">📋 Mostrar historial</button>
+        <button id="btn-trofeos" class="btn-trofeos">🏆 Ver Sala de Trofeos</button>
+        <button id="btn-borrar-historial" class="btn-peligro">🗑️ Borrar historial del usuario</button>
+      </div>
+    </section>
+
+    <!-- ZONA DE TRABAJO (EJERCICIOS GUIADOS) -->
+    <section class="tarjeta oculto" id="panel-ejercicio">
+      <div class="cabecera-ejercicio">
+        <span class="indicador-progreso" id="texto-progreso">Ejercicio 1 de 5</span>
+        <span class="indicador-estadisticas" id="texto-estadisticas">Pasos acertados: 0 | Fallos: 0</span>
+      </div>
+
+      <!-- Enunciado fijo del ejercicio actual -->
+      <div class="caja-enunciado">
+        <div class="etiqueta">Enunciado del ejercicio</div>
+        <div class="texto-enunciado" id="texto-enunciado"></div>
+      </div>
+
+      <!-- Resultados parciales acumulados tras cada paso superado -->
+      <div class="lista-resultados-parciales" id="contenedor-resultados"></div>
+
+      <!-- Pregunta activa del paso actual -->
+      <div class="caja-pregunta-actual" id="caja-pregunta">
+        <div class="titulo-pregunta" id="texto-pregunta"></div>
+        <div class="grid-opciones" id="contenedor-opciones"></div>
+        <div class="caja-ayuda-error oculto" id="caja-ayuda"></div>
+      </div>
+
+      <!-- Botón para pasar al siguiente ejercicio una vez completados todos los pasos -->
+      <div class="pie-ejercicio oculto" id="pie-siguiente-ejercicio">
+        <button id="btn-siguiente-ejercicio" class="btn-primario">Siguiente ejercicio ➡</button>
+      </div>
+    </section>
+
+    <!-- ZONA DE RESULTADO FINAL DEL LOTE -->
+    <section class="tarjeta oculto" id="panel-resultado-final">
+      <div class="resumen-final">
+        <h2>¡Lote de ejercicios completado!</h2>
+        <p id="resumen-detalle"></p>
+        <div class="nota-grande" id="resumen-nota">10.00 / 10</div>
+        <p id="resumen-mensaje-extra" style="margin-bottom: 20px; font-weight: 600;"></p>
+        <button id="btn-volver-inicio" class="btn-primario">Volver al inicio</button>
+      </div>
+    </section>
+
+    <!-- ZONA DE HISTORIAL DE ACTIVIDAD -->
+    <section class="tarjeta oculto" id="panel-historial">
+      <div class="cabecera-ejercicio">
+        <h2 id="titulo-historial">Historial de actividad</h2>
+        <button class="btn-secundario" onclick="cerrarPanelesSecundarios()">Cerrar</button>
+      </div>
+      <div id="contenido-historial"></div>
+    </section>
+
+    <!-- ZONA DE SALA DE TROFEOS -->
+    <section class="tarjeta oculto" id="panel-trofeos">
+      <div class="cabecera-ejercicio">
+        <h2 id="titulo-trofeos">Sala de Trofeos (100% sin fallos)</h2>
+        <button class="btn-secundario" onclick="cerrarPanelesSecundarios()">Cerrar</button>
+      </div>
+      <div id="contenido-trofeos"></div>
+    </section>
+  </div>
+
+  <!-- OVERLAY DE FUEGOS ARTIFICIALES -->
+  <div id="overlay-fuegos" class="oculto">
+    <canvas id="canvas-fuegos"></canvas>
+    <div class="texto-celebracion">
+      <h2>🎉 ¡ENHORABUENA! 🎉</h2>
+      <p>¡100% de aciertos sin ningún fallo! Has ganado un nuevo trofeo.</p>
+    </div>
+  </div>
+
+  <script>
+    /* =========================================================================
+       BLOQUE 1: CONSTANTES GLOBALES Y ESTADO DE LA APLICACIÓN
+       ========================================================================= */
+    const USUARIOS_FIJOS = ["Miguel", "Papá", "Mamá", "Usuario 1", "Usuario 2"];
+    const CLAVE_BORRADO = "Covadonga";
+    const STORAGE_KEY = "entrenador_logico_historial_v1";
+    const CARPETA_GRUPOS = "Grupos_Baterias";
+
+    // Estado centralizado de la sesión actual
+    const estadoApp = {
+      parametroGrupo: "",
+      configGrupo: null,
+      bateriaActualMeta: null,
+      ejerciciosLote: [],
+      indiceEjercicio: 0,
+      indicePaso: 0,
+      totalPasosLote: 0,
+      pasosSuperados: 0,
+      fallosCometidos: 0,
+      falloEnPasoActual: false
+    };
+
+    /* =========================================================================
+       BLOQUE 2: UTILIDADES DE CARGA DINÁMICA DE SCRIPTS Y PARÁMETROS URL
+       ========================================================================= */
+
+    /**
+     * Obtiene el nombre del archivo de grupo pasado por parámetro en la URL.
+     * Soporta ?grupo=LOG_M_ Operaciones, ?archivo=... o ?LOG_M_ Operaciones
+     */
+    function obtenerParametroGrupo() {
+      const urlParams = new URLSearchParams(window.location.search);
+      if (urlParams.get("grupo")) return urlParams.get("grupo").trim();
+      if (urlParams.get("archivo")) return urlParams.get("archivo").trim();
+
+      // Si se pasa directamente como ?LOG_M_ Operaciones (sin clave=)
+      const rawQuery = decodeURIComponent(window.location.search.replace(/^\?/, "")).trim();
+      if (rawQuery && !rawQuery.includes("=")) {
+        return rawQuery;
+      }
+      return "";
+    }
+
+    /**
+     * Carga dinámicamente un archivo .js local mediante etiqueta <script>
+     */
+    function cargarScriptDinamico(rutaCompleta) {
+      return new Promise((resolve, reject) => {
+        const scriptAnterior = document.querySelector(`script[data-dinamico="${rutaCompleta}"]`);
+        if (scriptAnterior) scriptAnterior.remove();
+
+        const script = document.createElement("script");
+        script.src = rutaCompleta;
+        script.dataset.dinamico = rutaCompleta;
+        script.onload = () => resolve();
+        script.onerror = () => reject(new Error(`No se pudo cargar el archivo: ${rutaCompleta}`));
+        document.head.appendChild(script);
+      });
+    }
+
+    /**
+     * Normaliza el nombre de archivo asegurando extensión .js
+     */
+    function asegurarExtensionJS(nombreArchivo) {
+      return nombreArchivo.toLowerCase().endsWith(".js")
+        ? nombreArchivo
+        : `${nombreArchivo}.js`;
+    }
+
+    /* =========================================================================
+       BLOQUE 3: INICIALIZACIÓN DE INTERFAZ Y DESPLEGABLES
+       ========================================================================= */
+
+    /**
+     * Rellena el selector fijo de los 5 usuarios
+     */
+    function inicializarUsuarios() {
+      const selectUsuario = document.getElementById("select-usuario");
+      selectUsuario.innerHTML = "";
+      USUARIOS_FIJOS.forEach(usuario => {
+        const opt = document.createElement("option");
+        opt.value = usuario;
+        opt.textContent = usuario;
+        selectUsuario.appendChild(opt);
+      });
+    }
+
+    /**
+     * Carga el archivo de grupo indicado en la URL y puebla el desplegable de baterías
+     */
+    async function inicializarGrupoYBaterias() {
+      const aviso = document.getElementById("aviso-carga");
+      const nombreParam = obtenerParametroGrupo();
+      estadoApp.parametroGrupo = nombreParam;
+
+      if (!nombreParam) {
+        mostrarAviso(
+          `No se ha indicado ningún archivo de grupo en la URL. Ejemplo: index.html?grupo=LOG_M_ Operaciones`
+        );
+        document.getElementById("subtitulo-grupo").textContent = "Sin grupo seleccionado";
+        return;
+      }
+
+      const archivoGrupo = asegurarExtensionJS(nombreParam);
+      const rutaGrupo = `${CARPETA_GRUPOS}/${archivoGrupo}`;
+
+      try {
+        await cargarScriptDinamico(rutaGrupo);
+
+        if (!window.CONFIG_EXAMENES || !Array.isArray(window.CONFIG_EXAMENES.baterias)) {
+          throw new Error("El archivo cargado no contiene un objeto window.CONFIG_EXAMENES válido.");
+        }
+
+        estadoApp.configGrupo = window.CONFIG_EXAMENES;
+        document.getElementById("badge-asignatura").textContent =
+          window.CONFIG_EXAMENES.asignatura || "General";
+        document.getElementById("subtitulo-grupo").textContent =
+          `Grupo cargado: ${nombreParam}`;
+
+        const selectBateria = document.getElementById("select-bateria");
+        selectBateria.innerHTML = "";
+
+        window.CONFIG_EXAMENES.baterias.forEach((bat, index) => {
+          const opt = document.createElement("option");
+          opt.value = index;
+          opt.textContent = bat.titulo;
+          selectBateria.appendChild(opt);
+        });
+
+        aviso.classList.add("oculto");
+      } catch (err) {
+        mostrarAviso(`Error al cargar "${rutaGrupo}": ${err.message}`);
+        document.getElementById("subtitulo-grupo").textContent = "Error de carga";
+      }
+    }
+
+    function mostrarAviso(mensaje) {
+      const aviso = document.getElementById("aviso-carga");
+      aviso.textContent = mensaje;
+      aviso.classList.remove("oculto");
+    }
+
+    /* =========================================================================
+       BLOQUE 4: GESTIÓN DE LOTES Y LÓGICA DEL EJERCICIO PASO A PASO
+       ========================================================================= */
+
+    /**
+     * Inicia una sesión de ejercicios cargando el archivo .js de la batería elegida
+     */
+    async function iniciarSesionEjercicios() {
+      if (!estadoApp.configGrupo || !estadoApp.configGrupo.baterias.length) {
+        alert("No hay ninguna batería cargada. Revisa el parámetro de la URL.");
+        return;
+      }
+
+      const idxBateria = parseInt(document.getElementById("select-bateria").value, 10);
+      const cantidadSolicitada = parseInt(document.getElementById("select-cantidad").value, 10);
+      const metaBateria = estadoApp.configGrupo.baterias[idxBateria];
+
+      estadoApp.bateriaActualMeta = metaBateria;
+
+      // Construir ruta relativa (ej: "Baterias/LOG_M_operaciones_combinadas.js")
+      const carpeta = metaBateria.ruta ? metaBateria.ruta.replace(/\/+$/, "") + "/" : "";
+      const archivoBat = asegurarExtensionJS(metaBateria.archivo);
+      const rutaCompletaBateria = `${carpeta}${archivoBat}`;
+
+      try {
+        // Limpiar variable previa antes de cargar nueva batería
+        window.DATOS_BATERIAS = null;
+        await cargarScriptDinamico(rutaCompletaBateria);
+
+        const ejerciciosDisponibles = extraerEjerciciosDeBateria(window.DATOS_BATERIAS, metaBateria.id);
+        if (!ejerciciosDisponibles || ejerciciosDisponibles.length === 0) {
+          throw new Error("La batería no contiene ejercicios válidos.");
+        }
+
+        // Seleccionar aleatoriamente 'cantidadSolicitada' ejercicios sin repetir (hasta el máximo disponible)
+        const barajados = [...ejerciciosDisponibles].sort(() => Math.random() - 0.5);
+        const seleccionados = barajados.slice(0, Math.min(cantidadSolicitada, barajados.length));
+
+        // Inicializar contadores de control
+        estadoApp.ejerciciosLote = seleccionados;
+        estadoApp.indiceEjercicio = 0;
+        estadoApp.indicePaso = 0;
+        estadoApp.pasosSuperados = 0;
+        estadoApp.fallosCometidos = 0;
+        estadoApp.falloEnPasoActual = false;
+        estadoApp.totalPasosLote = seleccionados.reduce((acc, ej) => acc + ej.pasos.length, 0);
+
+        // Cambiar vistas
+        cerrarPanelesSecundarios();
+        document.getElementById("panel-configuracion").classList.add("oculto");
+        document.getElementById("panel-resultado-final").classList.add("oculto");
+        document.getElementById("panel-ejercicio").classList.remove("oculto");
+
+        renderizarEjercicioActual();
+      } catch (err) {
+        alert(`No se pudo iniciar la batería (${rutaCompletaBateria}): ${err.message}`);
+      }
+    }
+
+    /**
+     * Extrae el array de ejercicios soportando tanto { baterias: [...] } como { ejercicios: [...] }
+     */
+    function extraerEjerciciosDeBateria(datosGlobal, idBuscado) {
+      if (!datosGlobal) return [];
+      if (Array.isArray(datosGlobal.baterias)) {
+        const encontrada = datosGlobal.baterias.find(b => b.id === idBuscado) || datosGlobal.baterias[0];
+        return encontrada ? encontrada.ejercicios : [];
+      }
+      if (Array.isArray(datosGlobal.ejercicios)) {
+        return datosGlobal.ejercicios;
+      }
+      return [];
+    }
+
+    /**
+     * Dibuja en pantalla el enunciado actual, los resultados acumulados y el paso activo
+     */
+    function renderizarEjercicioActual() {
+      const ejercicio = estadoApp.ejerciciosLote[estadoApp.indiceEjercicio];
+      const totalEjercicios = estadoApp.ejerciciosLote.length;
+
+      // Actualizar cabecera de progreso
+      document.getElementById("texto-progreso").textContent =
+        `Ejercicio ${estadoApp.indiceEjercicio + 1} de ${totalEjercicios}`;
+      actualizarMarcadorEstadisticas();
+
+      // Mostrar enunciado principal
+      document.getElementById("texto-enunciado").textContent = ejercicio.enunciado;
+
+      // Limpiar resultados parciales anteriores y ocultar botón "Siguiente ejercicio"
+      document.getElementById("contenedor-resultados").innerHTML = "";
+      document.getElementById("pie-siguiente-ejercicio").classList.add("oculto");
+      document.getElementById("caja-pregunta").classList.remove("oculto");
+
+      renderizarPasoActual();
+    }
+
+    /**
+     * Dibuja la pregunta y las 4 opciones del paso actual dentro del ejercicio
+     */
+    function renderizarPasoActual() {
+      const ejercicio = estadoApp.ejerciciosLote[estadoApp.indiceEjercicio];
+      const paso = ejercicio.pasos[estadoApp.indicePaso];
+      estadoApp.falloEnPasoActual = false;
+
+      document.getElementById("texto-pregunta").textContent =
+        `Paso ${estadoApp.indicePaso + 1} de ${ejercicio.pasos.length}: ${paso.pregunta}`;
+
+      const cajaAyuda = document.getElementById("caja-ayuda");
+      cajaAyuda.textContent = "";
+      cajaAyuda.classList.add("oculto");
+
+      const contenedorOpciones = document.getElementById("contenedor-opciones");
+      contenedorOpciones.innerHTML = "";
+
+      const letras = ["A", "B", "C", "D"];
+      paso.opciones.forEach((textoOpcion, idx) => {
+        const btn = document.createElement("button");
+        btn.className = "btn-opcion";
+        btn.innerHTML = `<span class="letra-opcion">${letras[idx] || idx + 1}</span><span>${textoOpcion}</span>`;
+        btn.onclick = () => evaluarRespuestaPaso(idx, btn);
+        contenedorOpciones.appendChild(btn);
+      });
+    }
+
+    /**
+     * Evalúa la respuesta seleccionada por el alumno en el paso activo
+     */
+    function evaluarRespuestaPaso(indiceSeleccionado, botonPulsado) {
+      const ejercicio = estadoApp.ejerciciosLote[estadoApp.indiceEjercicio];
+      const paso = ejercicio.pasos[estadoApp.indicePaso];
+
+      if (indiceSeleccionado === paso.correcta) {
+        // ACIERTO: deshabilitar opciones momentáneamente, añadir resultado y avanzar
+        botonPulsado.classList.add("opcion-acierto");
+        const todosBotones = document.querySelectorAll("#contenedor-opciones .btn-opcion");
+        todosBotones.forEach(b => (b.disabled = true));
+
+        estadoApp.pasosSuperados++;
+        actualizarMarcadorEstadisticas();
+
+        // Añadir el campo "resultado" debajo del enunciado de forma acumulativa
+        if (paso.resultado && paso.resultado.trim() !== "") {
+          const divRes = document.createElement("div");
+          divRes.className = "item-resultado";
+          divRes.textContent = `✔ ${paso.resultado}`;
+          document.getElementById("contenedor-resultados").appendChild(divRes);
+        }
+
+        // Breve pausa visual para que el alumno vea el acierto antes del siguiente paso
+        setTimeout(() => {
+          estadoApp.indicePaso++;
+          if (estadoApp.indicePaso < ejercicio.pasos.length) {
+            renderizarPasoActual();
+          } else {
+            // Ejercicio completo: ocultar caja de preguntas y mostrar botón Siguiente / Finalizar
+            document.getElementById("caja-pregunta").classList.add("oculto");
+            const btnSig = document.getElementById("btn-siguiente-ejercicio");
+            const esUltimo = estadoApp.indiceEjercicio + 1 >= estadoApp.ejerciciosLote.length;
+            btnSig.textContent = esUltimo ? "Finalizar y ver nota 🏁" : "Siguiente ejercicio ➡";
+            document.getElementById("pie-siguiente-ejercicio").classList.remove("oculto");
+          }
+        }, 450);
+      } else {
+        // FALLO: marcar en rojo, bloquear avance y mostrar ayuda en rojo debajo
+        if (!botonPulsado.classList.contains("opcion-error")) {
+          botonPulsado.classList.add("opcion-error");
+          botonPulsado.disabled = true;
+          estadoApp.fallosCometidos++;
+          actualizarMarcadorEstadisticas();
+        }
+
+        const cajaAyuda = document.getElementById("caja-ayuda");
+        const textoAyuda = paso.ayuda && paso.ayuda.trim() !== ""
+          ? paso.ayuda
+          : "Respuesta incorrecta. Revisa el enunciado e inténtalo de nuevo.";
+        cajaAyuda.textContent = `❌ ${textoAyuda}`;
+        cajaAyuda.classList.remove("oculto");
+      }
+    }
+
+    /**
+     * Avanza al siguiente ejercicio del lote o finaliza la sesión
+     */
+    function avanzarSiguienteEjercicio() {
+      estadoApp.indiceEjercicio++;
+      estadoApp.indicePaso = 0;
+
+      if (estadoApp.indiceEjercicio < estadoApp.ejerciciosLote.length) {
+        renderizarEjercicioActual();
+      } else {
+        finalizarLoteYCalificar();
+      }
+    }
+
+    function actualizarMarcadorEstadisticas() {
+      document.getElementById("texto-estadisticas").textContent =
+        `Pasos completados: ${estadoApp.pasosSuperados}/${estadoApp.totalPasosLote} | Fallos: ${estadoApp.fallosCometidos}`;
+    }
+
+    /* =========================================================================
+       BLOQUE 5: CALIFICACIÓN, GUARDADO EN LOCALSTORAGE Y FUEGOS ARTIFICIALES
+       ========================================================================= */
+
+    /**
+     * Calcula la nota sobre 10, guarda en localStorage y lanza fuegos artificiales si 100% sin fallos
+     */
+    function finalizarLoteYCalificar() {
+      document.getElementById("panel-ejercicio").classList.add("oculto");
+      document.getElementById("panel-resultado-final").classList.remove("oculto");
+
+      // Cálculo de nota penalizando los fallos cometidos sobre el total de pasos del lote
+      const totalIntentos = estadoApp.totalPasosLote + estadoApp.fallosCometidos;
+      const porcentajeAcierto = totalIntentos > 0
+        ? (estadoApp.totalPasosLote / totalIntentos) * 100
+        : 0;
+      const notaSobre10 = Math.max(0, (porcentajeAcierto / 10)).toFixed(2);
+      const esPerfecto = estadoApp.fallosCometidos === 0;
+
+      const usuario = document.getElementById("select-usuario").value;
+      const nombreBateria = estadoApp.bateriaActualMeta.titulo;
+      const fechaHora = obtenerFechaHoraFormateada();
+
+      // Guardar registro en localStorage
+      guardarRegistroHistorial({
+        idRegistro: Date.now(),
+        usuario: usuario,
+        fecha: fechaHora,
+        bateria: nombreBateria,
+        nota: notaSobre10,
+        porcentaje: Math.round(porcentajeAcierto),
+        fallos: estadoApp.fallosCometidos,
+        ejercicios: estadoApp.ejerciciosLote.length
+      });
+
+      // Mostrar resumen en pantalla
+      document.getElementById("resumen-detalle").textContent =
+        `Alumno: ${usuario} | Batería: ${nombreBateria} (${estadoApp.ejerciciosLote.length} ejercicios, ${estadoApp.fallosCometidos} fallos)`;
+      document.getElementById("resumen-nota").textContent = `${notaSobre10} / 10`;
+
+      const msgExtra = document.getElementById("resumen-mensaje-extra");
+      if (esPerfecto) {
+        msgExtra.textContent = "🏆 ¡Puntuación perfecta (100% sin fallos)! Trofeo añadido a tu vitrina.";
+        msgExtra.style.color = "#16a34a";
+        lanzarFuegosArtificiales5Segundos();
+      } else {
+        msgExtra.textContent = "Sigue practicando para conseguir el 100% sin fallos y ganar un trofeo.";
+        msgExtra.style.color = "#475569";
+      }
+    }
+
+    function obtenerFechaHoraFormateada() {
+      const ahora = new Date();
+      return ahora.toLocaleString("es-ES", {
+        day: "2-digit",
+        month: "2-digit",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit"
+      });
+    }
+
+    /**
+     * Muestra animación de fuegos artificiales de colores sobre fondo negro durante 5 segundos
+     */
+    function lanzarFuegosArtificiales5Segundos() {
+      const overlay = document.getElementById("overlay-fuegos");
+      const canvas = document.getElementById("canvas-fuegos");
+      const ctx = canvas.getContext("2d");
+
+      overlay.classList.remove("oculto");
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+
+      const particulas = [];
+      const colores = ["#ff3b30", "#ff9500", "#ffcc00", "#34c759", "#00c7be", "#32ade6", "#af52de", "#ff2d55"];
+      let animacionActiva = true;
+
+      function crearExplosion() {
+        const cx = Math.random() * canvas.width * 0.8 + canvas.width * 0.1;
+        const cy = Math.random() * canvas.height * 0.55 + canvas.height * 0.1;
+        const color = colores[Math.floor(Math.random() * colores.length)];
+        const numParticulas = 55;
+
+        for (let i = 0; i < numParticulas; i++) {
+          const angulo = (Math.PI * 2 * i) / numParticulas;
+          const velocidad = Math.random() * 4.5 + 1.5;
+          particulas.push({
+            x: cx,
+            y: cy,
+            vx: Math.cos(angulo) * velocidad,
+            vy: Math.sin(angulo) * velocidad,
+            alpha: 1,
+            color: color,
+            radio: Math.random() * 2.5 + 1.5
+          });
+        }
+      }
+
+      const intervaloExplosiones = setInterval(() => {
+        if (animacionActiva) crearExplosion();
+      }, 420);
+
+      crearExplosion();
+      crearExplosion();
+
+      function animar() {
+        if (!animacionActiva) return;
+        ctx.fillStyle = "rgba(0, 0, 0, 0.18)";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        for (let i = particulas.length - 1; i >= 0; i--) {
+          const p = particulas[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.05; // gravedad suave
+          p.alpha -= 0.015;
+
+          if (p.alpha <= 0) {
+            particulas.splice(i, 1);
+            continue;
+          }
+
+          ctx.save();
+          ctx.globalAlpha = p.alpha;
+          ctx.fillStyle = p.color;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.radio, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        }
+
+        requestAnimationFrame(animar);
+      }
+
+      animar();
+
+      // Detener exactamente a los 5 segundos
+      setTimeout(() => {
+        animacionActiva = false;
+        clearInterval(intervaloExplosiones);
+        overlay.classList.add("oculto");
+      }, 5000);
+    }
+
+    /* =========================================================================
+       BLOQUE 6: GESTIÓN DE HISTORIAL, TROFEOS Y BORRADO CON CLAVE ("Covadonga")
+       ========================================================================= */
+
+    function leerHistorialCompleto() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        return raw ? JSON.parse(raw) : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function guardarHistorialCompleto(lista) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(lista));
+    }
+
+    function guardarRegistroHistorial(registro) {
+      const lista = leerHistorialCompleto();
+      lista.unshift(registro); // Más reciente primero
+      guardarHistorialCompleto(lista);
+    }
+
+    /**
+     * Muestra el historial del usuario seleccionado con botón de papelera por línea
+     */
+    function mostrarHistorialUsuario() {
+      cerrarPanelesSecundarios();
+      const usuario = document.getElementById("select-usuario").value;
+      const historialUsuario = leerHistorialCompleto().filter(item => item.usuario === usuario);
+
+      document.getElementById("titulo-historial").textContent = `Historial de ${usuario}`;
+      const contenedor = document.getElementById("contenido-historial");
+
+      if (historialUsuario.length === 0) {
+        contenedor.innerHTML = `<p style="color: var(--text-muted);">No hay registros guardados para <strong>${usuario}</strong>.</p>`;
+      } else {
+        let html = `
+          <table class="tabla-historial">
+            <thead>
+              <tr>
+                <th>Fecha y hora</th>
+                <th>Batería</th>
+                <th>Ejercicios</th>
+                <th>Nota</th>
+                <th>Acción</th>
+              </tr>
+            </thead>
+            <tbody>
+        `;
+
+        historialUsuario.forEach(reg => {
+          const esCien = Number(reg.fallos) === 0 || Number(reg.porcentaje) === 100;
+          html += `
+            <tr>
+              <td>${reg.fecha}</td>
+              <td>${reg.bateria} ${esCien ? "🏆" : ""}</td>
+              <td>${reg.ejercicios || "-"}</td>
+              <td><strong>${reg.nota} / 10</strong> (${reg.porcentaje}%)</td>
+              <td>
+                <button class="btn-papelera" title="Borrar esta línea" onclick="borrarLineaHistorial(${reg.idRegistro})">🗑️</button>
+              </td>
+            </tr>
+          `;
+        });
+
+        html += `</tbody></table>`;
+        contenedor.innerHTML = html;
+      }
+
+      document.getElementById("panel-historial").classList.remove("oculto");
+    }
+
+    /**
+     * Borra una línea concreta del historial previa validación de la clave "Covadonga"
+     */
+    function borrarLineaHistorial(idRegistro) {
+      const claveIngresada = prompt("Introduce la clave para borrar este registro:");
+      if (claveIngresada === null) return;
+
+      if (claveIngresada !== CLAVE_BORRADO) {
+        alert("Clave incorrecta. No se ha borrado el registro.");
+        return;
+      }
+
+      const listaActualizada = leerHistorialCompleto().filter(item => item.idRegistro !== idRegistro);
+      guardarHistorialCompleto(listaActualizada);
+      mostrarHistorialUsuario();
+    }
+
+    /**
+     * Borra todo el historial del usuario seleccionado previa validación de la clave "Covadonga"
+     */
+    function borrarHistorialCompletoUsuario() {
+      const usuario = document.getElementById("select-usuario").value;
+      const claveIngresada = prompt(`Introduce la clave para borrar TODO el historial de ${usuario}:`);
+      if (claveIngresada === null) return;
+
+      if (claveIngresada !== CLAVE_BORRADO) {
+        alert("Clave incorrecta. No se ha borrado el historial.");
+        return;
+      }
+
+      const listaRestante = leerHistorialCompleto().filter(item => item.usuario !== usuario);
+      guardarHistorialCompleto(listaRestante);
+      alert(`Historial de ${usuario} eliminado correctamente.`);
+
+      if (!document.getElementById("panel-historial").classList.contains("oculto")) {
+        mostrarHistorialUsuario();
+      }
+      if (!document.getElementById("panel-trofeos").classList.contains("oculto")) {
+        mostrarSalaTrofeos();
+      }
+    }
+
+    /**
+     * Lee el historial del usuario y muestra un trofeo por cada batería resuelta al 100% sin fallos
+     */
+    function mostrarSalaTrofeos() {
+      cerrarPanelesSecundarios();
+      const usuario = document.getElementById("select-usuario").value;
+      const historialUsuario = leerHistorialCompleto().filter(item => item.usuario === usuario);
+
+      // Filtrar registros con 100% de aciertos sin fallos
+      const trofeos = historialUsuario.filter(
+        item => Number(item.fallos) === 0 || Number(item.porcentaje) === 100
+      );
+
+      document.getElementById("titulo-trofeos").textContent = `Sala de Trofeos de ${usuario} (${trofeos.length})`;
+      const contenedor = document.getElementById("contenido-trofeos");
+
+      if (trofeos.length === 0) {
+        contenedor.innerHTML = `<p style="color: var(--text-muted);"><strong>${usuario}</strong> aún no tiene trofeos. ¡Completa una batería con el 100% de aciertos sin fallos para conseguir el primero!</p>`;
+      } else {
+        let html = `<div class="grid-trofeos">`;
+        trofeos.forEach(t => {
+          html += `
+            <div class="tarjeta-trofeo">
+              <div class="icono-trofeo">🏆</div>
+              <div class="titulo-trofeo">${t.bateria}</div>
+              <div class="fecha-trofeo">Conseguido el: ${t.fecha}</div>
+            </div>
+          `;
+        });
+        html += `</div>`;
+        contenedor.innerHTML = html;
+      }
+
+      document.getElementById("panel-trofeos").classList.remove("oculto");
+    }
+
+    function cerrarPanelesSecundarios() {
+      document.getElementById("panel-historial").classList.add("oculto");
+      document.getElementById("panel-trofeos").classList.add("oculto");
+    }
+
+    function volverAlInicio() {
+      document.getElementById("panel-resultado-final").classList.add("oculto");
+      document.getElementById("panel-ejercicio").classList.add("oculto");
+      document.getElementById("panel-configuracion").classList.remove("oculto");
+    }
+
+    /* =========================================================================
+       BLOQUE 7: ASIGNACIÓN DE EVENTOS Y ARRANQUE DE LA APLICACIÓN
+       ========================================================================= */
+    document.addEventListener("DOMContentLoaded", () => {
+      inicializarUsuarios();
+      inicializarGrupoYBaterias();
+
+      document.getElementById("btn-comenzar").addEventListener("click", iniciarSesionEjercicios);
+      document.getElementById("btn-siguiente-ejercicio").addEventListener("click", avanzarSiguienteEjercicio);
+      document.getElementById("btn-volver-inicio").addEventListener("click", volverAlInicio);
+      document.getElementById("btn-historial").addEventListener("click", mostrarHistorialUsuario);
+      document.getElementById("btn-trofeos").addEventListener("click", mostrarSalaTrofeos);
+      document.getElementById("btn-borrar-historial").addEventListener("click", borrarHistorialCompletoUsuario);
+
+      // Si cambia el usuario mientras está abierto el historial o los trofeos, actualizar vista automáticamente
+      document.getElementById("select-usuario").addEventListener("change", () => {
+        if (!document.getElementById("panel-historial").classList.contains("oculto")) {
+          mostrarHistorialUsuario();
+        }
+        if (!document.getElementById("panel-trofeos").classList.contains("oculto")) {
+          mostrarSalaTrofeos();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
