@@ -53,7 +53,7 @@ const MENU_DATA = [
         },
         {
             titulo: "Cuestiones lógicas",
-            url: "HTML/Logica.html?config=LOG_M_ Operaciones&rutaConfig=Grupos_Baterias", 
+            url: "HTML/Logica.html?grupo=LOG_M_Operaciones", 
             rutaBase: "Ruta1"
         },
         {
