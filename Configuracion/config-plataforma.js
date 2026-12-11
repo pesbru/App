@@ -53,8 +53,8 @@ const MENU_DATA = [
         },
         {
             titulo: "Cuestiones lógicas",
-            url: "HTML/Logica.html?grupo=LOG_M_Operaciones", 
-            rutaBase: "Ruta1"
+            url: "https://pesbru.github.io/App/HTML/Logica.html?grupo=LOG_M_Operaciones", 
+            rutaBase: ""
         },
         {
             titulo: "Identificar cifras",
