@@ -52,6 +52,11 @@ const MENU_DATA = [
             rutaBase: "Ruta1"
         },
         {
+            titulo: "Cuestiones lógicas",
+            url: "HTML/Logica.html?config=LOG_M_ Operaciones&rutaConfig=Grupos_Baterias", 
+            rutaBase: "Ruta1"
+        },
+        {
             titulo: "Identificar cifras",
             // CORREGIDO: Apunta al ejecutable correcto, le pasa la lista de Mates y le dice dónde está el grupo
             url: "HTML/Test_Ayuda.html?config=M_Matematicas&rutaConfig=Grupos_Baterias", 
