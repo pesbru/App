@@ -1,3571 +1,4364 @@
+// Batería de ejercicios de Operaciones Combinadas (PEP8)
+// Algoritmo estricto de 2 pasos por operación: (1) Selección + (2) Cálculo
 window.DATOS_BATERIAS = {
   "baterias": [
     {
-      "id": "ops_combinadas_01",
-      "titulo": "Operaciones combinadas (Jerarquía paso a paso)",
-      "descripcion": "Resolución guiada de operaciones combinadas con sumas, restas, multiplicaciones, divisiones y paréntesis.",
+      "id": "Secuencia_01",
+      "titulo": "PEP8-Operaciones combinadas",
       "ejercicios": [
         {
           "id": 1,
-          "enunciado": "Calcula 8 x 9 + 14 - 8 x 6",
+          "enunciado": "Calcula 27 + 3 x 2",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "9 + 14",
-                "14 - 8",
-                "8 x 9 únicamente",
-                "Hay dos operaciones con igual preferencia: 8 x 9 y 8 x 6."
+                "La suma: 27 + 3",
+                "De izquierda a derecha siempre",
+                "La multiplicación: 3 x 2",
+                "La resta: 2 - 27"
               ],
-              "correcta": 3,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 8 x 9 y 8 x 6"
+              "correcta": 2,
+              "ayuda": "Recuerda la jerarquía: primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas. Debes empezar por 3 x 2.",
+              "resultado": "Cálculo parcial: 3 x 2 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 3 x 2?",
               "opciones": [
-                "72 y 48",
-                "69 y 51",
-                "76 y 45",
-                "69 y 50"
+                "6",
+                "4",
+                "9",
+                "16"
               ],
               "correcta": 0,
-              "ayuda": "Multiplica 8 x 9 por un lado y 8 x 6 por otro.",
-              "resultado": "72 + 14 - 48"
+              "ayuda": "Calcula con cuidado 3 x 2.",
+              "resultado": "27 + 6"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Aunque tienen igual prioridad, haz primero 72 + 14 (de izquierda a derecha, pues a 14 no le puedes quitar 48).",
-                "14 - 48",
-                "Todas a la vez",
-                "No tiene solución"
+                "La suma: 6 + 3",
+                "No se puede seguir",
+                "Multiplicar por 2",
+                "La suma: 27 + 6"
               ],
-              "correcta": 0,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "86 - 48"
+              "correcta": 3,
+              "ayuda": "Solo queda una operación por realizar: 27 + 6.",
+              "resultado": "Cálculo parcial: 27 + 6 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 27 + 6?",
               "opciones": [
-                "38",
-                "50",
-                "36",
-                "37"
+                "43",
+                "33",
+                "34",
+                "32"
               ],
-              "correcta": 0,
-              "ayuda": "Resta 86 - 48.",
-              "resultado": "8 x 9 + 14 - 8 x 6 = 38"
+              "correcta": 1,
+              "ayuda": "Realiza la operación final: 27 + 6.",
+              "resultado": "27 + 3 x 2 = 33"
             }
           ]
         },
         {
           "id": 2,
-          "enunciado": "Calcula 7 x 3 + 10 - 6 x 4",
+          "enunciado": "Calcula (11 + 4) : 3 + 11",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "Hay dos operaciones con igual preferencia: 7 x 3 y 6 x 4.",
-                "7 x 3 únicamente",
-                "3 + 10",
-                "10 - 6"
-              ],
-              "correcta": 0,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 7 x 3 y 6 x 4"
-            },
-            {
-              "pregunta": "Los resultados de las operaciones parciales son:",
-              "opciones": [
-                "23 y 27",
-                "25 y 26",
-                "18 y 26",
-                "21 y 24"
+                "La suma: 3 + 11",
+                "La división: 4 : 3",
+                "Cualquiera en cualquier orden",
+                "El paréntesis: (11 + 4)"
               ],
               "correcta": 3,
-              "ayuda": "Multiplica 7 x 3 por un lado y 6 x 4 por otro.",
-              "resultado": "21 + 10 - 24"
+              "ayuda": "Los paréntesis siempre tienen prioridad sobre multiplicaciones, divisiones, sumas y restas.",
+              "resultado": "Cálculo parcial: (11 + 4) ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de (11 + 4)?",
+              "opciones": [
+                "16",
+                "15",
+                "44",
+                "7"
+              ],
+              "correcta": 1,
+              "ayuda": "Resuelve la operación del interior del paréntesis: 11 + 4.",
+              "resultado": "15 : 3 + 11"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "No tiene solución",
-                "10 - 24",
-                "Todas a la vez",
-                "Aunque tienen igual prioridad, haz primero 21 + 10 (de izquierda a derecha, pues a 10 no le puedes quitar 24)."
+                "No se puede seguir",
+                "La suma: 3 + 11",
+                "La división: 15 : 3",
+                "La resta: 15 - 11"
               ],
-              "correcta": 3,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "31 - 24"
+              "correcta": 2,
+              "ayuda": "Recuerda: primero paréntesis, luego multiplicaciones y divisiones, y después sumas y restas. ",
+              "resultado": "Cálculo parcial: 15 : 3 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 15 : 3?",
               "opciones": [
-                "17",
-                "15",
-                "10",
-                "7"
+                "4",
+                "5",
+                "6",
+                "12"
               ],
-              "correcta": 3,
-              "ayuda": "Resta 31 - 24.",
-              "resultado": "7 x 3 + 10 - 6 x 4 = 7"
+              "correcta": 1,
+              "ayuda": "Calcula paso a paso 15 : 3.",
+              "resultado": "5 + 11"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La suma: 5 + 11",
+                "La suma: 5 + 3",
+                "La multiplicación: 5 x 11",
+                "El ejercicio ya ha terminado"
+              ],
+              "correcta": 0,
+              "ayuda": "Ya solo queda una operación por hacer: 5 + 11.",
+              "resultado": "Cálculo parcial: 5 + 11 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 5 + 11?",
+              "opciones": [
+                "6",
+                "16",
+                "17",
+                "55"
+              ],
+              "correcta": 1,
+              "ayuda": "Realiza la operación final: 5 + 11.",
+              "resultado": "(11 + 4) : 3 + 11 = 16"
             }
           ]
         },
         {
           "id": 3,
-          "enunciado": "Calcula 8 x 9 + 10 - 6 x 8",
+          "enunciado": "Calcula 8 : 4 x 3",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "9 + 10",
-                "Hay dos operaciones con igual preferencia: 8 x 9 y 6 x 8.",
-                "10 - 6",
-                "8 x 9 únicamente"
-              ],
-              "correcta": 1,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 8 x 9 y 6 x 8"
-            },
-            {
-              "pregunta": "Los resultados de las operaciones parciales son:",
-              "opciones": [
-                "76 y 45",
-                "76 y 51",
-                "70 y 45",
-                "72 y 48"
+                "La suma: 8 + 3",
+                "Cualquiera en cualquier orden",
+                "La multiplicación: 4 x 3",
+                "La división: 8 : 4"
               ],
               "correcta": 3,
-              "ayuda": "Multiplica 8 x 9 por un lado y 6 x 8 por otro.",
-              "resultado": "72 + 10 - 48"
+              "ayuda": "Cuando solo hay multiplicaciones y divisiones sin paréntesis, se resuelven siempre de izquierda a derecha.",
+              "resultado": "Cálculo parcial: 8 : 4 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 8 : 4?",
+              "opciones": [
+                "32",
+                "3",
+                "2",
+                "1"
+              ],
+              "correcta": 2,
+              "ayuda": "Divide 8 entre 4.",
+              "resultado": "2 x 3"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "No tiene solución",
-                "Aunque tienen igual prioridad, haz primero 72 + 10 (de izquierda a derecha, pues a 10 no le puedes quitar 48).",
-                "Todas a la vez",
-                "10 - 48"
+                "La multiplicación: 2 x 3",
+                "La multiplicación: 8 x 3",
+                "No se puede seguir",
+                "La división: 2 : 3"
               ],
-              "correcta": 1,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "82 - 48"
+              "correcta": 0,
+              "ayuda": "Solo queda resolver 2 x 3.",
+              "resultado": "Cálculo parcial: 2 x 3 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 2 x 3?",
               "opciones": [
-                "40",
-                "36",
-                "34",
-                "39"
+                "8",
+                "6",
+                "5",
+                "16"
               ],
-              "correcta": 2,
-              "ayuda": "Resta 82 - 48.",
-              "resultado": "8 x 9 + 10 - 6 x 8 = 34"
+              "correcta": 1,
+              "ayuda": "Multiplica 2 x 3.",
+              "resultado": "8 : 4 x 3 = 6"
             }
           ]
         },
         {
           "id": 4,
-          "enunciado": "Calcula 6 x 9 + 14 - 5 x 5",
+          "enunciado": "Calcula 52 - (5 + 4) x 3",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "6 x 9 únicamente",
-                "14 - 5",
-                "Hay dos operaciones con igual preferencia: 6 x 9 y 5 x 5.",
-                "9 + 14"
+                "La resta: 52 - 5",
+                "Cualquiera en cualquier orden",
+                "El paréntesis: (5 + 4)",
+                "La multiplicación: 4 x 3"
               ],
               "correcta": 2,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 6 x 9 y 5 x 5"
+              "ayuda": "Los paréntesis siempre se resuelven en primer lugar, antes que restas o multiplicaciones.",
+              "resultado": "Cálculo parcial: (5 + 4) ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de (5 + 4)?",
               "opciones": [
-                "52 y 29",
-                "51 y 22",
-                "57 y 29",
-                "54 y 25"
+                "8",
+                "19",
+                "9",
+                "20"
               ],
-              "correcta": 3,
-              "ayuda": "Multiplica 6 x 9 por un lado y 5 x 5 por otro.",
-              "resultado": "54 + 14 - 25"
+              "correcta": 2,
+              "ayuda": "Suma 5 + 4.",
+              "resultado": "52 - 9 x 3"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Todas a la vez",
-                "14 - 25",
-                "Aunque tienen igual prioridad, haz primero 54 + 14 (de izquierda a derecha, pues a 14 no le puedes quitar 25).",
-                "No tiene solución"
+                "La multiplicación: 9 x 3",
+                "No se puede seguir",
+                "La resta: 9 - 52",
+                "La resta: 52 - 9"
               ],
-              "correcta": 2,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "68 - 25"
+              "correcta": 0,
+              "ayuda": "Primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas.",
+              "resultado": "Cálculo parcial: 9 x 3 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 9 x 3?",
               "opciones": [
-                "46",
-                "51",
-                "45",
-                "43"
+                "36",
+                "27",
+                "12",
+                "37"
               ],
-              "correcta": 3,
-              "ayuda": "Resta 68 - 25.",
-              "resultado": "6 x 9 + 14 - 5 x 5 = 43"
+              "correcta": 1,
+              "ayuda": "Multiplica 9 x 3.",
+              "resultado": "52 - 27"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La resta: 52 - 27",
+                "La resta: 27 - 52",
+                "La suma: 52 + 27",
+                "No se puede seguir"
+              ],
+              "correcta": 0,
+              "ayuda": "Solo queda una resta: 52 - 27. Recuerda que a 27 no le puedes restar 52 porque es mayor.",
+              "resultado": "Cálculo parcial: 52 - 27 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 52 - 27?",
+              "opciones": [
+                "26",
+                "35",
+                "25",
+                "27"
+              ],
+              "correcta": 2,
+              "ayuda": "Resta 52 - 27.",
+              "resultado": "52 - (5 + 4) x 3 = 25"
             }
           ]
         },
         {
           "id": 5,
-          "enunciado": "Calcula 6 x 7 + 9 - 8 x 2",
+          "enunciado": "Calcula 29 + 4 x 4",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "6 x 7 únicamente",
-                "7 + 9",
-                "9 - 8",
-                "Hay dos operaciones con igual preferencia: 6 x 7 y 8 x 2."
+                "La suma: 29 + 4",
+                "La multiplicación: 4 x 4",
+                "La resta: 4 - 29",
+                "De izquierda a derecha siempre"
               ],
-              "correcta": 3,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 6 x 7 y 8 x 2"
+              "correcta": 1,
+              "ayuda": "Recuerda la jerarquía: primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas. Debes empezar por 4 x 4.",
+              "resultado": "Cálculo parcial: 4 x 4 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 4 x 4?",
               "opciones": [
-                "45 y 19",
-                "39 y 18",
-                "45 y 14",
-                "42 y 16"
+                "8",
+                "6",
+                "16",
+                "12"
               ],
-              "correcta": 3,
-              "ayuda": "Multiplica 6 x 7 por un lado y 8 x 2 por otro.",
-              "resultado": "42 + 9 - 16"
+              "correcta": 2,
+              "ayuda": "Calcula con cuidado 4 x 4.",
+              "resultado": "29 + 16"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Todas a la vez",
-                "Aunque tienen igual prioridad, haz primero 42 + 9 (de izquierda a derecha, pues a 9 no le puedes quitar 16).",
-                "No tiene solución",
-                "9 - 16"
+                "Multiplicar por 4",
+                "La suma: 16 + 4",
+                "No se puede seguir",
+                "La suma: 29 + 16"
               ],
-              "correcta": 1,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "51 - 16"
+              "correcta": 3,
+              "ayuda": "Solo queda una operación por realizar: 29 + 16.",
+              "resultado": "Cálculo parcial: 29 + 16 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 29 + 16?",
               "opciones": [
-                "37",
-                "31",
-                "35",
-                "47"
+                "13",
+                "464",
+                "45",
+                "55"
               ],
               "correcta": 2,
-              "ayuda": "Resta 51 - 16.",
-              "resultado": "6 x 7 + 9 - 8 x 2 = 35"
+              "ayuda": "Realiza la operación final: 29 + 16.",
+              "resultado": "29 + 4 x 4 = 45"
             }
           ]
         },
         {
           "id": 6,
-          "enunciado": "Calcula 9 x 3 + 11 - 8 x 3",
+          "enunciado": "Calcula (7 + 6) x 6 - 25",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "Hay dos operaciones con igual preferencia: 9 x 3 y 8 x 3.",
-                "11 - 8",
-                "9 x 3 únicamente",
-                "3 + 11"
-              ],
-              "correcta": 0,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 9 x 3 y 8 x 3"
-            },
-            {
-              "pregunta": "Los resultados de las operaciones parciales son:",
-              "opciones": [
-                "29 y 22",
-                "24 y 26",
-                "31 y 26",
-                "27 y 24"
+                "Cualquiera en cualquier orden",
+                "La multiplicación: 6 x 6",
+                "La resta: 6 - 25",
+                "El paréntesis: (7 + 6)"
               ],
               "correcta": 3,
-              "ayuda": "Multiplica 9 x 3 por un lado y 8 x 3 por otro.",
-              "resultado": "27 + 11 - 24"
+              "ayuda": "Los paréntesis siempre tienen prioridad sobre multiplicaciones, divisiones, sumas y restas.",
+              "resultado": "Cálculo parcial: (7 + 6) ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de (7 + 6)?",
+              "opciones": [
+                "13",
+                "12",
+                "1",
+                "14"
+              ],
+              "correcta": 0,
+              "ayuda": "Resuelve la operación del interior del paréntesis: 7 + 6.",
+              "resultado": "13 x 6 - 25"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "No tiene solución",
-                "Todas a la vez",
-                "Aunque tienen igual prioridad, haz primero 27 + 11 (de izquierda a derecha, pues a 11 no le puedes quitar 24).",
-                "11 - 24"
+                "La resta: 13 - 25",
+                "La multiplicación: 13 x 6",
+                "La resta: 6 - 25",
+                "No se puede seguir"
               ],
-              "correcta": 2,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "38 - 24"
+              "correcta": 1,
+              "ayuda": "Recuerda: primero paréntesis, luego multiplicaciones y divisiones, y después sumas y restas. Además, ¿puedes restar a 6 un número más grande (25)? No.",
+              "resultado": "Cálculo parcial: 13 x 6 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 13 x 6?",
               "opciones": [
-                "14",
-                "26",
-                "18",
-                "20"
+                "91",
+                "72",
+                "78",
+                "88"
               ],
-              "correcta": 0,
-              "ayuda": "Resta 38 - 24.",
-              "resultado": "9 x 3 + 11 - 8 x 3 = 14"
+              "correcta": 2,
+              "ayuda": "Calcula paso a paso 13 x 6.",
+              "resultado": "78 - 25"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La multiplicación: 78 x 25",
+                "La resta: 25 - 78",
+                "El ejercicio ya ha terminado",
+                "La resta: 78 - 25"
+              ],
+              "correcta": 3,
+              "ayuda": "Ya solo queda una operación por hacer: 78 - 25.",
+              "resultado": "Cálculo parcial: 78 - 25 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 78 - 25?",
+              "opciones": [
+                "54",
+                "63",
+                "53",
+                "55"
+              ],
+              "correcta": 2,
+              "ayuda": "Realiza la operación final: 78 - 25.",
+              "resultado": "(7 + 6) x 6 - 25 = 53"
             }
           ]
         },
         {
           "id": 7,
-          "enunciado": "Calcula 6 x 8 + 8 - 8 x 3",
+          "enunciado": "Calcula 18 : 3 x 3",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "8 - 8",
-                "6 x 8 únicamente",
-                "Hay dos operaciones con igual preferencia: 6 x 8 y 8 x 3.",
-                "8 + 8"
+                "La división: 18 : 3",
+                "La suma: 18 + 3",
+                "La multiplicación: 3 x 3",
+                "Cualquiera en cualquier orden"
               ],
-              "correcta": 2,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 6 x 8 y 8 x 3"
+              "correcta": 0,
+              "ayuda": "Cuando solo hay multiplicaciones y divisiones sin paréntesis, se resuelven siempre de izquierda a derecha.",
+              "resultado": "Cálculo parcial: 18 : 3 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 18 : 3?",
               "opciones": [
-                "45 y 21",
-                "45 y 27",
-                "48 y 24",
-                "50 y 26"
+                "5",
+                "6",
+                "7",
+                "8"
               ],
-              "correcta": 2,
-              "ayuda": "Multiplica 6 x 8 por un lado y 8 x 3 por otro.",
-              "resultado": "48 + 8 - 24"
+              "correcta": 1,
+              "ayuda": "Divide 18 entre 3.",
+              "resultado": "6 x 3"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Todas a la vez",
-                "8 - 24",
-                "Aunque tienen igual prioridad, haz primero 48 + 8 (de izquierda a derecha, pues a 8 no le puedes quitar 24).",
-                "No tiene solución"
+                "La división: 6 : 3",
+                "La multiplicación: 18 x 3",
+                "No se puede seguir",
+                "La multiplicación: 6 x 3"
               ],
-              "correcta": 2,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "56 - 24"
+              "correcta": 3,
+              "ayuda": "Solo queda resolver 6 x 3.",
+              "resultado": "Cálculo parcial: 6 x 3 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 6 x 3?",
               "opciones": [
-                "32",
-                "31",
-                "44",
-                "34"
+                "15",
+                "8",
+                "18",
+                "24"
               ],
-              "correcta": 0,
-              "ayuda": "Resta 56 - 24.",
-              "resultado": "6 x 8 + 8 - 8 x 3 = 32"
+              "correcta": 2,
+              "ayuda": "Multiplica 6 x 3.",
+              "resultado": "18 : 3 x 3 = 18"
             }
           ]
         },
         {
           "id": 8,
-          "enunciado": "Calcula 4 x 4 + 11 - 6 x 3",
+          "enunciado": "Calcula 32 - (2 + 4) x 2",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "4 x 4 únicamente",
-                "4 + 11",
-                "11 - 6",
-                "Hay dos operaciones con igual preferencia: 4 x 4 y 6 x 3."
+                "El paréntesis: (2 + 4)",
+                "La multiplicación: 4 x 2",
+                "Cualquiera en cualquier orden",
+                "La resta: 32 - 2"
               ],
-              "correcta": 3,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 4 x 4 y 6 x 3"
+              "correcta": 0,
+              "ayuda": "Los paréntesis siempre se resuelven en primer lugar, antes que restas o multiplicaciones.",
+              "resultado": "Cálculo parcial: (2 + 4) ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de (2 + 4)?",
               "opciones": [
-                "14 y 15",
-                "19 y 22",
-                "16 y 18",
-                "20 y 21"
+                "2",
+                "7",
+                "6",
+                "8"
               ],
               "correcta": 2,
-              "ayuda": "Multiplica 4 x 4 por un lado y 6 x 3 por otro.",
-              "resultado": "16 + 11 - 18"
+              "ayuda": "Suma 2 + 4.",
+              "resultado": "32 - 6 x 2"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "11 - 18",
-                "Aunque tienen igual prioridad, haz primero 16 + 11 (de izquierda a derecha, pues a 11 no le puedes quitar 18).",
-                "No tiene solución",
-                "Todas a la vez"
-              ],
-              "correcta": 1,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "27 - 18"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado final?",
-              "opciones": [
-                "11",
-                "19",
-                "9",
-                "17"
+                "No se puede seguir",
+                "La resta: 6 - 32",
+                "La multiplicación: 6 x 2",
+                "La resta: 32 - 6"
               ],
               "correcta": 2,
-              "ayuda": "Resta 27 - 18.",
-              "resultado": "4 x 4 + 11 - 6 x 3 = 9"
+              "ayuda": "Primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas.",
+              "resultado": "Cálculo parcial: 6 x 2 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 6 x 2?",
+              "opciones": [
+                "22",
+                "2",
+                "8",
+                "12"
+              ],
+              "correcta": 3,
+              "ayuda": "Multiplica 6 x 2.",
+              "resultado": "32 - 12"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La suma: 32 + 12",
+                "La resta: 12 - 32",
+                "No se puede seguir",
+                "La resta: 32 - 12"
+              ],
+              "correcta": 3,
+              "ayuda": "Solo queda una resta: 32 - 12. Recuerda que a 12 no le puedes restar 32 porque es mayor.",
+              "resultado": "Cálculo parcial: 32 - 12 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 32 - 12?",
+              "opciones": [
+                "19",
+                "20",
+                "22",
+                "30"
+              ],
+              "correcta": 1,
+              "ayuda": "Resta 32 - 12.",
+              "resultado": "32 - (2 + 4) x 2 = 20"
             }
           ]
         },
         {
           "id": 9,
-          "enunciado": "Calcula 4 x 5 + 14 - 6 x 3",
+          "enunciado": "Calcula 9 + 32 : 4",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "Hay dos operaciones con igual preferencia: 4 x 5 y 6 x 3.",
-                "4 x 5 únicamente",
-                "14 - 6",
-                "5 + 14"
+                "De izquierda a derecha siempre",
+                "La división: 32 : 4",
+                "La suma: 9 + 32",
+                "La resta: 4 - 9"
               ],
-              "correcta": 0,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 4 x 5 y 6 x 3"
+              "correcta": 1,
+              "ayuda": "Recuerda la jerarquía: primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas. Debes empezar por 32 : 4.",
+              "resultado": "Cálculo parcial: 32 : 4 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 32 : 4?",
               "opciones": [
-                "23 y 22",
-                "23 y 20",
-                "23 y 15",
-                "20 y 18"
+                "28",
+                "8",
+                "9",
+                "7"
               ],
-              "correcta": 3,
-              "ayuda": "Multiplica 4 x 5 por un lado y 6 x 3 por otro.",
-              "resultado": "20 + 14 - 18"
+              "correcta": 1,
+              "ayuda": "Calcula con cuidado 32 : 4. Busca qué número multiplicado por 4 da 32.",
+              "resultado": "9 + 8"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Aunque tienen igual prioridad, haz primero 20 + 14 (de izquierda a derecha, pues a 14 no le puedes quitar 18).",
-                "14 - 18",
-                "Todas a la vez",
-                "No tiene solución"
-              ],
-              "correcta": 0,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "34 - 18"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado final?",
-              "opciones": [
-                "24",
-                "26",
-                "18",
-                "16"
+                "La suma: 8 + 32",
+                "No se puede seguir",
+                "Multiplicar por 4",
+                "La suma: 9 + 8"
               ],
               "correcta": 3,
-              "ayuda": "Resta 34 - 18.",
-              "resultado": "4 x 5 + 14 - 6 x 3 = 16"
+              "ayuda": "Solo queda una operación por realizar: 9 + 8.",
+              "resultado": "Cálculo parcial: 9 + 8 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 9 + 8?",
+              "opciones": [
+                "1",
+                "72",
+                "16",
+                "17"
+              ],
+              "correcta": 3,
+              "ayuda": "Realiza la operación final: 9 + 8.",
+              "resultado": "9 + 32 : 4 = 17"
             }
           ]
         },
         {
           "id": 10,
-          "enunciado": "Calcula 4 x 7 + 10 - 5 x 5",
+          "enunciado": "Calcula (7 - 5) x 5 + 12",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "Hay dos operaciones con igual preferencia: 4 x 7 y 5 x 5.",
-                "7 + 10",
-                "10 - 5",
-                "4 x 7 únicamente"
+                "El paréntesis: (7 - 5)",
+                "La suma: 5 + 12",
+                "La multiplicación: 5 x 5",
+                "Cualquiera en cualquier orden"
               ],
               "correcta": 0,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 4 x 7 y 5 x 5"
+              "ayuda": "Los paréntesis siempre tienen prioridad sobre multiplicaciones, divisiones, sumas y restas.",
+              "resultado": "Cálculo parcial: (7 - 5) ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de (7 - 5)?",
               "opciones": [
-                "28 y 25",
-                "25 y 28",
-                "25 y 23",
-                "26 y 22"
+                "12",
+                "2",
+                "3",
+                "1"
               ],
-              "correcta": 0,
-              "ayuda": "Multiplica 4 x 7 por un lado y 5 x 5 por otro.",
-              "resultado": "28 + 10 - 25"
+              "correcta": 1,
+              "ayuda": "Resuelve la operación del interior del paréntesis: 7 - 5.",
+              "resultado": "2 x 5 + 12"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "No tiene solución",
-                "Aunque tienen igual prioridad, haz primero 28 + 10 (de izquierda a derecha, pues a 10 no le puedes quitar 25).",
-                "10 - 25",
-                "Todas a la vez"
+                "La resta: 2 - 12",
+                "La suma: 5 + 12",
+                "No se puede seguir",
+                "La multiplicación: 2 x 5"
               ],
-              "correcta": 1,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "38 - 25"
+              "correcta": 3,
+              "ayuda": "Recuerda: primero paréntesis, luego multiplicaciones y divisiones, y después sumas y restas. ",
+              "resultado": "Cálculo parcial: 2 x 5 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 2 x 5?",
               "opciones": [
+                "10",
+                "7",
                 "12",
-                "13",
-                "16",
-                "18"
+                "5"
+              ],
+              "correcta": 0,
+              "ayuda": "Calcula paso a paso 2 x 5.",
+              "resultado": "10 + 12"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La multiplicación: 10 x 12",
+                "El ejercicio ya ha terminado",
+                "La suma: 10 + 12",
+                "La suma: 10 + 5"
+              ],
+              "correcta": 2,
+              "ayuda": "Ya solo queda una operación por hacer: 10 + 12.",
+              "resultado": "Cálculo parcial: 10 + 12 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 10 + 12?",
+              "opciones": [
+                "21",
+                "22",
+                "32",
+                "120"
               ],
               "correcta": 1,
-              "ayuda": "Resta 38 - 25.",
-              "resultado": "4 x 7 + 10 - 5 x 5 = 13"
+              "ayuda": "Realiza la operación final: 10 + 12.",
+              "resultado": "(7 - 5) x 5 + 12 = 22"
             }
           ]
         },
         {
           "id": 11,
-          "enunciado": "Calcula 5 x 6 + 11 - 4 x 7",
+          "enunciado": "Calcula 35 : 5 x 6",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "11 - 4",
-                "Hay dos operaciones con igual preferencia: 5 x 6 y 4 x 7.",
-                "5 x 6 únicamente",
-                "6 + 11"
+                "La suma: 35 + 6",
+                "La división: 35 : 5",
+                "La multiplicación: 5 x 6",
+                "Cualquiera en cualquier orden"
               ],
               "correcta": 1,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 5 x 6 y 4 x 7"
+              "ayuda": "Cuando solo hay multiplicaciones y divisiones sin paréntesis, se resuelven siempre de izquierda a derecha.",
+              "resultado": "Cálculo parcial: 35 : 5 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 35 : 5?",
               "opciones": [
-                "30 y 28",
-                "27 y 30",
-                "28 y 25",
-                "27 y 31"
+                "6",
+                "7",
+                "175",
+                "30"
               ],
-              "correcta": 0,
-              "ayuda": "Multiplica 5 x 6 por un lado y 4 x 7 por otro.",
-              "resultado": "30 + 11 - 28"
+              "correcta": 1,
+              "ayuda": "Divide 35 entre 5.",
+              "resultado": "7 x 6"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Aunque tienen igual prioridad, haz primero 30 + 11 (de izquierda a derecha, pues a 11 no le puedes quitar 28).",
-                "Todas a la vez",
-                "11 - 28",
-                "No tiene solución"
+                "No se puede seguir",
+                "La multiplicación: 7 x 6",
+                "La división: 7 : 6",
+                "La multiplicación: 35 x 6"
               ],
-              "correcta": 0,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "41 - 28"
+              "correcta": 1,
+              "ayuda": "Solo queda resolver 7 x 6.",
+              "resultado": "Cálculo parcial: 7 x 6 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 7 x 6?",
               "opciones": [
-                "25",
-                "12",
+                "52",
+                "42",
                 "13",
-                "11"
+                "36"
               ],
-              "correcta": 2,
-              "ayuda": "Resta 41 - 28.",
-              "resultado": "5 x 6 + 11 - 4 x 7 = 13"
+              "correcta": 1,
+              "ayuda": "Multiplica 7 x 6.",
+              "resultado": "35 : 5 x 6 = 42"
             }
           ]
         },
         {
           "id": 12,
-          "enunciado": "Calcula 6 x 8 + 2 - 2 x 2",
+          "enunciado": "Calcula 45 - (6 + 4) x 3",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "2 - 2",
-                "Hay dos operaciones con igual preferencia: 6 x 8 y 2 x 2.",
-                "6 x 8 únicamente",
-                "8 + 2"
-              ],
-              "correcta": 1,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 6 x 8 y 2 x 2"
-            },
-            {
-              "pregunta": "Los resultados de las operaciones parciales son:",
-              "opciones": [
-                "45 y 1",
-                "50 y 6",
-                "52 y 8",
-                "48 y 4"
+                "La multiplicación: 4 x 3",
+                "La resta: 45 - 6",
+                "Cualquiera en cualquier orden",
+                "El paréntesis: (6 + 4)"
               ],
               "correcta": 3,
-              "ayuda": "Multiplica 6 x 8 por un lado y 2 x 2 por otro.",
-              "resultado": "48 + 2 - 4"
+              "ayuda": "Los paréntesis siempre se resuelven en primer lugar, antes que restas o multiplicaciones.",
+              "resultado": "Cálculo parcial: (6 + 4) ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de (6 + 4)?",
+              "opciones": [
+                "10",
+                "24",
+                "20",
+                "2"
+              ],
+              "correcta": 0,
+              "ayuda": "Suma 6 + 4.",
+              "resultado": "45 - 10 x 3"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "No tiene solución",
-                "Todas a la vez",
-                "2 - 4",
-                "Aunque tienen igual prioridad, haz primero 48 + 2 (de izquierda a derecha, pues a 2 no le puedes quitar 4)."
+                "La resta: 10 - 45",
+                "La resta: 45 - 10",
+                "No se puede seguir",
+                "La multiplicación: 10 x 3"
               ],
               "correcta": 3,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "50 - 4"
+              "ayuda": "Primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas.",
+              "resultado": "Cálculo parcial: 10 x 3 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 10 x 3?",
               "opciones": [
-                "46",
-                "50",
-                "47",
-                "48"
+                "30",
+                "27",
+                "20",
+                "13"
               ],
               "correcta": 0,
-              "ayuda": "Resta 50 - 4.",
-              "resultado": "6 x 8 + 2 - 2 x 2 = 46"
+              "ayuda": "Multiplica 10 x 3.",
+              "resultado": "45 - 30"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "No se puede seguir",
+                "La resta: 30 - 45",
+                "La resta: 45 - 30",
+                "La suma: 45 + 30"
+              ],
+              "correcta": 2,
+              "ayuda": "Solo queda una resta: 45 - 30. Recuerda que a 30 no le puedes restar 45 porque es mayor.",
+              "resultado": "Cálculo parcial: 45 - 30 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 45 - 30?",
+              "opciones": [
+                "15",
+                "75",
+                "14",
+                "16"
+              ],
+              "correcta": 0,
+              "ayuda": "Resta 45 - 30.",
+              "resultado": "45 - (6 + 4) x 3 = 15"
             }
           ]
         },
         {
           "id": 13,
-          "enunciado": "Calcula 6 x 8 + 6 - 8 x 4",
+          "enunciado": "Calcula 4 + 6 x 2",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "Hay dos operaciones con igual preferencia: 6 x 8 y 8 x 4.",
-                "8 + 6",
-                "6 - 8",
-                "6 x 8 únicamente"
+                "De izquierda a derecha siempre",
+                "La suma: 4 + 6",
+                "La multiplicación: 6 x 2",
+                "La resta: 2 - 4"
               ],
-              "correcta": 0,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 6 x 8 y 8 x 4"
+              "correcta": 2,
+              "ayuda": "Recuerda la jerarquía: primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas. Debes empezar por 6 x 2.",
+              "resultado": "Cálculo parcial: 6 x 2 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 6 x 2?",
               "opciones": [
-                "48 y 32",
-                "50 y 34",
-                "45 y 34",
-                "51 y 34"
+                "22",
+                "10",
+                "12",
+                "2"
               ],
-              "correcta": 0,
-              "ayuda": "Multiplica 6 x 8 por un lado y 8 x 4 por otro.",
-              "resultado": "48 + 6 - 32"
+              "correcta": 2,
+              "ayuda": "Calcula con cuidado 6 x 2.",
+              "resultado": "4 + 12"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Aunque tienen igual prioridad, haz primero 48 + 6 (de izquierda a derecha, pues a 6 no le puedes quitar 32).",
-                "Todas a la vez",
-                "No tiene solución",
-                "6 - 32"
+                "Multiplicar por 2",
+                "La suma: 4 + 12",
+                "No se puede seguir",
+                "La suma: 12 + 6"
               ],
-              "correcta": 0,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "54 - 32"
+              "correcta": 1,
+              "ayuda": "Solo queda una operación por realizar: 4 + 12.",
+              "resultado": "Cálculo parcial: 4 + 12 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 4 + 12?",
               "opciones": [
-                "18",
-                "28",
-                "22",
-                "17"
+                "16",
+                "17",
+                "8",
+                "26"
               ],
-              "correcta": 2,
-              "ayuda": "Resta 54 - 32.",
-              "resultado": "6 x 8 + 6 - 8 x 4 = 22"
+              "correcta": 0,
+              "ayuda": "Realiza la operación final: 4 + 12.",
+              "resultado": "4 + 6 x 2 = 16"
             }
           ]
         },
         {
           "id": 14,
-          "enunciado": "Calcula 6 x 2 + 8 - 6 x 3",
+          "enunciado": "Calcula (3 + 5) : 2 + 10",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "6 x 2 únicamente",
-                "Hay dos operaciones con igual preferencia: 6 x 2 y 6 x 3.",
-                "2 + 8",
-                "8 - 6"
-              ],
-              "correcta": 1,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 6 x 2 y 6 x 3"
-            },
-            {
-              "pregunta": "Los resultados de las operaciones parciales son:",
-              "opciones": [
-                "15 y 16",
-                "10 y 16",
-                "16 y 15",
-                "12 y 18"
+                "Cualquiera en cualquier orden",
+                "La suma: 2 + 10",
+                "La división: 5 : 2",
+                "El paréntesis: (3 + 5)"
               ],
               "correcta": 3,
-              "ayuda": "Multiplica 6 x 2 por un lado y 6 x 3 por otro.",
-              "resultado": "12 + 8 - 18"
+              "ayuda": "Los paréntesis siempre tienen prioridad sobre multiplicaciones, divisiones, sumas y restas.",
+              "resultado": "Cálculo parcial: (3 + 5) ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de (3 + 5)?",
+              "opciones": [
+                "2",
+                "15",
+                "8",
+                "9"
+              ],
+              "correcta": 2,
+              "ayuda": "Resuelve la operación del interior del paréntesis: 3 + 5.",
+              "resultado": "8 : 2 + 10"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Aunque tienen igual prioridad, haz primero 12 + 8 (de izquierda a derecha, pues a 8 no le puedes quitar 18).",
-                "No tiene solución",
-                "Todas a la vez",
-                "8 - 18"
+                "La división: 8 : 2",
+                "La resta: 8 - 10",
+                "No se puede seguir",
+                "La suma: 2 + 10"
               ],
               "correcta": 0,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "20 - 18"
+              "ayuda": "Recuerda: primero paréntesis, luego multiplicaciones y divisiones, y después sumas y restas. ",
+              "resultado": "Cálculo parcial: 8 : 2 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 8 : 2?",
               "opciones": [
-                "0",
-                "5",
+                "16",
                 "4",
-                "2"
+                "3",
+                "5"
               ],
-              "correcta": 3,
-              "ayuda": "Resta 20 - 18.",
-              "resultado": "6 x 2 + 8 - 6 x 3 = 2"
+              "correcta": 1,
+              "ayuda": "Calcula paso a paso 8 : 2.",
+              "resultado": "4 + 10"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "El ejercicio ya ha terminado",
+                "La suma: 4 + 2",
+                "La suma: 4 + 10",
+                "La multiplicación: 4 x 10"
+              ],
+              "correcta": 2,
+              "ayuda": "Ya solo queda una operación por hacer: 4 + 10.",
+              "resultado": "Cálculo parcial: 4 + 10 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 4 + 10?",
+              "opciones": [
+                "13",
+                "14",
+                "6",
+                "15"
+              ],
+              "correcta": 1,
+              "ayuda": "Realiza la operación final: 4 + 10.",
+              "resultado": "(3 + 5) : 2 + 10 = 14"
             }
           ]
         },
         {
           "id": 15,
-          "enunciado": "Calcula 4 x 3 + 15 - 3 x 6",
+          "enunciado": "Calcula 14 : 2 x 3",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "Hay dos operaciones con igual preferencia: 4 x 3 y 3 x 6.",
-                "3 + 15",
-                "15 - 3",
-                "4 x 3 únicamente"
+                "La división: 14 : 2",
+                "Cualquiera en cualquier orden",
+                "La multiplicación: 2 x 3",
+                "La suma: 14 + 3"
               ],
               "correcta": 0,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 4 x 3 y 3 x 6"
+              "ayuda": "Cuando solo hay multiplicaciones y divisiones sin paréntesis, se resuelven siempre de izquierda a derecha.",
+              "resultado": "Cálculo parcial: 14 : 2 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 14 : 2?",
               "opciones": [
-                "14 y 15",
-                "9 y 16",
-                "14 y 22",
-                "12 y 18"
+                "12",
+                "7",
+                "28",
+                "8"
               ],
-              "correcta": 3,
-              "ayuda": "Multiplica 4 x 3 por un lado y 3 x 6 por otro.",
-              "resultado": "12 + 15 - 18"
+              "correcta": 1,
+              "ayuda": "Divide 14 entre 2.",
+              "resultado": "7 x 3"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Todas a la vez",
-                "Aunque tienen igual prioridad, haz primero 12 + 15 (de izquierda a derecha, pues a 15 no le puedes quitar 18).",
-                "No tiene solución",
-                "15 - 18"
+                "La multiplicación: 14 x 3",
+                "La división: 7 : 3",
+                "La multiplicación: 7 x 3",
+                "No se puede seguir"
               ],
-              "correcta": 1,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "27 - 18"
+              "correcta": 2,
+              "ayuda": "Solo queda resolver 7 x 3.",
+              "resultado": "Cálculo parcial: 7 x 3 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 7 x 3?",
               "opciones": [
-                "8",
-                "9",
-                "15",
-                "17"
+                "28",
+                "11",
+                "21",
+                "18"
               ],
-              "correcta": 1,
-              "ayuda": "Resta 27 - 18.",
-              "resultado": "4 x 3 + 15 - 3 x 6 = 9"
+              "correcta": 2,
+              "ayuda": "Multiplica 7 x 3.",
+              "resultado": "14 : 2 x 3 = 21"
             }
           ]
         },
         {
           "id": 16,
-          "enunciado": "Calcula 7 x 5 + 7 - 4 x 5",
+          "enunciado": "Calcula 38 - (5 + 6) x 2",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "7 x 5 únicamente",
-                "5 + 7",
-                "7 - 4",
-                "Hay dos operaciones con igual preferencia: 7 x 5 y 4 x 5."
+                "La multiplicación: 6 x 2",
+                "El paréntesis: (5 + 6)",
+                "Cualquiera en cualquier orden",
+                "La resta: 38 - 5"
               ],
-              "correcta": 3,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 7 x 5 y 4 x 5"
+              "correcta": 1,
+              "ayuda": "Los paréntesis siempre se resuelven en primer lugar, antes que restas o multiplicaciones.",
+              "resultado": "Cálculo parcial: (5 + 6) ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de (5 + 6)?",
               "opciones": [
-                "38 y 18",
-                "33 y 18",
-                "39 y 22",
-                "35 y 20"
+                "11",
+                "10",
+                "30",
+                "12"
               ],
-              "correcta": 3,
-              "ayuda": "Multiplica 7 x 5 por un lado y 4 x 5 por otro.",
-              "resultado": "35 + 7 - 20"
+              "correcta": 0,
+              "ayuda": "Suma 5 + 6.",
+              "resultado": "38 - 11 x 2"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "7 - 20",
-                "No tiene solución",
-                "Todas a la vez",
-                "Aunque tienen igual prioridad, haz primero 35 + 7 (de izquierda a derecha, pues a 7 no le puedes quitar 20)."
+                "La multiplicación: 11 x 2",
+                "La resta: 38 - 11",
+                "No se puede seguir",
+                "La resta: 11 - 38"
               ],
-              "correcta": 3,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "42 - 20"
+              "correcta": 0,
+              "ayuda": "Primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas.",
+              "resultado": "Cálculo parcial: 11 x 2 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 11 x 2?",
               "opciones": [
                 "20",
-                "22",
-                "17",
-                "21"
+                "13",
+                "33",
+                "22"
+              ],
+              "correcta": 3,
+              "ayuda": "Multiplica 11 x 2.",
+              "resultado": "38 - 22"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La resta: 22 - 38",
+                "La resta: 38 - 22",
+                "No se puede seguir",
+                "La suma: 38 + 22"
               ],
               "correcta": 1,
-              "ayuda": "Resta 42 - 20.",
-              "resultado": "7 x 5 + 7 - 4 x 5 = 22"
+              "ayuda": "Solo queda una resta: 38 - 22. Recuerda que a 22 no le puedes restar 38 porque es mayor.",
+              "resultado": "Cálculo parcial: 38 - 22 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 38 - 22?",
+              "opciones": [
+                "15",
+                "16",
+                "18",
+                "60"
+              ],
+              "correcta": 1,
+              "ayuda": "Resta 38 - 22.",
+              "resultado": "38 - (5 + 6) x 2 = 16"
             }
           ]
         },
         {
           "id": 17,
-          "enunciado": "Calcula 8 x 7 + 10 - 4 x 4",
+          "enunciado": "Calcula 13 + 8 x 2",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "7 + 10",
-                "Hay dos operaciones con igual preferencia: 8 x 7 y 4 x 4.",
-                "10 - 4",
-                "8 x 7 únicamente"
-              ],
-              "correcta": 1,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 8 x 7 y 4 x 4"
-            },
-            {
-              "pregunta": "Los resultados de las operaciones parciales son:",
-              "opciones": [
-                "54 y 18",
-                "58 y 18",
-                "56 y 16",
-                "58 y 20"
+                "De izquierda a derecha siempre",
+                "La suma: 13 + 8",
+                "La multiplicación: 8 x 2",
+                "La resta: 2 - 13"
               ],
               "correcta": 2,
-              "ayuda": "Multiplica 8 x 7 por un lado y 4 x 4 por otro.",
-              "resultado": "56 + 10 - 16"
+              "ayuda": "Recuerda la jerarquía: primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas. Debes empezar por 8 x 2.",
+              "resultado": "Cálculo parcial: 8 x 2 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 8 x 2?",
+              "opciones": [
+                "24",
+                "6",
+                "10",
+                "16"
+              ],
+              "correcta": 3,
+              "ayuda": "Calcula con cuidado 8 x 2.",
+              "resultado": "13 + 16"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Aunque tienen igual prioridad, haz primero 56 + 10 (de izquierda a derecha, pues a 10 no le puedes quitar 16).",
-                "10 - 16",
-                "No tiene solución",
-                "Todas a la vez"
+                "La suma: 16 + 8",
+                "La suma: 13 + 16",
+                "No se puede seguir",
+                "Multiplicar por 2"
               ],
-              "correcta": 0,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "66 - 16"
+              "correcta": 1,
+              "ayuda": "Solo queda una operación por realizar: 13 + 16.",
+              "resultado": "Cálculo parcial: 13 + 16 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 13 + 16?",
               "opciones": [
-                "50",
-                "49",
-                "51",
-                "58"
+                "28",
+                "39",
+                "29",
+                "30"
               ],
-              "correcta": 0,
-              "ayuda": "Resta 66 - 16.",
-              "resultado": "8 x 7 + 10 - 4 x 4 = 50"
+              "correcta": 2,
+              "ayuda": "Realiza la operación final: 13 + 16.",
+              "resultado": "13 + 8 x 2 = 29"
             }
           ]
         },
         {
           "id": 18,
-          "enunciado": "Calcula 2 x 7 + 3 - 4 x 4",
+          "enunciado": "Calcula (3 + 5) x 3 - 3",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "Hay dos operaciones con igual preferencia: 2 x 7 y 4 x 4.",
-                "2 x 7 únicamente",
-                "3 - 4",
-                "7 + 3"
-              ],
-              "correcta": 0,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 2 x 7 y 4 x 4"
-            },
-            {
-              "pregunta": "Los resultados de las operaciones parciales son:",
-              "opciones": [
-                "11 y 18",
-                "12 y 14",
-                "18 y 20",
-                "14 y 16"
+                "La resta: 3 - 3",
+                "La multiplicación: 5 x 3",
+                "Cualquiera en cualquier orden",
+                "El paréntesis: (3 + 5)"
               ],
               "correcta": 3,
-              "ayuda": "Multiplica 2 x 7 por un lado y 4 x 4 por otro.",
-              "resultado": "14 + 3 - 16"
+              "ayuda": "Los paréntesis siempre tienen prioridad sobre multiplicaciones, divisiones, sumas y restas.",
+              "resultado": "Cálculo parcial: (3 + 5) ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de (3 + 5)?",
+              "opciones": [
+                "15",
+                "8",
+                "7",
+                "9"
+              ],
+              "correcta": 1,
+              "ayuda": "Resuelve la operación del interior del paréntesis: 3 + 5.",
+              "resultado": "8 x 3 - 3"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Todas a la vez",
-                "No tiene solución",
-                "3 - 16",
-                "Aunque tienen igual prioridad, haz primero 14 + 3 (de izquierda a derecha, pues a 3 no le puedes quitar 16)."
+                "No se puede seguir",
+                "La multiplicación: 8 x 3",
+                "La resta: 3 - 3",
+                "La resta: 8 - 3"
               ],
-              "correcta": 3,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "17 - 16"
+              "correcta": 1,
+              "ayuda": "Recuerda: primero paréntesis, luego multiplicaciones y divisiones, y después sumas y restas. ",
+              "resultado": "Cálculo parcial: 8 x 3 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 8 x 3?",
               "opciones": [
-                "3",
-                "6",
-                "0",
-                "1"
+                "14",
+                "24",
+                "11",
+                "21"
+              ],
+              "correcta": 1,
+              "ayuda": "Calcula paso a paso 8 x 3.",
+              "resultado": "24 - 3"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La resta: 3 - 24",
+                "La multiplicación: 24 x 3",
+                "El ejercicio ya ha terminado",
+                "La resta: 24 - 3"
               ],
               "correcta": 3,
-              "ayuda": "Resta 17 - 16.",
-              "resultado": "2 x 7 + 3 - 4 x 4 = 1"
+              "ayuda": "Ya solo queda una operación por hacer: 24 - 3.",
+              "resultado": "Cálculo parcial: 24 - 3 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 24 - 3?",
+              "opciones": [
+                "23",
+                "21",
+                "22",
+                "31"
+              ],
+              "correcta": 1,
+              "ayuda": "Realiza la operación final: 24 - 3.",
+              "resultado": "(3 + 5) x 3 - 3 = 21"
             }
           ]
         },
         {
           "id": 19,
-          "enunciado": "Calcula 6 x 6 + 14 - 7 x 3",
+          "enunciado": "Calcula 30 : 6 x 3",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "6 x 6 únicamente",
-                "14 - 7",
-                "Hay dos operaciones con igual preferencia: 6 x 6 y 7 x 3.",
-                "6 + 14"
+                "La división: 30 : 6",
+                "Cualquiera en cualquier orden",
+                "La multiplicación: 6 x 3",
+                "La suma: 30 + 3"
               ],
-              "correcta": 2,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 6 x 6 y 7 x 3"
+              "correcta": 0,
+              "ayuda": "Cuando solo hay multiplicaciones y divisiones sin paréntesis, se resuelven siempre de izquierda a derecha.",
+              "resultado": "Cálculo parcial: 30 : 6 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 30 : 6?",
               "opciones": [
-                "38 y 23",
-                "36 y 21",
-                "39 y 24",
-                "40 y 25"
+                "4",
+                "180",
+                "5",
+                "24"
               ],
-              "correcta": 1,
-              "ayuda": "Multiplica 6 x 6 por un lado y 7 x 3 por otro.",
-              "resultado": "36 + 14 - 21"
+              "correcta": 2,
+              "ayuda": "Divide 30 entre 6.",
+              "resultado": "5 x 3"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "No tiene solución",
-                "14 - 21",
-                "Todas a la vez",
-                "Aunque tienen igual prioridad, haz primero 36 + 14 (de izquierda a derecha, pues a 14 no le puedes quitar 21)."
+                "La multiplicación: 30 x 3",
+                "La división: 5 : 3",
+                "No se puede seguir",
+                "La multiplicación: 5 x 3"
               ],
               "correcta": 3,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "50 - 21"
+              "ayuda": "Solo queda resolver 5 x 3.",
+              "resultado": "Cálculo parcial: 5 x 3 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 5 x 3?",
               "opciones": [
-                "37",
-                "30",
-                "28",
-                "29"
+                "20",
+                "25",
+                "15",
+                "5"
               ],
-              "correcta": 3,
-              "ayuda": "Resta 50 - 21.",
-              "resultado": "6 x 6 + 14 - 7 x 3 = 29"
+              "correcta": 2,
+              "ayuda": "Multiplica 5 x 3.",
+              "resultado": "30 : 6 x 3 = 15"
             }
           ]
         },
         {
           "id": 20,
-          "enunciado": "Calcula 9 x 4 + 8 - 4 x 4",
+          "enunciado": "Calcula 34 - (3 + 5) x 3",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "Hay dos operaciones con igual preferencia: 9 x 4 y 4 x 4.",
-                "8 - 4",
-                "4 + 8",
-                "9 x 4 únicamente"
+                "Cualquiera en cualquier orden",
+                "La multiplicación: 5 x 3",
+                "La resta: 34 - 3",
+                "El paréntesis: (3 + 5)"
               ],
-              "correcta": 0,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 9 x 4 y 4 x 4"
+              "correcta": 3,
+              "ayuda": "Los paréntesis siempre se resuelven en primer lugar, antes que restas o multiplicaciones.",
+              "resultado": "Cálculo parcial: (3 + 5) ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de (3 + 5)?",
               "opciones": [
-                "34 y 20",
-                "36 y 16",
-                "39 y 18",
-                "38 y 14"
+                "18",
+                "7",
+                "8",
+                "2"
               ],
-              "correcta": 1,
-              "ayuda": "Multiplica 9 x 4 por un lado y 4 x 4 por otro.",
-              "resultado": "36 + 8 - 16"
+              "correcta": 2,
+              "ayuda": "Suma 3 + 5.",
+              "resultado": "34 - 8 x 3"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Todas a la vez",
-                "Aunque tienen igual prioridad, haz primero 36 + 8 (de izquierda a derecha, pues a 8 no le puedes quitar 16).",
-                "8 - 16",
-                "No tiene solución"
+                "No se puede seguir",
+                "La resta: 34 - 8",
+                "La resta: 8 - 34",
+                "La multiplicación: 8 x 3"
               ],
-              "correcta": 1,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "44 - 16"
+              "correcta": 3,
+              "ayuda": "Primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas.",
+              "resultado": "Cálculo parcial: 8 x 3 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 8 x 3?",
               "opciones": [
-                "33",
-                "18",
-                "28",
-                "29"
+                "34",
+                "21",
+                "11",
+                "24"
+              ],
+              "correcta": 3,
+              "ayuda": "Multiplica 8 x 3.",
+              "resultado": "34 - 24"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La suma: 34 + 24",
+                "La resta: 24 - 34",
+                "La resta: 34 - 24",
+                "No se puede seguir"
               ],
               "correcta": 2,
-              "ayuda": "Resta 44 - 16.",
-              "resultado": "9 x 4 + 8 - 4 x 4 = 28"
+              "ayuda": "Solo queda una resta: 34 - 24. Recuerda que a 24 no le puedes restar 34 porque es mayor.",
+              "resultado": "Cálculo parcial: 34 - 24 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 34 - 24?",
+              "opciones": [
+                "12",
+                "11",
+                "10",
+                "9"
+              ],
+              "correcta": 2,
+              "ayuda": "Resta 34 - 24.",
+              "resultado": "34 - (3 + 5) x 3 = 10"
             }
           ]
         },
         {
           "id": 21,
-          "enunciado": "Calcula 5 x 8 + 7 - 7 x 4",
+          "enunciado": "Calcula 8 + 36 : 4",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "7 - 7",
-                "Hay dos operaciones con igual preferencia: 5 x 8 y 7 x 4.",
-                "8 + 7",
-                "5 x 8 únicamente"
-              ],
-              "correcta": 1,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 5 x 8 y 7 x 4"
-            },
-            {
-              "pregunta": "Los resultados de las operaciones parciales son:",
-              "opciones": [
-                "37 y 30",
-                "38 y 30",
-                "44 y 30",
-                "40 y 28"
+                "La resta: 4 - 8",
+                "De izquierda a derecha siempre",
+                "La suma: 8 + 36",
+                "La división: 36 : 4"
               ],
               "correcta": 3,
-              "ayuda": "Multiplica 5 x 8 por un lado y 7 x 4 por otro.",
-              "resultado": "40 + 7 - 28"
+              "ayuda": "Recuerda la jerarquía: primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas. Debes empezar por 36 : 4.",
+              "resultado": "Cálculo parcial: 36 : 4 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 36 : 4?",
+              "opciones": [
+                "144",
+                "9",
+                "10",
+                "8"
+              ],
+              "correcta": 1,
+              "ayuda": "Calcula con cuidado 36 : 4. Busca qué número multiplicado por 4 da 36.",
+              "resultado": "8 + 9"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "7 - 28",
-                "Aunque tienen igual prioridad, haz primero 40 + 7 (de izquierda a derecha, pues a 7 no le puedes quitar 28).",
-                "Todas a la vez",
-                "No tiene solución"
+                "No se puede seguir",
+                "La suma: 8 + 9",
+                "La suma: 9 + 36",
+                "Multiplicar por 4"
               ],
               "correcta": 1,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "47 - 28"
+              "ayuda": "Solo queda una operación por realizar: 8 + 9.",
+              "resultado": "Cálculo parcial: 8 + 9 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 8 + 9?",
               "opciones": [
-                "19",
-                "24",
+                "1",
+                "17",
                 "27",
-                "16"
+                "72"
               ],
-              "correcta": 0,
-              "ayuda": "Resta 47 - 28.",
-              "resultado": "5 x 8 + 7 - 7 x 4 = 19"
+              "correcta": 1,
+              "ayuda": "Realiza la operación final: 8 + 9.",
+              "resultado": "8 + 36 : 4 = 17"
             }
           ]
         },
         {
           "id": 22,
-          "enunciado": "Calcula 7 x 2 + 14 - 3 x 8",
+          "enunciado": "Calcula (7 - 2) x 2 + 21",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "7 x 2 únicamente",
-                "2 + 14",
-                "14 - 3",
-                "Hay dos operaciones con igual preferencia: 7 x 2 y 3 x 8."
+                "La suma: 2 + 21",
+                "Cualquiera en cualquier orden",
+                "La multiplicación: 2 x 2",
+                "El paréntesis: (7 - 2)"
               ],
               "correcta": 3,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 7 x 2 y 3 x 8"
+              "ayuda": "Los paréntesis siempre tienen prioridad sobre multiplicaciones, divisiones, sumas y restas.",
+              "resultado": "Cálculo parcial: (7 - 2) ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de (7 - 2)?",
               "opciones": [
-                "11 y 28",
-                "12 y 28",
-                "14 y 24",
-                "18 y 26"
+                "5",
+                "9",
+                "6",
+                "7"
               ],
-              "correcta": 2,
-              "ayuda": "Multiplica 7 x 2 por un lado y 3 x 8 por otro.",
-              "resultado": "14 + 14 - 24"
+              "correcta": 0,
+              "ayuda": "Resuelve la operación del interior del paréntesis: 7 - 2.",
+              "resultado": "5 x 2 + 21"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Aunque tienen igual prioridad, haz primero 14 + 14 (de izquierda a derecha, pues a 14 no le puedes quitar 24).",
-                "14 - 24",
-                "Todas a la vez",
-                "No tiene solución"
+                "No se puede seguir",
+                "La resta: 5 - 21",
+                "La multiplicación: 5 x 2",
+                "La suma: 2 + 21"
               ],
-              "correcta": 0,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "28 - 24"
+              "correcta": 2,
+              "ayuda": "Recuerda: primero paréntesis, luego multiplicaciones y divisiones, y después sumas y restas. ",
+              "resultado": "Cálculo parcial: 5 x 2 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 5 x 2?",
               "opciones": [
                 "8",
-                "4",
-                "9",
-                "1"
+                "10",
+                "20",
+                "15"
               ],
               "correcta": 1,
-              "ayuda": "Resta 28 - 24.",
-              "resultado": "7 x 2 + 14 - 3 x 8 = 4"
+              "ayuda": "Calcula paso a paso 5 x 2.",
+              "resultado": "10 + 21"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "El ejercicio ya ha terminado",
+                "La suma: 10 + 21",
+                "La multiplicación: 10 x 21",
+                "La suma: 10 + 2"
+              ],
+              "correcta": 1,
+              "ayuda": "Ya solo queda una operación por hacer: 10 + 21.",
+              "resultado": "Cálculo parcial: 10 + 21 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 10 + 21?",
+              "opciones": [
+                "11",
+                "210",
+                "41",
+                "31"
+              ],
+              "correcta": 3,
+              "ayuda": "Realiza la operación final: 10 + 21.",
+              "resultado": "(7 - 2) x 2 + 21 = 31"
             }
           ]
         },
         {
           "id": 23,
-          "enunciado": "Calcula 5 x 9 + 12 - 7 x 4",
+          "enunciado": "Calcula 12 : 2 x 3",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "5 x 9 únicamente",
-                "Hay dos operaciones con igual preferencia: 5 x 9 y 7 x 4.",
-                "9 + 12",
-                "12 - 7"
+                "La suma: 12 + 3",
+                "La multiplicación: 2 x 3",
+                "Cualquiera en cualquier orden",
+                "La división: 12 : 2"
               ],
-              "correcta": 1,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 5 x 9 y 7 x 4"
+              "correcta": 3,
+              "ayuda": "Cuando solo hay multiplicaciones y divisiones sin paréntesis, se resuelven siempre de izquierda a derecha.",
+              "resultado": "Cálculo parcial: 12 : 2 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 12 : 2?",
               "opciones": [
-                "45 y 28",
-                "47 y 31",
-                "49 y 31",
-                "47 y 30"
+                "7",
+                "10",
+                "6",
+                "8"
               ],
-              "correcta": 0,
-              "ayuda": "Multiplica 5 x 9 por un lado y 7 x 4 por otro.",
-              "resultado": "45 + 12 - 28"
+              "correcta": 2,
+              "ayuda": "Divide 12 entre 2.",
+              "resultado": "6 x 3"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "No tiene solución",
-                "Aunque tienen igual prioridad, haz primero 45 + 12 (de izquierda a derecha, pues a 12 no le puedes quitar 28).",
-                "Todas a la vez",
-                "12 - 28"
+                "La multiplicación: 12 x 3",
+                "La división: 6 : 3",
+                "La multiplicación: 6 x 3",
+                "No se puede seguir"
               ],
-              "correcta": 1,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "57 - 28"
+              "correcta": 2,
+              "ayuda": "Solo queda resolver 6 x 3.",
+              "resultado": "Cálculo parcial: 6 x 3 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 6 x 3?",
               "opciones": [
-                "37",
+                "15",
+                "9",
                 "28",
-                "27",
-                "29"
+                "18"
               ],
               "correcta": 3,
-              "ayuda": "Resta 57 - 28.",
-              "resultado": "5 x 9 + 12 - 7 x 4 = 29"
+              "ayuda": "Multiplica 6 x 3.",
+              "resultado": "12 : 2 x 3 = 18"
             }
           ]
         },
         {
           "id": 24,
-          "enunciado": "Calcula 6 x 8 + 6 - 3 x 6",
+          "enunciado": "Calcula 44 - (3 + 5) x 3",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "6 - 3",
-                "Hay dos operaciones con igual preferencia: 6 x 8 y 3 x 6.",
-                "8 + 6",
-                "6 x 8 únicamente"
+                "El paréntesis: (3 + 5)",
+                "La resta: 44 - 3",
+                "Cualquiera en cualquier orden",
+                "La multiplicación: 5 x 3"
               ],
-              "correcta": 1,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 6 x 8 y 3 x 6"
+              "correcta": 0,
+              "ayuda": "Los paréntesis siempre se resuelven en primer lugar, antes que restas o multiplicaciones.",
+              "resultado": "Cálculo parcial: (3 + 5) ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de (3 + 5)?",
               "opciones": [
-                "50 y 21",
-                "48 y 18",
-                "52 y 22",
-                "52 y 15"
+                "7",
+                "8",
+                "2",
+                "9"
               ],
               "correcta": 1,
-              "ayuda": "Multiplica 6 x 8 por un lado y 3 x 6 por otro.",
-              "resultado": "48 + 6 - 18"
+              "ayuda": "Suma 3 + 5.",
+              "resultado": "44 - 8 x 3"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Aunque tienen igual prioridad, haz primero 48 + 6 (de izquierda a derecha, pues a 6 no le puedes quitar 18).",
-                "Todas a la vez",
-                "6 - 18",
-                "No tiene solución"
+                "No se puede seguir",
+                "La multiplicación: 8 x 3",
+                "La resta: 44 - 8",
+                "La resta: 8 - 44"
               ],
-              "correcta": 0,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "54 - 18"
+              "correcta": 1,
+              "ayuda": "Primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas.",
+              "resultado": "Cálculo parcial: 8 x 3 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 8 x 3?",
               "opciones": [
-                "39",
-                "31",
-                "36",
-                "46"
+                "34",
+                "11",
+                "32",
+                "24"
+              ],
+              "correcta": 3,
+              "ayuda": "Multiplica 8 x 3.",
+              "resultado": "44 - 24"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La suma: 44 + 24",
+                "La resta: 24 - 44",
+                "La resta: 44 - 24",
+                "No se puede seguir"
               ],
               "correcta": 2,
-              "ayuda": "Resta 54 - 18.",
-              "resultado": "6 x 8 + 6 - 3 x 6 = 36"
+              "ayuda": "Solo queda una resta: 44 - 24. Recuerda que a 24 no le puedes restar 44 porque es mayor.",
+              "resultado": "Cálculo parcial: 44 - 24 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 44 - 24?",
+              "opciones": [
+                "22",
+                "20",
+                "19",
+                "68"
+              ],
+              "correcta": 1,
+              "ayuda": "Resta 44 - 24.",
+              "resultado": "44 - (3 + 5) x 3 = 20"
             }
           ]
         },
         {
           "id": 25,
-          "enunciado": "Calcula 5 x 8 + 10 - 8 x 6",
+          "enunciado": "Calcula 27 + 3 x 5",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "Hay dos operaciones con igual preferencia: 5 x 8 y 8 x 6.",
-                "5 x 8 únicamente",
-                "10 - 8",
-                "8 + 10"
+                "La resta: 5 - 27",
+                "La multiplicación: 3 x 5",
+                "La suma: 27 + 3",
+                "De izquierda a derecha siempre"
               ],
-              "correcta": 0,
-              "ayuda": "Recuerda la jerarquía: primero se resuelven las multiplicaciones y divisiones.",
-              "resultado": "Primero 5 x 8 y 8 x 6"
+              "correcta": 1,
+              "ayuda": "Recuerda la jerarquía: primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas. Debes empezar por 3 x 5.",
+              "resultado": "Cálculo parcial: 3 x 5 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 3 x 5?",
               "opciones": [
-                "42 y 51",
-                "42 y 50",
-                "38 y 52",
-                "40 y 48"
+                "8",
+                "15",
+                "5",
+                "10"
               ],
-              "correcta": 3,
-              "ayuda": "Multiplica 5 x 8 por un lado y 8 x 6 por otro.",
-              "resultado": "40 + 10 - 48"
+              "correcta": 1,
+              "ayuda": "Calcula con cuidado 3 x 5.",
+              "resultado": "27 + 15"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Aunque tienen igual prioridad, haz primero 40 + 10 (de izquierda a derecha, pues a 10 no le puedes quitar 48).",
-                "Todas a la vez",
-                "No tiene solución",
-                "10 - 48"
-              ],
-              "correcta": 0,
-              "ayuda": "Cuando solo quedan sumas y restas, se resuelven de izquierda a derecha.",
-              "resultado": "50 - 48"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado final?",
-              "opciones": [
-                "10",
-                "2",
-                "12",
-                "8"
+                "La suma: 15 + 3",
+                "La suma: 27 + 15",
+                "No se puede seguir",
+                "Multiplicar por 5"
               ],
               "correcta": 1,
-              "ayuda": "Resta 50 - 48.",
-              "resultado": "5 x 8 + 10 - 8 x 6 = 2"
+              "ayuda": "Solo queda una operación por realizar: 27 + 15.",
+              "resultado": "Cálculo parcial: 27 + 15 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 27 + 15?",
+              "opciones": [
+                "41",
+                "52",
+                "43",
+                "42"
+              ],
+              "correcta": 3,
+              "ayuda": "Realiza la operación final: 27 + 15.",
+              "resultado": "27 + 3 x 5 = 42"
             }
           ]
         },
         {
           "id": 26,
-          "enunciado": "Calcula 12 + 8 x 4 - 16 : 4",
+          "enunciado": "Calcula (16 + 12) : 4 + 11",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "12 + 8",
-                "4 - 16",
-                "Hay dos operaciones con igual preferencia: 8 x 4 y 16 : 4.",
-                "Solo 8 x 4"
+                "Cualquiera en cualquier orden",
+                "El paréntesis: (16 + 12)",
+                "La división: 12 : 4",
+                "La suma: 4 + 11"
               ],
-              "correcta": 2,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 8 x 4 y 16 : 4"
+              "correcta": 1,
+              "ayuda": "Los paréntesis siempre tienen prioridad sobre multiplicaciones, divisiones, sumas y restas.",
+              "resultado": "Cálculo parcial: (16 + 12) ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de (16 + 12)?",
               "opciones": [
-                "30 y 6",
-                "28 y 3",
-                "32 y 4",
-                "30 y 3"
+                "28",
+                "27",
+                "38",
+                "29"
               ],
-              "correcta": 2,
-              "ayuda": "Calcula 8 x 4 y divide 16 entre 4.",
-              "resultado": "12 + 32 - 4"
+              "correcta": 0,
+              "ayuda": "Resuelve la operación del interior del paréntesis: 16 + 12.",
+              "resultado": "28 : 4 + 11"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Primero 12 - 4",
-                "De izquierda a derecha: primero 12 + 32.",
-                "Todas a la vez",
-                "Primero 32 - 4"
-              ],
-              "correcta": 1,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "44 - 4"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado final?",
-              "opciones": [
-                "40",
-                "39",
-                "52",
-                "43"
+                "La división: 28 : 4",
+                "No se puede seguir",
+                "La suma: 4 + 11",
+                "La resta: 28 - 11"
               ],
               "correcta": 0,
-              "ayuda": "Resta 44 - 4.",
-              "resultado": "12 + 8 x 4 - 16 : 4 = 40"
+              "ayuda": "Recuerda: primero paréntesis, luego multiplicaciones y divisiones, y después sumas y restas. ",
+              "resultado": "Cálculo parcial: 28 : 4 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 28 : 4?",
+              "opciones": [
+                "7",
+                "24",
+                "9",
+                "112"
+              ],
+              "correcta": 0,
+              "ayuda": "Calcula paso a paso 28 : 4.",
+              "resultado": "7 + 11"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La suma: 7 + 4",
+                "La multiplicación: 7 x 11",
+                "El ejercicio ya ha terminado",
+                "La suma: 7 + 11"
+              ],
+              "correcta": 3,
+              "ayuda": "Ya solo queda una operación por hacer: 7 + 11.",
+              "resultado": "Cálculo parcial: 7 + 11 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 7 + 11?",
+              "opciones": [
+                "28",
+                "18",
+                "19",
+                "77"
+              ],
+              "correcta": 1,
+              "ayuda": "Realiza la operación final: 7 + 11.",
+              "resultado": "(16 + 12) : 4 + 11 = 18"
             }
           ]
         },
         {
           "id": 27,
-          "enunciado": "Calcula 8 + 4 x 3 - 18 : 2",
+          "enunciado": "Calcula 16 : 2 x 2",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "3 - 18",
-                "Solo 4 x 3",
-                "Hay dos operaciones con igual preferencia: 4 x 3 y 18 : 2.",
-                "8 + 4"
+                "La división: 16 : 2",
+                "La suma: 16 + 2",
+                "La multiplicación: 2 x 2",
+                "Cualquiera en cualquier orden"
               ],
-              "correcta": 2,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 4 x 3 y 18 : 2"
+              "correcta": 0,
+              "ayuda": "Cuando solo hay multiplicaciones y divisiones sin paréntesis, se resuelven siempre de izquierda a derecha.",
+              "resultado": "Cálculo parcial: 16 : 2 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 16 : 2?",
               "opciones": [
-                "14 y 12",
-                "12 y 9",
-                "8 y 8",
-                "14 y 10"
+                "8",
+                "7",
+                "14",
+                "32"
               ],
-              "correcta": 1,
-              "ayuda": "Calcula 4 x 3 y divide 18 entre 2.",
-              "resultado": "8 + 12 - 9"
+              "correcta": 0,
+              "ayuda": "Divide 16 entre 2.",
+              "resultado": "8 x 2"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Todas a la vez",
-                "Primero 8 - 9",
-                "Primero 12 - 9",
-                "De izquierda a derecha: primero 8 + 12."
+                "La multiplicación: 16 x 2",
+                "No se puede seguir",
+                "La división: 8 : 2",
+                "La multiplicación: 8 x 2"
               ],
               "correcta": 3,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "20 - 9"
+              "ayuda": "Solo queda resolver 8 x 2.",
+              "resultado": "Cálculo parcial: 8 x 2 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 8 x 2?",
               "opciones": [
-                "13",
-                "8",
-                "11",
-                "16"
+                "14",
+                "16",
+                "10",
+                "24"
               ],
-              "correcta": 2,
-              "ayuda": "Resta 20 - 9.",
-              "resultado": "8 + 4 x 3 - 18 : 2 = 11"
+              "correcta": 1,
+              "ayuda": "Multiplica 8 x 2.",
+              "resultado": "16 : 2 x 2 = 16"
             }
           ]
         },
         {
           "id": 28,
-          "enunciado": "Calcula 17 + 7 x 5 - 63 : 9",
+          "enunciado": "Calcula 63 - (2 + 6) x 5",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "17 + 7",
-                "Solo 7 x 5",
-                "Hay dos operaciones con igual preferencia: 7 x 5 y 63 : 9.",
-                "5 - 63"
+                "El paréntesis: (2 + 6)",
+                "Cualquiera en cualquier orden",
+                "La multiplicación: 6 x 5",
+                "La resta: 63 - 2"
               ],
-              "correcta": 2,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 7 x 5 y 63 : 9"
+              "correcta": 0,
+              "ayuda": "Los paréntesis siempre se resuelven en primer lugar, antes que restas o multiplicaciones.",
+              "resultado": "Cálculo parcial: (2 + 6) ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de (2 + 6)?",
               "opciones": [
-                "33 y 6",
-                "38 y 5",
-                "35 y 7",
-                "40 y 10"
+                "9",
+                "4",
+                "8",
+                "7"
               ],
               "correcta": 2,
-              "ayuda": "Calcula 7 x 5 y divide 63 entre 9.",
-              "resultado": "17 + 35 - 7"
+              "ayuda": "Suma 2 + 6.",
+              "resultado": "63 - 8 x 5"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "De izquierda a derecha: primero 17 + 35.",
-                "Primero 17 - 7",
-                "Primero 35 - 7",
-                "Todas a la vez"
+                "La resta: 63 - 8",
+                "La resta: 8 - 63",
+                "No se puede seguir",
+                "La multiplicación: 8 x 5"
               ],
-              "correcta": 0,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "52 - 7"
+              "correcta": 3,
+              "ayuda": "Primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas.",
+              "resultado": "Cálculo parcial: 8 x 5 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 8 x 5?",
               "opciones": [
-                "46",
-                "42",
-                "45",
-                "50"
+                "40",
+                "13",
+                "50",
+                "30"
+              ],
+              "correcta": 0,
+              "ayuda": "Multiplica 8 x 5.",
+              "resultado": "63 - 40"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La suma: 63 + 40",
+                "No se puede seguir",
+                "La resta: 63 - 40",
+                "La resta: 40 - 63"
               ],
               "correcta": 2,
-              "ayuda": "Resta 52 - 7.",
-              "resultado": "17 + 7 x 5 - 63 : 9 = 45"
+              "ayuda": "Solo queda una resta: 63 - 40. Recuerda que a 40 no le puedes restar 63 porque es mayor.",
+              "resultado": "Cálculo parcial: 63 - 40 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 63 - 40?",
+              "opciones": [
+                "22",
+                "103",
+                "23",
+                "33"
+              ],
+              "correcta": 2,
+              "ayuda": "Resta 63 - 40.",
+              "resultado": "63 - (2 + 6) x 5 = 23"
             }
           ]
         },
         {
           "id": 29,
-          "enunciado": "Calcula 8 + 7 x 7 - 36 : 6",
+          "enunciado": "Calcula 25 + 9 x 3",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "Hay dos operaciones con igual preferencia: 7 x 7 y 36 : 6.",
-                "8 + 7",
-                "7 - 36",
-                "Solo 7 x 7"
+                "La resta: 3 - 25",
+                "La multiplicación: 9 x 3",
+                "De izquierda a derecha siempre",
+                "La suma: 25 + 9"
               ],
-              "correcta": 0,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 7 x 7 y 36 : 6"
+              "correcta": 1,
+              "ayuda": "Recuerda la jerarquía: primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas. Debes empezar por 9 x 3.",
+              "resultado": "Cálculo parcial: 9 x 3 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 9 x 3?",
               "opciones": [
-                "49 y 6",
-                "51 y 8",
-                "52 y 9",
-                "52 y 7"
+                "12",
+                "37",
+                "27",
+                "24"
               ],
-              "correcta": 0,
-              "ayuda": "Calcula 7 x 7 y divide 36 entre 6.",
-              "resultado": "8 + 49 - 6"
+              "correcta": 2,
+              "ayuda": "Calcula con cuidado 9 x 3.",
+              "resultado": "25 + 27"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Primero 49 - 6",
-                "Primero 8 - 6",
-                "De izquierda a derecha: primero 8 + 49.",
-                "Todas a la vez"
+                "La suma: 27 + 9",
+                "No se puede seguir",
+                "Multiplicar por 3",
+                "La suma: 25 + 27"
               ],
-              "correcta": 2,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "57 - 6"
+              "correcta": 3,
+              "ayuda": "Solo queda una operación por realizar: 25 + 27.",
+              "resultado": "Cálculo parcial: 25 + 27 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 25 + 27?",
               "opciones": [
-                "51",
-                "52",
-                "55",
-                "56"
+                "53",
+                "2",
+                "675",
+                "52"
               ],
-              "correcta": 0,
-              "ayuda": "Resta 57 - 6.",
-              "resultado": "8 + 7 x 7 - 36 : 6 = 51"
+              "correcta": 3,
+              "ayuda": "Realiza la operación final: 25 + 27.",
+              "resultado": "25 + 9 x 3 = 52"
             }
           ]
         },
         {
           "id": 30,
-          "enunciado": "Calcula 12 + 7 x 2 - 81 : 9",
+          "enunciado": "Calcula (7 + 8) x 4 - 35",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "2 - 81",
-                "12 + 7",
-                "Hay dos operaciones con igual preferencia: 7 x 2 y 81 : 9.",
-                "Solo 7 x 2"
+                "La resta: 4 - 35",
+                "El paréntesis: (7 + 8)",
+                "La multiplicación: 8 x 4",
+                "Cualquiera en cualquier orden"
               ],
-              "correcta": 2,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 7 x 2 y 81 : 9"
+              "correcta": 1,
+              "ayuda": "Los paréntesis siempre tienen prioridad sobre multiplicaciones, divisiones, sumas y restas.",
+              "resultado": "Cálculo parcial: (7 + 8) ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de (7 + 8)?",
               "opciones": [
-                "14 y 9",
-                "10 y 7",
-                "16 y 10",
-                "19 y 7"
+                "16",
+                "15",
+                "56",
+                "14"
               ],
-              "correcta": 0,
-              "ayuda": "Calcula 7 x 2 y divide 81 entre 9.",
-              "resultado": "12 + 14 - 9"
+              "correcta": 1,
+              "ayuda": "Resuelve la operación del interior del paréntesis: 7 + 8.",
+              "resultado": "15 x 4 - 35"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "De izquierda a derecha: primero 12 + 14.",
-                "Primero 12 - 9",
-                "Todas a la vez",
-                "Primero 14 - 9"
+                "La resta: 15 - 35",
+                "La multiplicación: 15 x 4",
+                "No se puede seguir",
+                "La resta: 4 - 35"
               ],
-              "correcta": 0,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "26 - 9"
+              "correcta": 1,
+              "ayuda": "Recuerda: primero paréntesis, luego multiplicaciones y divisiones, y después sumas y restas. Además, ¿puedes restar a 4 un número más grande (35)? No.",
+              "resultado": "Cálculo parcial: 15 x 4 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 15 x 4?",
               "opciones": [
-                "21",
-                "20",
-                "17",
-                "19"
+                "19",
+                "56",
+                "75",
+                "60"
               ],
-              "correcta": 2,
-              "ayuda": "Resta 26 - 9.",
-              "resultado": "12 + 7 x 2 - 81 : 9 = 17"
+              "correcta": 3,
+              "ayuda": "Calcula paso a paso 15 x 4.",
+              "resultado": "60 - 35"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La resta: 60 - 35",
+                "La resta: 35 - 60",
+                "El ejercicio ya ha terminado",
+                "La multiplicación: 60 x 35"
+              ],
+              "correcta": 0,
+              "ayuda": "Ya solo queda una operación por hacer: 60 - 35.",
+              "resultado": "Cálculo parcial: 60 - 35 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 60 - 35?",
+              "opciones": [
+                "25",
+                "95",
+                "26",
+                "24"
+              ],
+              "correcta": 0,
+              "ayuda": "Realiza la operación final: 60 - 35.",
+              "resultado": "(7 + 8) x 4 - 35 = 25"
             }
           ]
         },
         {
           "id": 31,
-          "enunciado": "Calcula 8 + 2 x 2 - 24 : 8",
+          "enunciado": "Calcula 12 : 3 x 5",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "8 + 2",
-                "Hay dos operaciones con igual preferencia: 2 x 2 y 24 : 8.",
-                "Solo 2 x 2",
-                "2 - 24"
+                "La división: 12 : 3",
+                "Cualquiera en cualquier orden",
+                "La multiplicación: 3 x 5",
+                "La suma: 12 + 5"
               ],
-              "correcta": 1,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 2 x 2 y 24 : 8"
+              "correcta": 0,
+              "ayuda": "Cuando solo hay multiplicaciones y divisiones sin paréntesis, se resuelven siempre de izquierda a derecha.",
+              "resultado": "Cálculo parcial: 12 : 3 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 12 : 3?",
               "opciones": [
-                "6 y 5",
-                "6 y 2",
-                "4 y 3",
-                "9 y 1"
+                "5",
+                "4",
+                "6",
+                "36"
               ],
-              "correcta": 2,
-              "ayuda": "Calcula 2 x 2 y divide 24 entre 8.",
-              "resultado": "8 + 4 - 3"
+              "correcta": 1,
+              "ayuda": "Divide 12 entre 3.",
+              "resultado": "4 x 5"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Primero 8 - 3",
-                "Primero 4 - 3",
-                "De izquierda a derecha: primero 8 + 4.",
-                "Todas a la vez"
-              ],
-              "correcta": 2,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "12 - 3"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado final?",
-              "opciones": [
-                "12",
-                "19",
-                "8",
-                "9"
+                "No se puede seguir",
+                "La multiplicación: 12 x 5",
+                "La división: 4 : 5",
+                "La multiplicación: 4 x 5"
               ],
               "correcta": 3,
-              "ayuda": "Resta 12 - 3.",
-              "resultado": "8 + 2 x 2 - 24 : 8 = 9"
+              "ayuda": "Solo queda resolver 4 x 5.",
+              "resultado": "Cálculo parcial: 4 x 5 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 4 x 5?",
+              "opciones": [
+                "15",
+                "20",
+                "10",
+                "9"
+              ],
+              "correcta": 1,
+              "ayuda": "Multiplica 4 x 5.",
+              "resultado": "12 : 3 x 5 = 20"
             }
           ]
         },
         {
           "id": 32,
-          "enunciado": "Calcula 11 + 6 x 3 - 45 : 9",
+          "enunciado": "Calcula 60 - (6 + 5) x 5",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "Hay dos operaciones con igual preferencia: 6 x 3 y 45 : 9.",
-                "3 - 45",
-                "Solo 6 x 3",
-                "11 + 6"
+                "La multiplicación: 5 x 5",
+                "El paréntesis: (6 + 5)",
+                "Cualquiera en cualquier orden",
+                "La resta: 60 - 6"
               ],
-              "correcta": 0,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 6 x 3 y 45 : 9"
+              "correcta": 1,
+              "ayuda": "Los paréntesis siempre se resuelven en primer lugar, antes que restas o multiplicaciones.",
+              "resultado": "Cálculo parcial: (6 + 5) ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de (6 + 5)?",
               "opciones": [
-                "14 y 7",
-                "23 y 7",
-                "18 y 5",
-                "21 y 8"
+                "10",
+                "30",
+                "11",
+                "1"
               ],
               "correcta": 2,
-              "ayuda": "Calcula 6 x 3 y divide 45 entre 9.",
-              "resultado": "11 + 18 - 5"
+              "ayuda": "Suma 6 + 5.",
+              "resultado": "60 - 11 x 5"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Primero 11 - 5",
-                "Todas a la vez",
-                "Primero 18 - 5",
-                "De izquierda a derecha: primero 11 + 18."
-              ],
-              "correcta": 3,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "29 - 5"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado final?",
-              "opciones": [
-                "34",
-                "24",
-                "27",
-                "21"
+                "La resta: 11 - 60",
+                "La multiplicación: 11 x 5",
+                "No se puede seguir",
+                "La resta: 60 - 11"
               ],
               "correcta": 1,
-              "ayuda": "Resta 29 - 5.",
-              "resultado": "11 + 6 x 3 - 45 : 9 = 24"
+              "ayuda": "Primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas.",
+              "resultado": "Cálculo parcial: 11 x 5 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 11 x 5?",
+              "opciones": [
+                "65",
+                "55",
+                "45",
+                "66"
+              ],
+              "correcta": 1,
+              "ayuda": "Multiplica 11 x 5.",
+              "resultado": "60 - 55"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La resta: 60 - 55",
+                "La suma: 60 + 55",
+                "No se puede seguir",
+                "La resta: 55 - 60"
+              ],
+              "correcta": 0,
+              "ayuda": "Solo queda una resta: 60 - 55. Recuerda que a 55 no le puedes restar 60 porque es mayor.",
+              "resultado": "Cálculo parcial: 60 - 55 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 60 - 55?",
+              "opciones": [
+                "6",
+                "15",
+                "4",
+                "5"
+              ],
+              "correcta": 3,
+              "ayuda": "Resta 60 - 55.",
+              "resultado": "60 - (6 + 5) x 5 = 5"
             }
           ]
         },
         {
           "id": 33,
-          "enunciado": "Calcula 4 + 4 x 6 - 12 : 4",
+          "enunciado": "Calcula 10 + 32 : 4",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "6 - 12",
-                "Hay dos operaciones con igual preferencia: 4 x 6 y 12 : 4.",
-                "4 + 4",
-                "Solo 4 x 6"
+                "La resta: 4 - 10",
+                "De izquierda a derecha siempre",
+                "La división: 32 : 4",
+                "La suma: 10 + 32"
               ],
-              "correcta": 1,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 4 x 6 y 12 : 4"
+              "correcta": 2,
+              "ayuda": "Recuerda la jerarquía: primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas. Debes empezar por 32 : 4.",
+              "resultado": "Cálculo parcial: 32 : 4 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 32 : 4?",
               "opciones": [
-                "29 y 2",
-                "20 y 1",
-                "27 y 5",
-                "24 y 3"
+                "8",
+                "28",
+                "7",
+                "128"
               ],
-              "correcta": 3,
-              "ayuda": "Calcula 4 x 6 y divide 12 entre 4.",
-              "resultado": "4 + 24 - 3"
+              "correcta": 0,
+              "ayuda": "Calcula con cuidado 32 : 4. Busca qué número multiplicado por 4 da 32.",
+              "resultado": "10 + 8"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "De izquierda a derecha: primero 4 + 24.",
-                "Primero 4 - 3",
-                "Primero 24 - 3",
-                "Todas a la vez"
+                "No se puede seguir",
+                "La suma: 8 + 32",
+                "La suma: 10 + 8",
+                "Multiplicar por 4"
               ],
-              "correcta": 0,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "28 - 3"
+              "correcta": 2,
+              "ayuda": "Solo queda una operación por realizar: 10 + 8.",
+              "resultado": "Cálculo parcial: 10 + 8 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 10 + 8?",
               "opciones": [
-                "25",
-                "33",
-                "21",
-                "23"
+                "2",
+                "80",
+                "17",
+                "18"
               ],
-              "correcta": 0,
-              "ayuda": "Resta 28 - 3.",
-              "resultado": "4 + 4 x 6 - 12 : 4 = 25"
+              "correcta": 3,
+              "ayuda": "Realiza la operación final: 10 + 8.",
+              "resultado": "10 + 32 : 4 = 18"
             }
           ]
         },
         {
           "id": 34,
-          "enunciado": "Calcula 12 + 3 x 2 - 15 : 5",
+          "enunciado": "Calcula (10 - 3) x 3 + 22",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "2 - 15",
-                "12 + 3",
-                "Solo 3 x 2",
-                "Hay dos operaciones con igual preferencia: 3 x 2 y 15 : 5."
+                "La suma: 3 + 22",
+                "La multiplicación: 3 x 3",
+                "El paréntesis: (10 - 3)",
+                "Cualquiera en cualquier orden"
               ],
-              "correcta": 3,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 3 x 2 y 15 : 5"
+              "correcta": 2,
+              "ayuda": "Los paréntesis siempre tienen prioridad sobre multiplicaciones, divisiones, sumas y restas.",
+              "resultado": "Cálculo parcial: (10 - 3) ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de (10 - 3)?",
               "opciones": [
-                "4 y 5",
-                "6 y 3",
-                "11 y 1",
-                "8 y 5"
+                "13",
+                "17",
+                "8",
+                "7"
               ],
-              "correcta": 1,
-              "ayuda": "Calcula 3 x 2 y divide 15 entre 5.",
-              "resultado": "12 + 6 - 3"
+              "correcta": 3,
+              "ayuda": "Resuelve la operación del interior del paréntesis: 10 - 3.",
+              "resultado": "7 x 3 + 22"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "De izquierda a derecha: primero 12 + 6.",
-                "Primero 6 - 3",
-                "Primero 12 - 3",
-                "Todas a la vez"
-              ],
-              "correcta": 0,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "18 - 3"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado final?",
-              "opciones": [
-                "12",
-                "5",
-                "15",
-                "13"
+                "La suma: 3 + 22",
+                "No se puede seguir",
+                "La multiplicación: 7 x 3",
+                "La resta: 7 - 22"
               ],
               "correcta": 2,
-              "ayuda": "Resta 18 - 3.",
-              "resultado": "12 + 3 x 2 - 15 : 5 = 15"
+              "ayuda": "Recuerda: primero paréntesis, luego multiplicaciones y divisiones, y después sumas y restas. ",
+              "resultado": "Cálculo parcial: 7 x 3 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 7 x 3?",
+              "opciones": [
+                "21",
+                "11",
+                "10",
+                "28"
+              ],
+              "correcta": 0,
+              "ayuda": "Calcula paso a paso 7 x 3.",
+              "resultado": "21 + 22"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La suma: 21 + 3",
+                "La multiplicación: 21 x 22",
+                "El ejercicio ya ha terminado",
+                "La suma: 21 + 22"
+              ],
+              "correcta": 3,
+              "ayuda": "Ya solo queda una operación por hacer: 21 + 22.",
+              "resultado": "Cálculo parcial: 21 + 22 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 21 + 22?",
+              "opciones": [
+                "44",
+                "43",
+                "53",
+                "1"
+              ],
+              "correcta": 1,
+              "ayuda": "Realiza la operación final: 21 + 22.",
+              "resultado": "(10 - 3) x 3 + 22 = 43"
             }
           ]
         },
         {
           "id": 35,
-          "enunciado": "Calcula 19 + 4 x 2 - 20 : 4",
+          "enunciado": "Calcula 16 : 2 x 4",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "Solo 4 x 2",
-                "2 - 20",
-                "19 + 4",
-                "Hay dos operaciones con igual preferencia: 4 x 2 y 20 : 4."
+                "La división: 16 : 2",
+                "Cualquiera en cualquier orden",
+                "La multiplicación: 2 x 4",
+                "La suma: 16 + 4"
               ],
-              "correcta": 3,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 4 x 2 y 20 : 4"
+              "correcta": 0,
+              "ayuda": "Cuando solo hay multiplicaciones y divisiones sin paréntesis, se resuelven siempre de izquierda a derecha.",
+              "resultado": "Cálculo parcial: 16 : 2 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 16 : 2?",
               "opciones": [
-                "11 y 7",
-                "6 y 8",
-                "8 y 5",
-                "4 y 4"
+                "7",
+                "8",
+                "9",
+                "10"
               ],
-              "correcta": 2,
-              "ayuda": "Calcula 4 x 2 y divide 20 entre 4.",
-              "resultado": "19 + 8 - 5"
+              "correcta": 1,
+              "ayuda": "Divide 16 entre 2.",
+              "resultado": "8 x 4"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Todas a la vez",
-                "Primero 8 - 5",
-                "Primero 19 - 5",
-                "De izquierda a derecha: primero 19 + 8."
+                "La multiplicación: 16 x 4",
+                "La multiplicación: 8 x 4",
+                "No se puede seguir",
+                "La división: 8 : 4"
               ],
-              "correcta": 3,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "27 - 5"
+              "correcta": 1,
+              "ayuda": "Solo queda resolver 8 x 4.",
+              "resultado": "Cálculo parcial: 8 x 4 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 8 x 4?",
               "opciones": [
-                "22",
-                "27",
-                "24",
-                "26"
+                "12",
+                "28",
+                "42",
+                "32"
               ],
-              "correcta": 0,
-              "ayuda": "Resta 27 - 5.",
-              "resultado": "19 + 4 x 2 - 20 : 4 = 22"
+              "correcta": 3,
+              "ayuda": "Multiplica 8 x 4.",
+              "resultado": "16 : 2 x 4 = 32"
             }
           ]
         },
         {
           "id": 36,
-          "enunciado": "Calcula 9 + 6 x 3 - 56 : 7",
+          "enunciado": "Calcula 21 - (2 + 2) x 4",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "3 - 56",
-                "9 + 6",
-                "Hay dos operaciones con igual preferencia: 6 x 3 y 56 : 7.",
-                "Solo 6 x 3"
+                "El paréntesis: (2 + 2)",
+                "Cualquiera en cualquier orden",
+                "La resta: 21 - 2",
+                "La multiplicación: 2 x 4"
               ],
-              "correcta": 2,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 6 x 3 y 56 : 7"
+              "correcta": 0,
+              "ayuda": "Los paréntesis siempre se resuelven en primer lugar, antes que restas o multiplicaciones.",
+              "resultado": "Cálculo parcial: (2 + 2) ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de (2 + 2)?",
               "opciones": [
-                "14 y 9",
-                "14 y 7",
-                "18 y 8",
-                "21 y 6"
+                "5",
+                "3",
+                "0",
+                "4"
               ],
-              "correcta": 2,
-              "ayuda": "Calcula 6 x 3 y divide 56 entre 7.",
-              "resultado": "9 + 18 - 8"
+              "correcta": 3,
+              "ayuda": "Suma 2 + 2.",
+              "resultado": "21 - 4 x 4"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "De izquierda a derecha: primero 9 + 18.",
-                "Todas a la vez",
-                "Primero 18 - 8",
-                "Primero 9 - 8"
+                "No se puede seguir",
+                "La resta: 4 - 21",
+                "La multiplicación: 4 x 4",
+                "La resta: 21 - 4"
               ],
-              "correcta": 0,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "27 - 8"
+              "correcta": 2,
+              "ayuda": "Primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas.",
+              "resultado": "Cálculo parcial: 4 x 4 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 4 x 4?",
               "opciones": [
-                "14",
-                "19",
-                "22",
-                "15"
+                "6",
+                "8",
+                "12",
+                "16"
               ],
-              "correcta": 1,
-              "ayuda": "Resta 27 - 8.",
-              "resultado": "9 + 6 x 3 - 56 : 7 = 19"
+              "correcta": 3,
+              "ayuda": "Multiplica 4 x 4.",
+              "resultado": "21 - 16"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La resta: 21 - 16",
+                "La suma: 21 + 16",
+                "No se puede seguir",
+                "La resta: 16 - 21"
+              ],
+              "correcta": 0,
+              "ayuda": "Solo queda una resta: 21 - 16. Recuerda que a 16 no le puedes restar 21 porque es mayor.",
+              "resultado": "Cálculo parcial: 21 - 16 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 21 - 16?",
+              "opciones": [
+                "15",
+                "37",
+                "4",
+                "5"
+              ],
+              "correcta": 3,
+              "ayuda": "Resta 21 - 16.",
+              "resultado": "21 - (2 + 2) x 4 = 5"
             }
           ]
         },
         {
           "id": 37,
-          "enunciado": "Calcula 19 + 7 x 5 - 49 : 7",
+          "enunciado": "Calcula 15 + 3 x 9",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "5 - 49",
-                "Hay dos operaciones con igual preferencia: 7 x 5 y 49 : 7.",
-                "Solo 7 x 5",
-                "19 + 7"
+                "La multiplicación: 3 x 9",
+                "La suma: 15 + 3",
+                "De izquierda a derecha siempre",
+                "La resta: 9 - 15"
               ],
-              "correcta": 1,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 7 x 5 y 49 : 7"
+              "correcta": 0,
+              "ayuda": "Recuerda la jerarquía: primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas. Debes empezar por 3 x 9.",
+              "resultado": "Cálculo parcial: 3 x 9 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 3 x 9?",
               "opciones": [
-                "37 y 6",
-                "33 y 8",
-                "35 y 7",
-                "31 y 9"
+                "12",
+                "30",
+                "37",
+                "27"
               ],
-              "correcta": 2,
-              "ayuda": "Calcula 7 x 5 y divide 49 entre 7.",
-              "resultado": "19 + 35 - 7"
+              "correcta": 3,
+              "ayuda": "Calcula con cuidado 3 x 9.",
+              "resultado": "15 + 27"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Primero 19 - 7",
-                "De izquierda a derecha: primero 19 + 35.",
-                "Todas a la vez",
-                "Primero 35 - 7"
+                "La suma: 15 + 27",
+                "No se puede seguir",
+                "Multiplicar por 9",
+                "La suma: 27 + 3"
               ],
-              "correcta": 1,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "54 - 7"
+              "correcta": 0,
+              "ayuda": "Solo queda una operación por realizar: 15 + 27.",
+              "resultado": "Cálculo parcial: 15 + 27 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 15 + 27?",
               "opciones": [
-                "53",
-                "51",
-                "47",
-                "49"
+                "42",
+                "43",
+                "52",
+                "41"
               ],
-              "correcta": 2,
-              "ayuda": "Resta 54 - 7.",
-              "resultado": "19 + 7 x 5 - 49 : 7 = 47"
+              "correcta": 0,
+              "ayuda": "Realiza la operación final: 15 + 27.",
+              "resultado": "15 + 3 x 9 = 42"
             }
           ]
         },
         {
           "id": 38,
-          "enunciado": "Calcula 9 + 6 x 6 - 27 : 9",
+          "enunciado": "Calcula (6 + 2) : 4 + 4",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "6 - 27",
-                "Solo 6 x 6",
-                "Hay dos operaciones con igual preferencia: 6 x 6 y 27 : 9.",
-                "9 + 6"
+                "La suma: 4 + 4",
+                "El paréntesis: (6 + 2)",
+                "La división: 2 : 4",
+                "Cualquiera en cualquier orden"
               ],
-              "correcta": 2,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 6 x 6 y 27 : 9"
+              "correcta": 1,
+              "ayuda": "Los paréntesis siempre tienen prioridad sobre multiplicaciones, divisiones, sumas y restas.",
+              "resultado": "Cálculo parcial: (6 + 2) ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de (6 + 2)?",
               "opciones": [
-                "36 y 3",
-                "39 y 4",
-                "41 y 6",
-                "38 y 2"
+                "12",
+                "7",
+                "8",
+                "4"
               ],
-              "correcta": 0,
-              "ayuda": "Calcula 6 x 6 y divide 27 entre 9.",
-              "resultado": "9 + 36 - 3"
+              "correcta": 2,
+              "ayuda": "Resuelve la operación del interior del paréntesis: 6 + 2.",
+              "resultado": "8 : 4 + 4"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Primero 9 - 3",
-                "Primero 36 - 3",
-                "De izquierda a derecha: primero 9 + 36.",
-                "Todas a la vez"
+                "La suma: 4 + 4",
+                "La resta: 8 - 4",
+                "No se puede seguir",
+                "La división: 8 : 4"
               ],
-              "correcta": 2,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "45 - 3"
+              "correcta": 3,
+              "ayuda": "Recuerda: primero paréntesis, luego multiplicaciones y divisiones, y después sumas y restas. ",
+              "resultado": "Cálculo parcial: 8 : 4 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 8 : 4?",
               "opciones": [
-                "46",
-                "37",
-                "42",
-                "44"
+                "32",
+                "4",
+                "2",
+                "1"
               ],
               "correcta": 2,
-              "ayuda": "Resta 45 - 3.",
-              "resultado": "9 + 6 x 6 - 27 : 9 = 42"
+              "ayuda": "Calcula paso a paso 8 : 4.",
+              "resultado": "2 + 4"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La multiplicación: 2 x 4",
+                "El ejercicio ya ha terminado",
+                "La suma: 2 + 4",
+                "La suma: 2 + 4"
+              ],
+              "correcta": 2,
+              "ayuda": "Ya solo queda una operación por hacer: 2 + 4.",
+              "resultado": "Cálculo parcial: 2 + 4 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 2 + 4?",
+              "opciones": [
+                "16",
+                "7",
+                "6",
+                "2"
+              ],
+              "correcta": 2,
+              "ayuda": "Realiza la operación final: 2 + 4.",
+              "resultado": "(6 + 2) : 4 + 4 = 6"
             }
           ]
         },
         {
           "id": 39,
-          "enunciado": "Calcula 18 + 8 x 2 - 48 : 8",
+          "enunciado": "Calcula 30 : 6 x 4",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "18 + 8",
-                "Solo 8 x 2",
-                "2 - 48",
-                "Hay dos operaciones con igual preferencia: 8 x 2 y 48 : 8."
+                "La multiplicación: 6 x 4",
+                "La suma: 30 + 4",
+                "Cualquiera en cualquier orden",
+                "La división: 30 : 6"
               ],
               "correcta": 3,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 8 x 2 y 48 : 8"
+              "ayuda": "Cuando solo hay multiplicaciones y divisiones sin paréntesis, se resuelven siempre de izquierda a derecha.",
+              "resultado": "Cálculo parcial: 30 : 6 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 30 : 6?",
               "opciones": [
-                "21 y 8",
-                "16 y 6",
-                "19 y 7",
-                "18 y 8"
+                "5",
+                "24",
+                "7",
+                "6"
               ],
-              "correcta": 1,
-              "ayuda": "Calcula 8 x 2 y divide 48 entre 8.",
-              "resultado": "18 + 16 - 6"
+              "correcta": 0,
+              "ayuda": "Divide 30 entre 6.",
+              "resultado": "5 x 4"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Todas a la vez",
-                "Primero 18 - 6",
-                "De izquierda a derecha: primero 18 + 16.",
-                "Primero 16 - 6"
+                "La multiplicación: 5 x 4",
+                "La división: 5 : 4",
+                "No se puede seguir",
+                "La multiplicación: 30 x 4"
               ],
-              "correcta": 2,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "34 - 6"
+              "correcta": 0,
+              "ayuda": "Solo queda resolver 5 x 4.",
+              "resultado": "Cálculo parcial: 5 x 4 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 5 x 4?",
               "opciones": [
-                "36",
-                "26",
-                "34",
-                "28"
+                "20",
+                "30",
+                "16",
+                "10"
               ],
-              "correcta": 3,
-              "ayuda": "Resta 34 - 6.",
-              "resultado": "18 + 8 x 2 - 48 : 8 = 28"
+              "correcta": 0,
+              "ayuda": "Multiplica 5 x 4.",
+              "resultado": "30 : 6 x 4 = 20"
             }
           ]
         },
         {
           "id": 40,
-          "enunciado": "Calcula 9 + 8 x 2 - 40 : 5",
+          "enunciado": "Calcula 33 - (2 + 2) x 3",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "9 + 8",
-                "Hay dos operaciones con igual preferencia: 8 x 2 y 40 : 5.",
-                "Solo 8 x 2",
-                "2 - 40"
+                "El paréntesis: (2 + 2)",
+                "La multiplicación: 2 x 3",
+                "Cualquiera en cualquier orden",
+                "La resta: 33 - 2"
               ],
-              "correcta": 1,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 8 x 2 y 40 : 5"
+              "correcta": 0,
+              "ayuda": "Los paréntesis siempre se resuelven en primer lugar, antes que restas o multiplicaciones.",
+              "resultado": "Cálculo parcial: (2 + 2) ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de (2 + 2)?",
               "opciones": [
-                "14 y 11",
-                "21 y 10",
-                "21 y 9",
-                "16 y 8"
+                "14",
+                "0",
+                "4",
+                "3"
               ],
-              "correcta": 3,
-              "ayuda": "Calcula 8 x 2 y divide 40 entre 5.",
-              "resultado": "9 + 16 - 8"
+              "correcta": 2,
+              "ayuda": "Suma 2 + 2.",
+              "resultado": "33 - 4 x 3"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "De izquierda a derecha: primero 9 + 16.",
-                "Primero 16 - 8",
-                "Todas a la vez",
-                "Primero 9 - 8"
+                "La multiplicación: 4 x 3",
+                "La resta: 33 - 4",
+                "La resta: 4 - 33",
+                "No se puede seguir"
               ],
               "correcta": 0,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "25 - 8"
+              "ayuda": "Primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas.",
+              "resultado": "Cálculo parcial: 4 x 3 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 4 x 3?",
               "opciones": [
-                "13",
-                "17",
-                "15",
-                "20"
+                "16",
+                "22",
+                "12",
+                "7"
+              ],
+              "correcta": 2,
+              "ayuda": "Multiplica 4 x 3.",
+              "resultado": "33 - 12"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La suma: 33 + 12",
+                "La resta: 33 - 12",
+                "No se puede seguir",
+                "La resta: 12 - 33"
               ],
               "correcta": 1,
-              "ayuda": "Resta 25 - 8.",
-              "resultado": "9 + 8 x 2 - 40 : 5 = 17"
+              "ayuda": "Solo queda una resta: 33 - 12. Recuerda que a 12 no le puedes restar 33 porque es mayor.",
+              "resultado": "Cálculo parcial: 33 - 12 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 33 - 12?",
+              "opciones": [
+                "20",
+                "21",
+                "23",
+                "45"
+              ],
+              "correcta": 1,
+              "ayuda": "Resta 33 - 12.",
+              "resultado": "33 - (2 + 2) x 3 = 21"
             }
           ]
         },
         {
           "id": 41,
-          "enunciado": "Calcula 13 + 3 x 8 - 32 : 8",
+          "enunciado": "Calcula 25 + 4 x 3",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "13 + 3",
-                "Solo 3 x 8",
-                "8 - 32",
-                "Hay dos operaciones con igual preferencia: 3 x 8 y 32 : 8."
+                "La suma: 25 + 4",
+                "La resta: 3 - 25",
+                "De izquierda a derecha siempre",
+                "La multiplicación: 4 x 3"
               ],
               "correcta": 3,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 3 x 8 y 32 : 8"
+              "ayuda": "Recuerda la jerarquía: primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas. Debes empezar por 4 x 3.",
+              "resultado": "Cálculo parcial: 4 x 3 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 4 x 3?",
               "opciones": [
-                "20 y 7",
-                "29 y 7",
-                "24 y 4",
-                "26 y 2"
+                "22",
+                "16",
+                "12",
+                "2"
               ],
               "correcta": 2,
-              "ayuda": "Calcula 3 x 8 y divide 32 entre 8.",
-              "resultado": "13 + 24 - 4"
+              "ayuda": "Calcula con cuidado 4 x 3.",
+              "resultado": "25 + 12"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Primero 13 - 4",
-                "Todas a la vez",
-                "Primero 24 - 4",
-                "De izquierda a derecha: primero 13 + 24."
+                "No se puede seguir",
+                "La suma: 12 + 4",
+                "Multiplicar por 3",
+                "La suma: 25 + 12"
               ],
               "correcta": 3,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "37 - 4"
+              "ayuda": "Solo queda una operación por realizar: 25 + 12.",
+              "resultado": "Cálculo parcial: 25 + 12 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 25 + 12?",
               "opciones": [
-                "41",
-                "33",
-                "43",
-                "38"
+                "38",
+                "300",
+                "13",
+                "37"
               ],
-              "correcta": 1,
-              "ayuda": "Resta 37 - 4.",
-              "resultado": "13 + 3 x 8 - 32 : 8 = 33"
+              "correcta": 3,
+              "ayuda": "Realiza la operación final: 25 + 12.",
+              "resultado": "25 + 4 x 3 = 37"
             }
           ]
         },
         {
           "id": 42,
-          "enunciado": "Calcula 20 + 3 x 2 - 64 : 8",
+          "enunciado": "Calcula (6 + 3) x 5 - 35",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "20 + 3",
-                "2 - 64",
-                "Solo 3 x 2",
-                "Hay dos operaciones con igual preferencia: 3 x 2 y 64 : 8."
+                "Cualquiera en cualquier orden",
+                "El paréntesis: (6 + 3)",
+                "La resta: 5 - 35",
+                "La multiplicación: 3 x 5"
               ],
-              "correcta": 3,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 3 x 2 y 64 : 8"
+              "correcta": 1,
+              "ayuda": "Los paréntesis siempre tienen prioridad sobre multiplicaciones, divisiones, sumas y restas.",
+              "resultado": "Cálculo parcial: (6 + 3) ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de (6 + 3)?",
               "opciones": [
-                "8 y 6",
-                "4 y 11",
-                "6 y 8",
-                "11 y 10"
+                "9",
+                "8",
+                "3",
+                "18"
               ],
-              "correcta": 2,
-              "ayuda": "Calcula 3 x 2 y divide 64 entre 8.",
-              "resultado": "20 + 6 - 8"
+              "correcta": 0,
+              "ayuda": "Resuelve la operación del interior del paréntesis: 6 + 3.",
+              "resultado": "9 x 5 - 35"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Primero 6 - 8",
-                "Primero 20 - 8",
-                "De izquierda a derecha: primero 20 + 6.",
-                "Todas a la vez"
+                "La resta: 5 - 35",
+                "La multiplicación: 9 x 5",
+                "No se puede seguir",
+                "La resta: 9 - 35"
               ],
-              "correcta": 2,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "26 - 8"
+              "correcta": 1,
+              "ayuda": "Recuerda: primero paréntesis, luego multiplicaciones y divisiones, y después sumas y restas. Además, ¿puedes restar a 5 un número más grande (35)? No.",
+              "resultado": "Cálculo parcial: 9 x 5 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 9 x 5?",
               "opciones": [
-                "28",
-                "20",
                 "14",
-                "18"
+                "40",
+                "45",
+                "35"
+              ],
+              "correcta": 2,
+              "ayuda": "Calcula paso a paso 9 x 5.",
+              "resultado": "45 - 35"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "El ejercicio ya ha terminado",
+                "La resta: 35 - 45",
+                "La multiplicación: 45 x 35",
+                "La resta: 45 - 35"
               ],
               "correcta": 3,
-              "ayuda": "Resta 26 - 8.",
-              "resultado": "20 + 3 x 2 - 64 : 8 = 18"
+              "ayuda": "Ya solo queda una operación por hacer: 45 - 35.",
+              "resultado": "Cálculo parcial: 45 - 35 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 45 - 35?",
+              "opciones": [
+                "9",
+                "80",
+                "11",
+                "10"
+              ],
+              "correcta": 3,
+              "ayuda": "Realiza la operación final: 45 - 35.",
+              "resultado": "(6 + 3) x 5 - 35 = 10"
             }
           ]
         },
         {
           "id": 43,
-          "enunciado": "Calcula 15 + 2 x 6 - 9 : 3",
+          "enunciado": "Calcula 10 : 2 x 2",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "Solo 2 x 6",
-                "6 - 9",
-                "Hay dos operaciones con igual preferencia: 2 x 6 y 9 : 3.",
-                "15 + 2"
+                "La multiplicación: 2 x 2",
+                "La suma: 10 + 2",
+                "La división: 10 : 2",
+                "Cualquiera en cualquier orden"
               ],
               "correcta": 2,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 2 x 6 y 9 : 3"
+              "ayuda": "Cuando solo hay multiplicaciones y divisiones sin paréntesis, se resuelven siempre de izquierda a derecha.",
+              "resultado": "Cálculo parcial: 10 : 2 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 10 : 2?",
               "opciones": [
-                "17 y 4",
-                "17 y 1",
-                "8 y 5",
-                "12 y 3"
+                "6",
+                "8",
+                "4",
+                "5"
               ],
               "correcta": 3,
-              "ayuda": "Calcula 2 x 6 y divide 9 entre 3.",
-              "resultado": "15 + 12 - 3"
+              "ayuda": "Divide 10 entre 2.",
+              "resultado": "5 x 2"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Todas a la vez",
-                "De izquierda a derecha: primero 15 + 12.",
-                "Primero 12 - 3",
-                "Primero 15 - 3"
+                "La multiplicación: 10 x 2",
+                "No se puede seguir",
+                "La división: 5 : 2",
+                "La multiplicación: 5 x 2"
               ],
-              "correcta": 1,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "27 - 3"
+              "correcta": 3,
+              "ayuda": "Solo queda resolver 5 x 2.",
+              "resultado": "Cálculo parcial: 5 x 2 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 5 x 2?",
               "opciones": [
-                "19",
-                "32",
-                "24",
-                "36"
+                "7",
+                "10",
+                "20",
+                "15"
               ],
-              "correcta": 2,
-              "ayuda": "Resta 27 - 3.",
-              "resultado": "15 + 2 x 6 - 9 : 3 = 24"
+              "correcta": 1,
+              "ayuda": "Multiplica 5 x 2.",
+              "resultado": "10 : 2 x 2 = 10"
             }
           ]
         },
         {
           "id": 44,
-          "enunciado": "Calcula 18 + 7 x 5 - 9 : 3",
+          "enunciado": "Calcula 41 - (3 + 2) x 4",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "18 + 7",
-                "Hay dos operaciones con igual preferencia: 7 x 5 y 9 : 3.",
-                "Solo 7 x 5",
-                "5 - 9"
+                "Cualquiera en cualquier orden",
+                "La resta: 41 - 3",
+                "El paréntesis: (3 + 2)",
+                "La multiplicación: 2 x 4"
               ],
-              "correcta": 1,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 7 x 5 y 9 : 3"
+              "correcta": 2,
+              "ayuda": "Los paréntesis siempre se resuelven en primer lugar, antes que restas o multiplicaciones.",
+              "resultado": "Cálculo parcial: (3 + 2) ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de (3 + 2)?",
               "opciones": [
-                "37 y 6",
-                "35 y 3",
-                "33 y 1",
-                "31 y 4"
+                "1",
+                "5",
+                "6",
+                "15"
               ],
               "correcta": 1,
-              "ayuda": "Calcula 7 x 5 y divide 9 entre 3.",
-              "resultado": "18 + 35 - 3"
+              "ayuda": "Suma 3 + 2.",
+              "resultado": "41 - 5 x 4"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Primero 18 - 3",
-                "Todas a la vez",
-                "Primero 35 - 3",
-                "De izquierda a derecha: primero 18 + 35."
-              ],
-              "correcta": 3,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "53 - 3"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado final?",
-              "opciones": [
-                "50",
-                "45",
-                "46",
-                "58"
+                "La multiplicación: 5 x 4",
+                "La resta: 41 - 5",
+                "No se puede seguir",
+                "La resta: 5 - 41"
               ],
               "correcta": 0,
-              "ayuda": "Resta 53 - 3.",
-              "resultado": "18 + 7 x 5 - 9 : 3 = 50"
+              "ayuda": "Primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas.",
+              "resultado": "Cálculo parcial: 5 x 4 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 5 x 4?",
+              "opciones": [
+                "10",
+                "20",
+                "9",
+                "25"
+              ],
+              "correcta": 1,
+              "ayuda": "Multiplica 5 x 4.",
+              "resultado": "41 - 20"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La resta: 20 - 41",
+                "La suma: 41 + 20",
+                "No se puede seguir",
+                "La resta: 41 - 20"
+              ],
+              "correcta": 3,
+              "ayuda": "Solo queda una resta: 41 - 20. Recuerda que a 20 no le puedes restar 41 porque es mayor.",
+              "resultado": "Cálculo parcial: 41 - 20 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 41 - 20?",
+              "opciones": [
+                "61",
+                "31",
+                "23",
+                "21"
+              ],
+              "correcta": 3,
+              "ayuda": "Resta 41 - 20.",
+              "resultado": "41 - (3 + 2) x 4 = 21"
             }
           ]
         },
         {
           "id": 45,
-          "enunciado": "Calcula 17 + 2 x 5 - 18 : 9",
+          "enunciado": "Calcula 27 + 42 : 7",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "17 + 2",
-                "Solo 2 x 5",
-                "5 - 18",
-                "Hay dos operaciones con igual preferencia: 2 x 5 y 18 : 9."
+                "La suma: 27 + 42",
+                "La división: 42 : 7",
+                "De izquierda a derecha siempre",
+                "La resta: 7 - 27"
               ],
-              "correcta": 3,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 2 x 5 y 18 : 9"
+              "correcta": 1,
+              "ayuda": "Recuerda la jerarquía: primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas. Debes empezar por 42 : 7.",
+              "resultado": "Cálculo parcial: 42 : 7 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 42 : 7?",
               "opciones": [
-                "12 y 5",
-                "15 y 1",
-                "13 y 1",
-                "10 y 2"
+                "6",
+                "8",
+                "294",
+                "7"
               ],
-              "correcta": 3,
-              "ayuda": "Calcula 2 x 5 y divide 18 entre 9.",
-              "resultado": "17 + 10 - 2"
+              "correcta": 0,
+              "ayuda": "Calcula con cuidado 42 : 7. Busca qué número multiplicado por 7 da 42.",
+              "resultado": "27 + 6"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "De izquierda a derecha: primero 17 + 10.",
-                "Primero 17 - 2",
-                "Primero 10 - 2",
-                "Todas a la vez"
+                "La suma: 27 + 6",
+                "No se puede seguir",
+                "La suma: 6 + 42",
+                "Multiplicar por 7"
               ],
               "correcta": 0,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "27 - 2"
+              "ayuda": "Solo queda una operación por realizar: 27 + 6.",
+              "resultado": "Cálculo parcial: 27 + 6 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 27 + 6?",
               "opciones": [
-                "25",
                 "33",
-                "29",
-                "23"
+                "162",
+                "21",
+                "32"
               ],
               "correcta": 0,
-              "ayuda": "Resta 27 - 2.",
-              "resultado": "17 + 2 x 5 - 18 : 9 = 25"
+              "ayuda": "Realiza la operación final: 27 + 6.",
+              "resultado": "27 + 42 : 7 = 33"
             }
           ]
         },
         {
           "id": 46,
-          "enunciado": "Calcula 11 + 4 x 8 - 24 : 3",
+          "enunciado": "Calcula (11 - 4) x 7 + 22",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "Hay dos operaciones con igual preferencia: 4 x 8 y 24 : 3.",
-                "8 - 24",
-                "Solo 4 x 8",
-                "11 + 4"
+                "El paréntesis: (11 - 4)",
+                "La multiplicación: 4 x 7",
+                "La suma: 7 + 22",
+                "Cualquiera en cualquier orden"
               ],
               "correcta": 0,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 4 x 8 y 24 : 3"
+              "ayuda": "Los paréntesis siempre tienen prioridad sobre multiplicaciones, divisiones, sumas y restas.",
+              "resultado": "Cálculo parcial: (11 - 4) ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de (11 - 4)?",
               "opciones": [
-                "37 y 11",
-                "32 y 8",
-                "34 y 7",
-                "34 y 10"
+                "15",
+                "17",
+                "7",
+                "9"
               ],
-              "correcta": 1,
-              "ayuda": "Calcula 4 x 8 y divide 24 entre 3.",
-              "resultado": "11 + 32 - 8"
+              "correcta": 2,
+              "ayuda": "Resuelve la operación del interior del paréntesis: 11 - 4.",
+              "resultado": "7 x 7 + 22"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "De izquierda a derecha: primero 11 + 32.",
-                "Todas a la vez",
-                "Primero 32 - 8",
-                "Primero 11 - 8"
+                "No se puede seguir",
+                "La resta: 7 - 22",
+                "La multiplicación: 7 x 7",
+                "La suma: 7 + 22"
               ],
-              "correcta": 0,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "43 - 8"
+              "correcta": 2,
+              "ayuda": "Recuerda: primero paréntesis, luego multiplicaciones y divisiones, y después sumas y restas. ",
+              "resultado": "Cálculo parcial: 7 x 7 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 7 x 7?",
               "opciones": [
-                "33",
-                "37",
-                "38",
-                "35"
+                "42",
+                "56",
+                "39",
+                "49"
               ],
               "correcta": 3,
-              "ayuda": "Resta 43 - 8.",
-              "resultado": "11 + 4 x 8 - 24 : 3 = 35"
+              "ayuda": "Calcula paso a paso 7 x 7.",
+              "resultado": "49 + 22"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "El ejercicio ya ha terminado",
+                "La multiplicación: 49 x 22",
+                "La suma: 49 + 22",
+                "La resta: 22 - 49"
+              ],
+              "correcta": 2,
+              "ayuda": "Ya solo queda una operación por hacer: 49 + 22.",
+              "resultado": "Cálculo parcial: 49 + 22 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 49 + 22?",
+              "opciones": [
+                "81",
+                "71",
+                "1078",
+                "70"
+              ],
+              "correcta": 1,
+              "ayuda": "Realiza la operación final: 49 + 22.",
+              "resultado": "(11 - 4) x 7 + 22 = 71"
             }
           ]
         },
         {
           "id": 47,
-          "enunciado": "Calcula 10 + 7 x 8 - 36 : 9",
+          "enunciado": "Calcula 10 : 5 x 5",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "10 + 7",
-                "8 - 36",
-                "Hay dos operaciones con igual preferencia: 7 x 8 y 36 : 9.",
-                "Solo 7 x 8"
+                "La suma: 10 + 5",
+                "Cualquiera en cualquier orden",
+                "La multiplicación: 5 x 5",
+                "La división: 10 : 5"
               ],
-              "correcta": 2,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 7 x 8 y 36 : 9"
+              "correcta": 3,
+              "ayuda": "Cuando solo hay multiplicaciones y divisiones sin paréntesis, se resuelven siempre de izquierda a derecha.",
+              "resultado": "Cálculo parcial: 10 : 5 ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de 10 : 5?",
               "opciones": [
-                "52 y 7",
-                "56 y 4",
-                "54 y 2",
-                "58 y 5"
+                "2",
+                "3",
+                "1",
+                "4"
               ],
-              "correcta": 1,
-              "ayuda": "Calcula 7 x 8 y divide 36 entre 9.",
-              "resultado": "10 + 56 - 4"
+              "correcta": 0,
+              "ayuda": "Divide 10 entre 5.",
+              "resultado": "2 x 5"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Todas a la vez",
-                "Primero 56 - 4",
-                "De izquierda a derecha: primero 10 + 56.",
-                "Primero 10 - 4"
-              ],
-              "correcta": 2,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "66 - 4"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado final?",
-              "opciones": [
-                "67",
-                "61",
-                "63",
-                "62"
+                "No se puede seguir",
+                "La multiplicación: 10 x 5",
+                "La división: 2 : 5",
+                "La multiplicación: 2 x 5"
               ],
               "correcta": 3,
-              "ayuda": "Resta 66 - 4.",
-              "resultado": "10 + 7 x 8 - 36 : 9 = 62"
+              "ayuda": "Solo queda resolver 2 x 5.",
+              "resultado": "Cálculo parcial: 2 x 5 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 2 x 5?",
+              "opciones": [
+                "7",
+                "10",
+                "5",
+                "0"
+              ],
+              "correcta": 1,
+              "ayuda": "Multiplica 2 x 5.",
+              "resultado": "10 : 5 x 5 = 10"
             }
           ]
         },
         {
           "id": 48,
-          "enunciado": "Calcula 16 + 7 x 2 - 56 : 7",
+          "enunciado": "Calcula 60 - (3 + 5) x 5",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "16 + 7",
-                "2 - 56",
-                "Solo 7 x 2",
-                "Hay dos operaciones con igual preferencia: 7 x 2 y 56 : 7."
+                "Cualquiera en cualquier orden",
+                "La multiplicación: 5 x 5",
+                "La resta: 60 - 3",
+                "El paréntesis: (3 + 5)"
               ],
               "correcta": 3,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 7 x 2 y 56 : 7"
+              "ayuda": "Los paréntesis siempre se resuelven en primer lugar, antes que restas o multiplicaciones.",
+              "resultado": "Cálculo parcial: (3 + 5) ="
             },
             {
-              "pregunta": "Los resultados de las operaciones parciales son:",
+              "pregunta": "¿Cuál es el resultado de (3 + 5)?",
               "opciones": [
-                "16 y 6",
-                "14 y 8",
-                "19 y 10",
-                "16 y 10"
+                "2",
+                "8",
+                "15",
+                "18"
               ],
               "correcta": 1,
-              "ayuda": "Calcula 7 x 2 y divide 56 entre 7.",
-              "resultado": "16 + 14 - 8"
+              "ayuda": "Suma 3 + 5.",
+              "resultado": "60 - 8 x 5"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "De izquierda a derecha: primero 16 + 14.",
-                "Primero 16 - 8",
-                "Todas a la vez",
-                "Primero 14 - 8"
+                "La multiplicación: 8 x 5",
+                "La resta: 8 - 60",
+                "No se puede seguir",
+                "La resta: 60 - 8"
               ],
               "correcta": 0,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "30 - 8"
+              "ayuda": "Primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas.",
+              "resultado": "Cálculo parcial: 8 x 5 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 8 x 5?",
               "opciones": [
-                "22",
-                "26",
-                "12",
-                "24"
+                "48",
+                "40",
+                "50",
+                "35"
               ],
-              "correcta": 0,
-              "ayuda": "Resta 30 - 8.",
-              "resultado": "16 + 7 x 2 - 56 : 7 = 22"
+              "correcta": 1,
+              "ayuda": "Multiplica 8 x 5.",
+              "resultado": "60 - 40"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "No se puede seguir",
+                "La resta: 60 - 40",
+                "La suma: 60 + 40",
+                "La resta: 40 - 60"
+              ],
+              "correcta": 1,
+              "ayuda": "Solo queda una resta: 60 - 40. Recuerda que a 40 no le puedes restar 60 porque es mayor.",
+              "resultado": "Cálculo parcial: 60 - 40 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 60 - 40?",
+              "opciones": [
+                "100",
+                "21",
+                "20",
+                "30"
+              ],
+              "correcta": 2,
+              "ayuda": "Resta 60 - 40.",
+              "resultado": "60 - (3 + 5) x 5 = 20"
             }
           ]
         },
         {
           "id": 49,
-          "enunciado": "Calcula 5 + 2 x 8 - 56 : 7",
+          "enunciado": "Calcula 6 + 4 x 9",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "5 + 2",
-                "Hay dos operaciones con igual preferencia: 2 x 8 y 56 : 7.",
-                "8 - 56",
-                "Solo 2 x 8"
-              ],
-              "correcta": 1,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 2 x 8 y 56 : 7"
-            },
-            {
-              "pregunta": "Los resultados de las operaciones parciales son:",
-              "opciones": [
-                "16 y 8",
-                "18 y 6",
-                "14 y 7",
-                "12 y 6"
+                "La multiplicación: 4 x 9",
+                "Cualquiera en cualquier orden",
+                "La suma: 6 + 4",
+                "De izquierda a derecha siempre"
               ],
               "correcta": 0,
-              "ayuda": "Calcula 2 x 8 y divide 56 entre 7.",
-              "resultado": "5 + 16 - 8"
+              "ayuda": "Recuerda la jerarquía: primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas. Debes empezar por 4 x 9.",
+              "resultado": "Cálculo parcial: 4 x 9 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 4 x 9?",
+              "opciones": [
+                "27",
+                "36",
+                "26",
+                "13"
+              ],
+              "correcta": 1,
+              "ayuda": "Calcula con cuidado 4 x 9.",
+              "resultado": "6 + 36"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Primero 16 - 8",
-                "Todas a la vez",
-                "De izquierda a derecha: primero 5 + 16.",
-                "Primero 5 - 8"
+                "No se puede seguir",
+                "La suma: 36 + 4",
+                "Multiplicar por 9",
+                "La suma: 6 + 36"
               ],
-              "correcta": 2,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "21 - 8"
+              "correcta": 3,
+              "ayuda": "Solo queda una operación por realizar: 6 + 36.",
+              "resultado": "Cálculo parcial: 6 + 36 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 6 + 36?",
               "opciones": [
-                "18",
-                "13",
-                "17",
-                "8"
+                "30",
+                "43",
+                "216",
+                "42"
               ],
-              "correcta": 1,
-              "ayuda": "Resta 21 - 8.",
-              "resultado": "5 + 2 x 8 - 56 : 7 = 13"
+              "correcta": 3,
+              "ayuda": "Realiza la operación final: 6 + 36.",
+              "resultado": "6 + 4 x 9 = 42"
             }
           ]
         },
         {
           "id": 50,
-          "enunciado": "Calcula 7 + 8 x 5 - 15 : 5",
+          "enunciado": "Calcula (38 + 2) : 5 + 9",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "5 - 15",
-                "Solo 8 x 5",
-                "Hay dos operaciones con igual preferencia: 8 x 5 y 15 : 5.",
-                "7 + 8"
-              ],
-              "correcta": 2,
-              "ayuda": "Multiplicaciones y divisiones tienen la misma prioridad y van antes que sumas y restas.",
-              "resultado": "Primero 8 x 5 y 15 : 5"
-            },
-            {
-              "pregunta": "Los resultados de las operaciones parciales son:",
-              "opciones": [
-                "40 y 3",
-                "43 y 6",
-                "36 y 2",
-                "45 y 5"
+                "El paréntesis: (38 + 2)",
+                "La división: 2 : 5",
+                "Cualquiera en cualquier orden",
+                "La suma: 5 + 9"
               ],
               "correcta": 0,
-              "ayuda": "Calcula 8 x 5 y divide 15 entre 5.",
-              "resultado": "7 + 40 - 3"
+              "ayuda": "Los paréntesis siempre tienen prioridad sobre multiplicaciones, divisiones, sumas y restas.",
+              "resultado": "Cálculo parcial: (38 + 2) ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de (38 + 2)?",
+              "opciones": [
+                "36",
+                "40",
+                "76",
+                "41"
+              ],
+              "correcta": 1,
+              "ayuda": "Resuelve la operación del interior del paréntesis: 38 + 2.",
+              "resultado": "40 : 5 + 9"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "Primero 40 - 3",
-                "Todas a la vez",
-                "De izquierda a derecha: primero 7 + 40.",
-                "Primero 7 - 3"
+                "La resta: 40 - 9",
+                "No se puede seguir",
+                "La división: 40 : 5",
+                "La suma: 5 + 9"
               ],
               "correcta": 2,
-              "ayuda": "Al quedar solo suma y resta, opera de izquierda a derecha.",
-              "resultado": "47 - 3"
+              "ayuda": "Recuerda: primero paréntesis, luego multiplicaciones y divisiones, y después sumas y restas. ",
+              "resultado": "Cálculo parcial: 40 : 5 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 40 : 5?",
               "opciones": [
-                "34",
-                "56",
-                "41",
-                "44"
+                "7",
+                "8",
+                "35",
+                "200"
               ],
-              "correcta": 3,
-              "ayuda": "Resta 47 - 3.",
-              "resultado": "7 + 8 x 5 - 15 : 5 = 44"
+              "correcta": 1,
+              "ayuda": "Calcula paso a paso 40 : 5.",
+              "resultado": "8 + 9"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La suma: 8 + 9",
+                "El ejercicio ya ha terminado",
+                "La suma: 8 + 5",
+                "La multiplicación: 8 x 9"
+              ],
+              "correcta": 0,
+              "ayuda": "Ya solo queda una operación por hacer: 8 + 9.",
+              "resultado": "Cálculo parcial: 8 + 9 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 8 + 9?",
+              "opciones": [
+                "16",
+                "17",
+                "72",
+                "18"
+              ],
+              "correcta": 1,
+              "ayuda": "Realiza la operación final: 8 + 9.",
+              "resultado": "(38 + 2) : 5 + 9 = 17"
             }
           ]
         },
         {
           "id": 51,
-          "enunciado": "Calcula (6 + 4) x 6 - 28",
+          "enunciado": "Calcula 42 : 6 x 5",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "Cualquiera en cualquier orden",
-                "La resta: 6 - 28",
-                "El paréntesis: (6 + 4)",
-                "La multiplicación: 4 x 6"
+                "La suma: 42 + 5",
+                "La división: 42 : 6",
+                "La multiplicación: 6 x 5",
+                "Cualquiera en cualquier orden"
               ],
-              "correcta": 2,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (6 + 4)"
+              "correcta": 1,
+              "ayuda": "Cuando solo hay multiplicaciones y divisiones sin paréntesis, se resuelven siempre de izquierda a derecha.",
+              "resultado": "Cálculo parcial: 42 : 6 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
+              "pregunta": "¿Cuál es el resultado de 42 : 6?",
               "opciones": [
-                "14",
-                "11",
-                "20",
-                "10"
+                "6",
+                "7",
+                "9",
+                "252"
               ],
-              "correcta": 3,
-              "ayuda": "Suma 6 + 4.",
-              "resultado": "10 x 6 - 28"
+              "correcta": 1,
+              "ayuda": "Divide 42 entre 6.",
+              "resultado": "7 x 5"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
+                "La multiplicación: 42 x 5",
+                "La multiplicación: 7 x 5",
                 "No se puede seguir",
-                "La multiplicación: 10 x 6",
-                "La resta: 10 - 28",
-                "La resta: 6 - 28"
+                "La división: 7 : 5"
               ],
               "correcta": 1,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "60 - 28"
+              "ayuda": "Solo queda resolver 7 x 5.",
+              "resultado": "Cálculo parcial: 7 x 5 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 7 x 5?",
               "opciones": [
-                "40",
-                "28",
-                "32",
-                "33"
+                "35",
+                "42",
+                "30",
+                "12"
               ],
-              "correcta": 2,
-              "ayuda": "Calcula 60 - 28.",
-              "resultado": "(6 + 4) x 6 - 28 = 32"
+              "correcta": 0,
+              "ayuda": "Multiplica 7 x 5.",
+              "resultado": "42 : 6 x 5 = 35"
             }
           ]
         },
         {
           "id": 52,
-          "enunciado": "Calcula (4 + 5) x 4 - 13",
+          "enunciado": "Calcula 48 - (5 + 6) x 4",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "La resta: 4 - 13",
-                "El paréntesis: (4 + 5)",
-                "La multiplicación: 5 x 4",
-                "Cualquiera en cualquier orden"
+                "Cualquiera en cualquier orden",
+                "El paréntesis: (5 + 6)",
+                "La resta: 48 - 5",
+                "La multiplicación: 6 x 4"
               ],
               "correcta": 1,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (4 + 5)"
+              "ayuda": "Los paréntesis siempre se resuelven en primer lugar, antes que restas o multiplicaciones.",
+              "resultado": "Cálculo parcial: (5 + 6) ="
             },
             {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
+              "pregunta": "¿Cuál es el resultado de (5 + 6)?",
               "opciones": [
-                "9",
-                "6",
                 "11",
-                "10"
+                "30",
+                "21",
+                "1"
               ],
               "correcta": 0,
-              "ayuda": "Suma 4 + 5.",
-              "resultado": "9 x 4 - 13"
+              "ayuda": "Suma 5 + 6.",
+              "resultado": "48 - 11 x 4"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La resta: 11 - 48",
+                "No se puede seguir",
+                "La resta: 48 - 11",
+                "La multiplicación: 11 x 4"
+              ],
+              "correcta": 3,
+              "ayuda": "Primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas.",
+              "resultado": "Cálculo parcial: 11 x 4 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 11 x 4?",
+              "opciones": [
+                "54",
+                "44",
+                "15",
+                "40"
+              ],
+              "correcta": 1,
+              "ayuda": "Multiplica 11 x 4.",
+              "resultado": "48 - 44"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
                 "No se puede seguir",
-                "La resta: 9 - 13",
-                "La multiplicación: 9 x 4",
-                "La resta: 4 - 13"
+                "La suma: 48 + 44",
+                "La resta: 48 - 44",
+                "La resta: 44 - 48"
               ],
               "correcta": 2,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "36 - 13"
+              "ayuda": "Solo queda una resta: 48 - 44. Recuerda que a 44 no le puedes restar 48 porque es mayor.",
+              "resultado": "Cálculo parcial: 48 - 44 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 48 - 44?",
               "opciones": [
-                "27",
-                "18",
-                "23",
-                "28"
+                "4",
+                "6",
+                "14",
+                "3"
               ],
-              "correcta": 2,
-              "ayuda": "Calcula 36 - 13.",
-              "resultado": "(4 + 5) x 4 - 13 = 23"
+              "correcta": 0,
+              "ayuda": "Resta 48 - 44.",
+              "resultado": "48 - (5 + 6) x 4 = 4"
             }
           ]
         },
         {
           "id": 53,
-          "enunciado": "Calcula (5 + 7) x 4 - 8",
+          "enunciado": "Calcula 23 + 5 x 9",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "La resta: 4 - 8",
-                "La multiplicación: 7 x 4",
-                "El paréntesis: (5 + 7)",
-                "Cualquiera en cualquier orden"
+                "La multiplicación: 5 x 9",
+                "La suma: 23 + 5",
+                "De izquierda a derecha siempre",
+                "La resta: 9 - 23"
               ],
-              "correcta": 2,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (5 + 7)"
+              "correcta": 0,
+              "ayuda": "Recuerda la jerarquía: primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas. Debes empezar por 5 x 9.",
+              "resultado": "Cálculo parcial: 5 x 9 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
+              "pregunta": "¿Cuál es el resultado de 5 x 9?",
               "opciones": [
-                "7",
-                "15",
-                "12",
-                "22"
+                "35",
+                "50",
+                "45",
+                "14"
               ],
               "correcta": 2,
-              "ayuda": "Suma 5 + 7.",
-              "resultado": "12 x 4 - 8"
+              "ayuda": "Calcula con cuidado 5 x 9.",
+              "resultado": "23 + 45"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "La multiplicación: 12 x 4",
+                "La suma: 23 + 45",
                 "No se puede seguir",
-                "La resta: 4 - 8",
-                "La resta: 12 - 8"
+                "La suma: 45 + 5",
+                "Multiplicar por 9"
               ],
               "correcta": 0,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "48 - 8"
+              "ayuda": "Solo queda una operación por realizar: 23 + 45.",
+              "resultado": "Cálculo parcial: 23 + 45 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 23 + 45?",
               "opciones": [
-                "40",
-                "38",
-                "37",
-                "43"
+                "67",
+                "69",
+                "68",
+                "1035"
               ],
-              "correcta": 0,
-              "ayuda": "Calcula 48 - 8.",
-              "resultado": "(5 + 7) x 4 - 8 = 40"
+              "correcta": 2,
+              "ayuda": "Realiza la operación final: 23 + 45.",
+              "resultado": "23 + 5 x 9 = 68"
             }
           ]
         },
         {
           "id": 54,
-          "enunciado": "Calcula (9 + 7) x 3 - 15",
+          "enunciado": "Calcula (7 + 9) x 4 - 38",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "La multiplicación: 7 x 3",
+                "La multiplicación: 9 x 4",
                 "Cualquiera en cualquier orden",
-                "El paréntesis: (9 + 7)",
-                "La resta: 3 - 15"
+                "La resta: 4 - 38",
+                "El paréntesis: (7 + 9)"
               ],
-              "correcta": 2,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (9 + 7)"
+              "correcta": 3,
+              "ayuda": "Los paréntesis siempre tienen prioridad sobre multiplicaciones, divisiones, sumas y restas.",
+              "resultado": "Cálculo parcial: (7 + 9) ="
             },
             {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
+              "pregunta": "¿Cuál es el resultado de (7 + 9)?",
               "opciones": [
-                "11",
-                "16",
-                "21",
-                "28"
+                "15",
+                "63",
+                "26",
+                "16"
               ],
-              "correcta": 1,
-              "ayuda": "Suma 9 + 7.",
-              "resultado": "16 x 3 - 15"
+              "correcta": 3,
+              "ayuda": "Resuelve la operación del interior del paréntesis: 7 + 9.",
+              "resultado": "16 x 4 - 38"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "La multiplicación: 16 x 3",
-                "La resta: 16 - 15",
+                "La resta: 4 - 38",
                 "No se puede seguir",
-                "La resta: 3 - 15"
+                "La multiplicación: 16 x 4",
+                "La resta: 16 - 38"
               ],
-              "correcta": 0,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "48 - 15"
+              "correcta": 2,
+              "ayuda": "Recuerda: primero paréntesis, luego multiplicaciones y divisiones, y después sumas y restas. Además, ¿puedes restar a 4 un número más grande (38)? No.",
+              "resultado": "Cálculo parcial: 16 x 4 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 16 x 4?",
               "opciones": [
-                "33",
-                "43",
-                "45",
-                "30"
+                "64",
+                "74",
+                "80",
+                "60"
               ],
               "correcta": 0,
-              "ayuda": "Calcula 48 - 15.",
-              "resultado": "(9 + 7) x 3 - 15 = 33"
+              "ayuda": "Calcula paso a paso 16 x 4.",
+              "resultado": "64 - 38"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "El ejercicio ya ha terminado",
+                "La resta: 64 - 38",
+                "La multiplicación: 64 x 38",
+                "La resta: 38 - 64"
+              ],
+              "correcta": 1,
+              "ayuda": "Ya solo queda una operación por hacer: 64 - 38.",
+              "resultado": "Cálculo parcial: 64 - 38 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 64 - 38?",
+              "opciones": [
+                "26",
+                "27",
+                "36",
+                "28"
+              ],
+              "correcta": 0,
+              "ayuda": "Realiza la operación final: 64 - 38.",
+              "resultado": "(7 + 9) x 4 - 38 = 26"
             }
           ]
         },
         {
           "id": 55,
-          "enunciado": "Calcula (6 + 4) x 4 - 32",
+          "enunciado": "Calcula 9 : 3 x 2",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "La resta: 4 - 32",
-                "La multiplicación: 4 x 4",
-                "Cualquiera en cualquier orden",
-                "El paréntesis: (6 + 4)"
+                "La suma: 9 + 2",
+                "La división: 9 : 3",
+                "La multiplicación: 3 x 2",
+                "Cualquiera en cualquier orden"
               ],
-              "correcta": 3,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (6 + 4)"
+              "correcta": 1,
+              "ayuda": "Cuando solo hay multiplicaciones y divisiones sin paréntesis, se resuelven siempre de izquierda a derecha.",
+              "resultado": "Cálculo parcial: 9 : 3 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
+              "pregunta": "¿Cuál es el resultado de 9 : 3?",
               "opciones": [
-                "8",
                 "5",
-                "10",
-                "7"
+                "2",
+                "3",
+                "4"
               ],
               "correcta": 2,
-              "ayuda": "Suma 6 + 4.",
-              "resultado": "10 x 4 - 32"
+              "ayuda": "Divide 9 entre 3.",
+              "resultado": "3 x 2"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "La multiplicación: 10 x 4",
                 "No se puede seguir",
-                "La resta: 10 - 32",
-                "La resta: 4 - 32"
-              ],
-              "correcta": 0,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "40 - 32"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado final?",
-              "opciones": [
-                "14",
-                "6",
-                "8",
-                "4"
+                "La multiplicación: 9 x 2",
+                "La multiplicación: 3 x 2",
+                "La división: 3 : 2"
               ],
               "correcta": 2,
-              "ayuda": "Calcula 40 - 32.",
-              "resultado": "(6 + 4) x 4 - 32 = 8"
+              "ayuda": "Solo queda resolver 3 x 2.",
+              "resultado": "Cálculo parcial: 3 x 2 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 3 x 2?",
+              "opciones": [
+                "16",
+                "6",
+                "9",
+                "5"
+              ],
+              "correcta": 1,
+              "ayuda": "Multiplica 3 x 2.",
+              "resultado": "9 : 3 x 2 = 6"
             }
           ]
         },
         {
           "id": 56,
-          "enunciado": "Calcula (8 + 3) x 3 - 23",
+          "enunciado": "Calcula 46 - (3 + 5) x 5",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "El paréntesis: (8 + 3)",
-                "La multiplicación: 3 x 3",
+                "La multiplicación: 5 x 5",
                 "Cualquiera en cualquier orden",
-                "La resta: 3 - 23"
+                "La resta: 46 - 3",
+                "El paréntesis: (3 + 5)"
               ],
-              "correcta": 0,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (8 + 3)"
+              "correcta": 3,
+              "ayuda": "Los paréntesis siempre se resuelven en primer lugar, antes que restas o multiplicaciones.",
+              "resultado": "Cálculo parcial: (3 + 5) ="
             },
             {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
+              "pregunta": "¿Cuál es el resultado de (3 + 5)?",
               "opciones": [
-                "11",
-                "1",
-                "10",
-                "8"
+                "8",
+                "15",
+                "2",
+                "9"
               ],
               "correcta": 0,
-              "ayuda": "Suma 8 + 3.",
-              "resultado": "11 x 3 - 23"
+              "ayuda": "Suma 3 + 5.",
+              "resultado": "46 - 8 x 5"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "La multiplicación: 11 x 3",
                 "No se puede seguir",
-                "La resta: 11 - 23",
-                "La resta: 3 - 23"
-              ],
-              "correcta": 0,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "33 - 23"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado final?",
-              "opciones": [
-                "20",
-                "11",
-                "10",
-                "13"
+                "La resta: 46 - 8",
+                "La multiplicación: 8 x 5",
+                "La resta: 8 - 46"
               ],
               "correcta": 2,
-              "ayuda": "Calcula 33 - 23.",
-              "resultado": "(8 + 3) x 3 - 23 = 10"
+              "ayuda": "Primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas.",
+              "resultado": "Cálculo parcial: 8 x 5 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 8 x 5?",
+              "opciones": [
+                "30",
+                "40",
+                "48",
+                "50"
+              ],
+              "correcta": 1,
+              "ayuda": "Multiplica 8 x 5.",
+              "resultado": "46 - 40"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La suma: 46 + 40",
+                "La resta: 46 - 40",
+                "La resta: 40 - 46",
+                "No se puede seguir"
+              ],
+              "correcta": 1,
+              "ayuda": "Solo queda una resta: 46 - 40. Recuerda que a 40 no le puedes restar 46 porque es mayor.",
+              "resultado": "Cálculo parcial: 46 - 40 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 46 - 40?",
+              "opciones": [
+                "6",
+                "5",
+                "86",
+                "7"
+              ],
+              "correcta": 0,
+              "ayuda": "Resta 46 - 40.",
+              "resultado": "46 - (3 + 5) x 5 = 6"
             }
           ]
         },
         {
           "id": 57,
-          "enunciado": "Calcula (2 + 7) x 7 - 39",
+          "enunciado": "Calcula 28 + 15 : 5",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "La multiplicación: 7 x 7",
-                "La resta: 7 - 39",
-                "Cualquiera en cualquier orden",
-                "El paréntesis: (2 + 7)"
+                "La suma: 28 + 15",
+                "De izquierda a derecha siempre",
+                "La división: 15 : 5",
+                "La resta: 5 - 28"
               ],
-              "correcta": 3,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (2 + 7)"
+              "correcta": 2,
+              "ayuda": "Recuerda la jerarquía: primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas. Debes empezar por 15 : 5.",
+              "resultado": "Cálculo parcial: 15 : 5 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
+              "pregunta": "¿Cuál es el resultado de 15 : 5?",
               "opciones": [
-                "9",
+                "4",
+                "2",
                 "10",
-                "14",
-                "15"
+                "3"
               ],
-              "correcta": 0,
-              "ayuda": "Suma 2 + 7.",
-              "resultado": "9 x 7 - 39"
+              "correcta": 3,
+              "ayuda": "Calcula con cuidado 15 : 5. Busca qué número multiplicado por 5 da 15.",
+              "resultado": "28 + 3"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "La resta: 7 - 39",
-                "La resta: 9 - 39",
-                "La multiplicación: 9 x 7",
-                "No se puede seguir"
+                "Multiplicar por 5",
+                "No se puede seguir",
+                "La suma: 28 + 3",
+                "La suma: 3 + 15"
               ],
               "correcta": 2,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "63 - 39"
+              "ayuda": "Solo queda una operación por realizar: 28 + 3.",
+              "resultado": "Cálculo parcial: 28 + 3 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 28 + 3?",
               "opciones": [
-                "25",
-                "24",
-                "27",
-                "32"
+                "30",
+                "41",
+                "31",
+                "84"
               ],
-              "correcta": 1,
-              "ayuda": "Calcula 63 - 39.",
-              "resultado": "(2 + 7) x 7 - 39 = 24"
+              "correcta": 2,
+              "ayuda": "Realiza la operación final: 28 + 3.",
+              "resultado": "28 + 15 : 5 = 31"
             }
           ]
         },
         {
           "id": 58,
-          "enunciado": "Calcula (8 + 9) x 7 - 9",
+          "enunciado": "Calcula (8 - 4) x 6 + 16",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "Cualquiera en cualquier orden",
-                "El paréntesis: (8 + 9)",
-                "La resta: 7 - 9",
-                "La multiplicación: 9 x 7"
+                "La suma: 6 + 16",
+                "El paréntesis: (8 - 4)",
+                "La multiplicación: 4 x 6",
+                "Cualquiera en cualquier orden"
               ],
               "correcta": 1,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (8 + 9)"
+              "ayuda": "Los paréntesis siempre tienen prioridad sobre multiplicaciones, divisiones, sumas y restas.",
+              "resultado": "Cálculo parcial: (8 - 4) ="
             },
             {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
+              "pregunta": "¿Cuál es el resultado de (8 - 4)?",
               "opciones": [
-                "22",
-                "27",
-                "19",
-                "17"
+                "4",
+                "12",
+                "3",
+                "14"
               ],
-              "correcta": 3,
-              "ayuda": "Suma 8 + 9.",
-              "resultado": "17 x 7 - 9"
+              "correcta": 0,
+              "ayuda": "Resuelve la operación del interior del paréntesis: 8 - 4.",
+              "resultado": "4 x 6 + 16"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "No se puede seguir",
-                "La multiplicación: 17 x 7",
-                "La resta: 17 - 9",
-                "La resta: 7 - 9"
+                "La multiplicación: 4 x 6",
+                "La resta: 4 - 16",
+                "La suma: 6 + 16",
+                "No se puede seguir"
               ],
-              "correcta": 1,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "119 - 9"
+              "correcta": 0,
+              "ayuda": "Recuerda: primero paréntesis, luego multiplicaciones y divisiones, y después sumas y restas. ",
+              "resultado": "Cálculo parcial: 4 x 6 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 4 x 6?",
               "opciones": [
-                "111",
-                "115",
-                "110",
-                "107"
+                "14",
+                "34",
+                "10",
+                "24"
               ],
-              "correcta": 2,
-              "ayuda": "Calcula 119 - 9.",
-              "resultado": "(8 + 9) x 7 - 9 = 110"
+              "correcta": 3,
+              "ayuda": "Calcula paso a paso 4 x 6.",
+              "resultado": "24 + 16"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La suma: 24 + 16",
+                "La resta: 16 - 24",
+                "La multiplicación: 24 x 16",
+                "El ejercicio ya ha terminado"
+              ],
+              "correcta": 0,
+              "ayuda": "Ya solo queda una operación por hacer: 24 + 16.",
+              "resultado": "Cálculo parcial: 24 + 16 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 24 + 16?",
+              "opciones": [
+                "8",
+                "40",
+                "50",
+                "39"
+              ],
+              "correcta": 1,
+              "ayuda": "Realiza la operación final: 24 + 16.",
+              "resultado": "(8 - 4) x 6 + 16 = 40"
             }
           ]
         },
         {
           "id": 59,
-          "enunciado": "Calcula (9 + 2) x 2 - 4",
+          "enunciado": "Calcula 8 : 4 x 2",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "Cualquiera en cualquier orden",
-                "La multiplicación: 2 x 2",
-                "La resta: 2 - 4",
-                "El paréntesis: (9 + 2)"
+                "La división: 8 : 4",
+                "La multiplicación: 4 x 2",
+                "La suma: 8 + 2",
+                "Cualquiera en cualquier orden"
               ],
-              "correcta": 3,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (9 + 2)"
+              "correcta": 0,
+              "ayuda": "Cuando solo hay multiplicaciones y divisiones sin paréntesis, se resuelven siempre de izquierda a derecha.",
+              "resultado": "Cálculo parcial: 8 : 4 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
+              "pregunta": "¿Cuál es el resultado de 8 : 4?",
               "opciones": [
-                "23",
-                "11",
-                "19",
-                "12"
+                "32",
+                "2",
+                "1",
+                "4"
               ],
               "correcta": 1,
-              "ayuda": "Suma 9 + 2.",
-              "resultado": "11 x 2 - 4"
+              "ayuda": "Divide 8 entre 4.",
+              "resultado": "2 x 2"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "La resta: 2 - 4",
-                "No se puede seguir",
-                "La multiplicación: 11 x 2",
-                "La resta: 11 - 4"
+                "La multiplicación: 8 x 2",
+                "La multiplicación: 2 x 2",
+                "La división: 2 : 2",
+                "No se puede seguir"
               ],
-              "correcta": 2,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "22 - 4"
+              "correcta": 1,
+              "ayuda": "Solo queda resolver 2 x 2.",
+              "resultado": "Cálculo parcial: 2 x 2 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 2 x 2?",
               "opciones": [
-                "16",
-                "19",
-                "28",
-                "18"
+                "14",
+                "2",
+                "6",
+                "4"
               ],
               "correcta": 3,
-              "ayuda": "Calcula 22 - 4.",
-              "resultado": "(9 + 2) x 2 - 4 = 18"
+              "ayuda": "Multiplica 2 x 2.",
+              "resultado": "8 : 4 x 2 = 4"
             }
           ]
         },
         {
           "id": 60,
-          "enunciado": "Calcula (5 + 3) x 5 - 27",
+          "enunciado": "Calcula 48 - (2 + 5) x 4",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "El paréntesis: (5 + 3)",
-                "La resta: 5 - 27",
-                "La multiplicación: 3 x 5",
-                "Cualquiera en cualquier orden"
+                "Cualquiera en cualquier orden",
+                "La multiplicación: 5 x 4",
+                "El paréntesis: (2 + 5)",
+                "La resta: 48 - 2"
               ],
-              "correcta": 0,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (5 + 3)"
+              "correcta": 2,
+              "ayuda": "Los paréntesis siempre se resuelven en primer lugar, antes que restas o multiplicaciones.",
+              "resultado": "Cálculo parcial: (2 + 5) ="
             },
             {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
+              "pregunta": "¿Cuál es el resultado de (2 + 5)?",
               "opciones": [
-                "16",
+                "3",
                 "8",
                 "7",
                 "6"
               ],
-              "correcta": 1,
-              "ayuda": "Suma 5 + 3.",
-              "resultado": "8 x 5 - 27"
+              "correcta": 2,
+              "ayuda": "Suma 2 + 5.",
+              "resultado": "48 - 7 x 4"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
                 "No se puede seguir",
-                "La resta: 8 - 27",
-                "La multiplicación: 8 x 5",
-                "La resta: 5 - 27"
+                "La multiplicación: 7 x 4",
+                "La resta: 48 - 7",
+                "La resta: 7 - 48"
               ],
-              "correcta": 2,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "40 - 27"
+              "correcta": 1,
+              "ayuda": "Primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas.",
+              "resultado": "Cálculo parcial: 7 x 4 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 7 x 4?",
               "opciones": [
-                "13",
-                "15",
-                "8",
-                "9"
+                "35",
+                "28",
+                "18",
+                "11"
               ],
-              "correcta": 0,
-              "ayuda": "Calcula 40 - 27.",
-              "resultado": "(5 + 3) x 5 - 27 = 13"
+              "correcta": 1,
+              "ayuda": "Multiplica 7 x 4.",
+              "resultado": "48 - 28"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La resta: 28 - 48",
+                "No se puede seguir",
+                "La suma: 48 + 28",
+                "La resta: 48 - 28"
+              ],
+              "correcta": 3,
+              "ayuda": "Solo queda una resta: 48 - 28. Recuerda que a 28 no le puedes restar 48 porque es mayor.",
+              "resultado": "Cálculo parcial: 48 - 28 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 48 - 28?",
+              "opciones": [
+                "22",
+                "20",
+                "76",
+                "19"
+              ],
+              "correcta": 1,
+              "ayuda": "Resta 48 - 28.",
+              "resultado": "48 - (2 + 5) x 4 = 20"
             }
           ]
         },
         {
           "id": 61,
-          "enunciado": "Calcula (6 + 8) x 5 - 61",
+          "enunciado": "Calcula 19 + 2 x 4",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "El paréntesis: (6 + 8)",
-                "Cualquiera en cualquier orden",
-                "La resta: 5 - 61",
-                "La multiplicación: 8 x 5"
+                "La suma: 19 + 2",
+                "La multiplicación: 2 x 4",
+                "La resta: 4 - 19",
+                "De izquierda a derecha siempre"
               ],
-              "correcta": 0,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (6 + 8)"
+              "correcta": 1,
+              "ayuda": "Recuerda la jerarquía: primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas. Debes empezar por 2 x 4.",
+              "resultado": "Cálculo parcial: 2 x 4 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
+              "pregunta": "¿Cuál es el resultado de 2 x 4?",
               "opciones": [
-                "14",
-                "20",
-                "19",
-                "9"
+                "4",
+                "8",
+                "6",
+                "18"
               ],
-              "correcta": 0,
-              "ayuda": "Suma 6 + 8.",
-              "resultado": "14 x 5 - 61"
+              "correcta": 1,
+              "ayuda": "Calcula con cuidado 2 x 4.",
+              "resultado": "19 + 8"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "La resta: 14 - 61",
-                "La resta: 5 - 61",
-                "La multiplicación: 14 x 5",
-                "No se puede seguir"
+                "La suma: 8 + 2",
+                "No se puede seguir",
+                "La suma: 19 + 8",
+                "Multiplicar por 4"
               ],
               "correcta": 2,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "70 - 61"
+              "ayuda": "Solo queda una operación por realizar: 19 + 8.",
+              "resultado": "Cálculo parcial: 19 + 8 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 19 + 8?",
               "opciones": [
-                "17",
-                "10",
-                "21",
-                "9"
+                "28",
+                "26",
+                "152",
+                "27"
               ],
               "correcta": 3,
-              "ayuda": "Calcula 70 - 61.",
-              "resultado": "(6 + 8) x 5 - 61 = 9"
+              "ayuda": "Realiza la operación final: 19 + 8.",
+              "resultado": "19 + 2 x 4 = 27"
             }
           ]
         },
         {
           "id": 62,
-          "enunciado": "Calcula (8 + 3) x 2 - 11",
+          "enunciado": "Calcula (4 + 24) : 4 + 20",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "La resta: 2 - 11",
-                "El paréntesis: (8 + 3)",
                 "Cualquiera en cualquier orden",
-                "La multiplicación: 3 x 2"
+                "El paréntesis: (4 + 24)",
+                "La división: 24 : 4",
+                "La suma: 4 + 20"
               ],
               "correcta": 1,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (8 + 3)"
+              "ayuda": "Los paréntesis siempre tienen prioridad sobre multiplicaciones, divisiones, sumas y restas.",
+              "resultado": "Cálculo parcial: (4 + 24) ="
             },
             {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
+              "pregunta": "¿Cuál es el resultado de (4 + 24)?",
               "opciones": [
-                "21",
-                "7",
-                "11",
-                "14"
+                "96",
+                "27",
+                "28",
+                "29"
               ],
               "correcta": 2,
-              "ayuda": "Suma 8 + 3.",
-              "resultado": "11 x 2 - 11"
+              "ayuda": "Resuelve la operación del interior del paréntesis: 4 + 24.",
+              "resultado": "28 : 4 + 20"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "La resta: 2 - 11",
                 "No se puede seguir",
-                "La multiplicación: 11 x 2",
-                "La resta: 11 - 11"
-              ],
-              "correcta": 2,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "22 - 11"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado final?",
-              "opciones": [
-                "16",
-                "11",
-                "9",
-                "1"
+                "La división: 28 : 4",
+                "La resta: 28 - 20",
+                "La suma: 4 + 20"
               ],
               "correcta": 1,
-              "ayuda": "Calcula 22 - 11.",
-              "resultado": "(8 + 3) x 2 - 11 = 11"
+              "ayuda": "Recuerda: primero paréntesis, luego multiplicaciones y divisiones, y después sumas y restas. ",
+              "resultado": "Cálculo parcial: 28 : 4 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 28 : 4?",
+              "opciones": [
+                "8",
+                "6",
+                "7",
+                "112"
+              ],
+              "correcta": 2,
+              "ayuda": "Calcula paso a paso 28 : 4.",
+              "resultado": "7 + 20"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La suma: 7 + 20",
+                "La suma: 7 + 4",
+                "El ejercicio ya ha terminado",
+                "La multiplicación: 7 x 20"
+              ],
+              "correcta": 0,
+              "ayuda": "Ya solo queda una operación por hacer: 7 + 20.",
+              "resultado": "Cálculo parcial: 7 + 20 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 7 + 20?",
+              "opciones": [
+                "140",
+                "13",
+                "27",
+                "37"
+              ],
+              "correcta": 2,
+              "ayuda": "Realiza la operación final: 7 + 20.",
+              "resultado": "(4 + 24) : 4 + 20 = 27"
             }
           ]
         },
         {
           "id": 63,
-          "enunciado": "Calcula (9 + 6) x 5 - 69",
+          "enunciado": "Calcula 25 : 5 x 6",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "La resta: 5 - 69",
-                "El paréntesis: (9 + 6)",
-                "Cualquiera en cualquier orden",
-                "La multiplicación: 6 x 5"
-              ],
-              "correcta": 1,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (9 + 6)"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
-              "opciones": [
-                "23",
-                "13",
-                "15",
-                "16"
+                "La multiplicación: 5 x 6",
+                "La suma: 25 + 6",
+                "La división: 25 : 5",
+                "Cualquiera en cualquier orden"
               ],
               "correcta": 2,
-              "ayuda": "Suma 9 + 6.",
-              "resultado": "15 x 5 - 69"
+              "ayuda": "Cuando solo hay multiplicaciones y divisiones sin paréntesis, se resuelven siempre de izquierda a derecha.",
+              "resultado": "Cálculo parcial: 25 : 5 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 25 : 5?",
+              "opciones": [
+                "4",
+                "5",
+                "7",
+                "125"
+              ],
+              "correcta": 1,
+              "ayuda": "Divide 25 entre 5.",
+              "resultado": "5 x 6"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "La multiplicación: 15 x 5",
-                "La resta: 15 - 69",
-                "No se puede seguir",
-                "La resta: 5 - 69"
+                "La división: 5 : 6",
+                "La multiplicación: 25 x 6",
+                "La multiplicación: 5 x 6",
+                "No se puede seguir"
               ],
-              "correcta": 0,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "75 - 69"
+              "correcta": 2,
+              "ayuda": "Solo queda resolver 5 x 6.",
+              "resultado": "Cálculo parcial: 5 x 6 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 5 x 6?",
               "opciones": [
-                "14",
-                "6",
-                "7",
-                "9"
+                "20",
+                "30",
+                "24",
+                "35"
               ],
               "correcta": 1,
-              "ayuda": "Calcula 75 - 69.",
-              "resultado": "(9 + 6) x 5 - 69 = 6"
+              "ayuda": "Multiplica 5 x 6.",
+              "resultado": "25 : 5 x 6 = 30"
             }
           ]
         },
         {
           "id": 64,
-          "enunciado": "Calcula (3 + 2) x 2 - 8",
+          "enunciado": "Calcula 54 - (6 + 4) x 3",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "El paréntesis: (3 + 2)",
-                "La resta: 2 - 8",
+                "La resta: 54 - 6",
+                "El paréntesis: (6 + 4)",
                 "Cualquiera en cualquier orden",
-                "La multiplicación: 2 x 2"
+                "La multiplicación: 4 x 3"
               ],
-              "correcta": 0,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (3 + 2)"
+              "correcta": 1,
+              "ayuda": "Los paréntesis siempre se resuelven en primer lugar, antes que restas o multiplicaciones.",
+              "resultado": "Cálculo parcial: (6 + 4) ="
             },
             {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
+              "pregunta": "¿Cuál es el resultado de (6 + 4)?",
               "opciones": [
+                "20",
                 "10",
-                "7",
-                "5",
-                "1"
+                "11",
+                "2"
               ],
-              "correcta": 2,
-              "ayuda": "Suma 3 + 2.",
-              "resultado": "5 x 2 - 8"
+              "correcta": 1,
+              "ayuda": "Suma 6 + 4.",
+              "resultado": "54 - 10 x 3"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "La resta: 5 - 8",
+                "La resta: 54 - 10",
+                "La resta: 10 - 54",
                 "No se puede seguir",
-                "La resta: 2 - 8",
-                "La multiplicación: 5 x 2"
+                "La multiplicación: 10 x 3"
               ],
               "correcta": 3,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "10 - 8"
+              "ayuda": "Primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas.",
+              "resultado": "Cálculo parcial: 10 x 3 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 10 x 3?",
               "opciones": [
-                "2",
-                "6",
-                "10",
-                "4"
+                "13",
+                "30",
+                "20",
+                "27"
+              ],
+              "correcta": 1,
+              "ayuda": "Multiplica 10 x 3.",
+              "resultado": "54 - 30"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "No se puede seguir",
+                "La suma: 54 + 30",
+                "La resta: 30 - 54",
+                "La resta: 54 - 30"
+              ],
+              "correcta": 3,
+              "ayuda": "Solo queda una resta: 54 - 30. Recuerda que a 30 no le puedes restar 54 porque es mayor.",
+              "resultado": "Cálculo parcial: 54 - 30 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 54 - 30?",
+              "opciones": [
+                "24",
+                "26",
+                "84",
+                "34"
               ],
               "correcta": 0,
-              "ayuda": "Calcula 10 - 8.",
-              "resultado": "(3 + 2) x 2 - 8 = 2"
+              "ayuda": "Resta 54 - 30.",
+              "resultado": "54 - (6 + 4) x 3 = 24"
             }
           ]
         },
         {
           "id": 65,
-          "enunciado": "Calcula (7 + 9) x 2 - 9",
+          "enunciado": "Calcula 18 + 2 x 4",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "El paréntesis: (7 + 9)",
-                "Cualquiera en cualquier orden",
-                "La resta: 2 - 9",
-                "La multiplicación: 9 x 2"
+                "La multiplicación: 2 x 4",
+                "La resta: 4 - 18",
+                "La suma: 18 + 2",
+                "De izquierda a derecha siempre"
               ],
               "correcta": 0,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (7 + 9)"
+              "ayuda": "Recuerda la jerarquía: primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas. Debes empezar por 2 x 4.",
+              "resultado": "Cálculo parcial: 2 x 4 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
+              "pregunta": "¿Cuál es el resultado de 2 x 4?",
               "opciones": [
-                "16",
-                "22",
-                "19",
+                "10",
+                "4",
+                "8",
                 "18"
               ],
-              "correcta": 0,
-              "ayuda": "Suma 7 + 9.",
-              "resultado": "16 x 2 - 9"
+              "correcta": 2,
+              "ayuda": "Calcula con cuidado 2 x 4.",
+              "resultado": "18 + 8"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "No se puede seguir",
-                "La resta: 16 - 9",
-                "La multiplicación: 16 x 2",
-                "La resta: 2 - 9"
+                "Multiplicar por 4",
+                "La suma: 18 + 8",
+                "La suma: 8 + 2",
+                "No se puede seguir"
               ],
-              "correcta": 2,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "32 - 9"
+              "correcta": 1,
+              "ayuda": "Solo queda una operación por realizar: 18 + 8.",
+              "resultado": "Cálculo parcial: 18 + 8 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 18 + 8?",
               "opciones": [
-                "20",
-                "22",
-                "23",
-                "24"
+                "10",
+                "25",
+                "27",
+                "26"
               ],
-              "correcta": 2,
-              "ayuda": "Calcula 32 - 9.",
-              "resultado": "(7 + 9) x 2 - 9 = 23"
+              "correcta": 3,
+              "ayuda": "Realiza la operación final: 18 + 8.",
+              "resultado": "18 + 2 x 4 = 26"
             }
           ]
         },
         {
           "id": 66,
-          "enunciado": "Calcula (4 + 2) x 3 - 11",
+          "enunciado": "Calcula (5 + 5) x 3 - 6",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "El paréntesis: (4 + 2)",
                 "Cualquiera en cualquier orden",
-                "La multiplicación: 2 x 3",
-                "La resta: 3 - 11"
+                "La resta: 3 - 6",
+                "La multiplicación: 5 x 3",
+                "El paréntesis: (5 + 5)"
               ],
-              "correcta": 0,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (4 + 2)"
+              "correcta": 3,
+              "ayuda": "Los paréntesis siempre tienen prioridad sobre multiplicaciones, divisiones, sumas y restas.",
+              "resultado": "Cálculo parcial: (5 + 5) ="
             },
             {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
+              "pregunta": "¿Cuál es el resultado de (5 + 5)?",
               "opciones": [
-                "6",
-                "4",
-                "16",
-                "11"
+                "9",
+                "11",
+                "10",
+                "0"
               ],
-              "correcta": 0,
-              "ayuda": "Suma 4 + 2.",
-              "resultado": "6 x 3 - 11"
+              "correcta": 2,
+              "ayuda": "Resuelve la operación del interior del paréntesis: 5 + 5.",
+              "resultado": "10 x 3 - 6"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "La multiplicación: 6 x 3",
-                "La resta: 6 - 11",
-                "La resta: 3 - 11",
-                "No se puede seguir"
+                "No se puede seguir",
+                "La resta: 10 - 6",
+                "La multiplicación: 10 x 3",
+                "La resta: 3 - 6"
               ],
-              "correcta": 0,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "18 - 11"
+              "correcta": 2,
+              "ayuda": "Recuerda: primero paréntesis, luego multiplicaciones y divisiones, y después sumas y restas. Además, ¿puedes restar a 3 un número más grande (6)? No.",
+              "resultado": "Cálculo parcial: 10 x 3 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 10 x 3?",
               "opciones": [
-                "7",
-                "15",
-                "4",
-                "9"
+                "20",
+                "27",
+                "40",
+                "30"
+              ],
+              "correcta": 3,
+              "ayuda": "Calcula paso a paso 10 x 3.",
+              "resultado": "30 - 6"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La resta: 30 - 6",
+                "La resta: 6 - 30",
+                "El ejercicio ya ha terminado",
+                "La multiplicación: 30 x 6"
               ],
               "correcta": 0,
-              "ayuda": "Calcula 18 - 11.",
-              "resultado": "(4 + 2) x 3 - 11 = 7"
+              "ayuda": "Ya solo queda una operación por hacer: 30 - 6.",
+              "resultado": "Cálculo parcial: 30 - 6 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 30 - 6?",
+              "opciones": [
+                "23",
+                "25",
+                "24",
+                "34"
+              ],
+              "correcta": 2,
+              "ayuda": "Realiza la operación final: 30 - 6.",
+              "resultado": "(5 + 5) x 3 - 6 = 24"
             }
           ]
         },
@@ -3583,10 +4376,10 @@ window.DATOS_BATERIAS = {
               ],
               "correcta": 0,
               "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (3 + 7)"
+              "resultado": "Cálculo parcial: (3 + 7) ="
             },
             {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
+              "pregunta": "¿Cuál es el resultado de (3 + 7)?",
               "opciones": [
                 "22",
                 "6",
@@ -3606,11 +4399,35 @@ window.DATOS_BATERIAS = {
                 "La resta: 10 - 14"
               ],
               "correcta": 1,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
+              "ayuda": "Primero paréntesis, luego multiplicaciones y divisiones, y al final sumas y restas. Además, ¿puedes restar a 4 un número más grande (14)?",
+              "resultado": "Cálculo parcial: 10 x 4 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 10 x 4?",
+              "opciones": [
+                "14",
+                "40",
+                "400",
+                "30"
+              ],
+              "correcta": 1,
+              "ayuda": "Multiplica 10 x 4 (unidad seguida de ceros: añade un cero al 4).",
               "resultado": "40 - 14"
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La resta: 40 - 14",
+                "La resta: 14 - 40",
+                "El ejercicio ya ha terminado",
+                "La suma: 40 + 14"
+              ],
+              "correcta": 0,
+              "ayuda": "Solo queda una operación por realizar: 40 - 14. Recuerda que a 14 no le puedes restar 40.",
+              "resultado": "Cálculo parcial: 40 - 14 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 40 - 14?",
               "opciones": [
                 "26",
                 "16",
@@ -3618,440 +4435,242 @@ window.DATOS_BATERIAS = {
                 "36"
               ],
               "correcta": 0,
-              "ayuda": "Calcula 40 - 14.",
+              "ayuda": "Calcula con cuidado 40 - 14.",
               "resultado": "(3 + 7) x 4 - 14 = 26"
             }
           ]
         },
         {
           "id": 68,
-          "enunciado": "Calcula (4 + 5) x 6 - 35",
+          "enunciado": "Calcula (28 + 2) : 5 + 18",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "La resta: 6 - 35",
-                "El paréntesis: (4 + 5)",
+                "La división: 2 : 5",
+                "El paréntesis: (28 + 2)",
                 "Cualquiera en cualquier orden",
-                "La multiplicación: 5 x 6"
+                "La suma: 5 + 18"
               ],
               "correcta": 1,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (4 + 5)"
+              "ayuda": "Los paréntesis siempre tienen prioridad sobre multiplicaciones, divisiones, sumas y restas.",
+              "resultado": "Cálculo parcial: (28 + 2) ="
             },
             {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
+              "pregunta": "¿Cuál es el resultado de (28 + 2)?",
               "opciones": [
-                "6",
-                "19",
-                "9",
-                "11"
+                "26",
+                "30",
+                "56",
+                "31"
               ],
-              "correcta": 2,
-              "ayuda": "Suma 4 + 5.",
-              "resultado": "9 x 6 - 35"
+              "correcta": 1,
+              "ayuda": "Resuelve la operación del interior del paréntesis: 28 + 2.",
+              "resultado": "30 : 5 + 18"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
                 "No se puede seguir",
-                "La resta: 9 - 35",
-                "La resta: 6 - 35",
-                "La multiplicación: 9 x 6"
+                "La resta: 30 - 18",
+                "La suma: 5 + 18",
+                "La división: 30 : 5"
               ],
               "correcta": 3,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "54 - 35"
+              "ayuda": "Recuerda: primero paréntesis, luego multiplicaciones y divisiones, y después sumas y restas. ",
+              "resultado": "Cálculo parcial: 30 : 5 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 30 : 5?",
               "opciones": [
-                "19",
-                "29",
-                "14",
-                "22"
+                "6",
+                "150",
+                "8",
+                "5"
               ],
               "correcta": 0,
-              "ayuda": "Calcula 54 - 35.",
-              "resultado": "(4 + 5) x 6 - 35 = 19"
+              "ayuda": "Calcula paso a paso 30 : 5.",
+              "resultado": "6 + 18"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La suma: 6 + 5",
+                "La suma: 6 + 18",
+                "La multiplicación: 6 x 18",
+                "El ejercicio ya ha terminado"
+              ],
+              "correcta": 1,
+              "ayuda": "Ya solo queda una operación por hacer: 6 + 18.",
+              "resultado": "Cálculo parcial: 6 + 18 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 6 + 18?",
+              "opciones": [
+                "23",
+                "12",
+                "24",
+                "25"
+              ],
+              "correcta": 2,
+              "ayuda": "Realiza la operación final: 6 + 18.",
+              "resultado": "(28 + 2) : 5 + 18 = 24"
             }
           ]
         },
         {
           "id": 69,
-          "enunciado": "Calcula (6 + 9) x 2 - 24",
+          "enunciado": "Calcula 20 + 6 x (6 - 3)",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
-                "La multiplicación: 9 x 2",
-                "Cualquiera en cualquier orden",
-                "La resta: 2 - 24",
-                "El paréntesis: (6 + 9)"
+                "La suma: 20 + 6",
+                "El paréntesis: (6 - 3)",
+                "La multiplicación: 6 x 6",
+                "Cualquiera en cualquier orden"
               ],
-              "correcta": 3,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (6 + 9)"
+              "correcta": 1,
+              "ayuda": "Los paréntesis siempre se resuelven antes que cualquier otra operación.",
+              "resultado": "Cálculo parcial: (6 - 3) ="
             },
             {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
+              "pregunta": "¿Cuál es el resultado de (6 - 3)?",
               "opciones": [
-                "15",
-                "13",
-                "18",
-                "14"
+                "5",
+                "4",
+                "9",
+                "3"
               ],
-              "correcta": 0,
-              "ayuda": "Suma 6 + 9.",
-              "resultado": "15 x 2 - 24"
+              "correcta": 3,
+              "ayuda": "Resta 6 - 3.",
+              "resultado": "20 + 6 x 3"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
                 "No se puede seguir",
-                "La resta: 15 - 24",
-                "La resta: 2 - 24",
-                "La multiplicación: 15 x 2"
+                "La multiplicación: 6 x 3",
+                "La suma: 6 + 3",
+                "La suma: 20 + 6"
               ],
-              "correcta": 3,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "30 - 24"
+              "correcta": 1,
+              "ayuda": "La multiplicación tiene prioridad sobre la suma.",
+              "resultado": "Cálculo parcial: 6 x 3 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 6 x 3?",
               "opciones": [
-                "1",
-                "8",
-                "7",
-                "6"
+                "24",
+                "9",
+                "18",
+                "8"
               ],
-              "correcta": 3,
-              "ayuda": "Calcula 30 - 24.",
-              "resultado": "(6 + 9) x 2 - 24 = 6"
+              "correcta": 2,
+              "ayuda": "Multiplica 6 x 3.",
+              "resultado": "20 + 18"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "La suma: 20 + 18",
+                "La resta: 18 - 20",
+                "La multiplicación: 20 x 18",
+                "No se puede seguir"
+              ],
+              "correcta": 0,
+              "ayuda": "Ya solo queda realizar la suma final: 20 + 18.",
+              "resultado": "Cálculo parcial: 20 + 18 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 20 + 18?",
+              "opciones": [
+                "38",
+                "37",
+                "39",
+                "48"
+              ],
+              "correcta": 0,
+              "ayuda": "Suma 20 + 18.",
+              "resultado": "20 + 6 x (6 - 3) = 38"
             }
           ]
         },
         {
           "id": 70,
-          "enunciado": "Calcula (7 + 9) x 3 - 19",
+          "enunciado": "Calcula (15 - 7) x 7 + 24",
           "pasos": [
             {
               "pregunta": "¿Qué operación harás en primer lugar?",
               "opciones": [
                 "Cualquiera en cualquier orden",
-                "La resta: 3 - 19",
-                "El paréntesis: (7 + 9)",
-                "La multiplicación: 9 x 3"
+                "La multiplicación: 7 x 7",
+                "La suma: 7 + 24",
+                "El paréntesis: (15 - 7)"
               ],
-              "correcta": 2,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (7 + 9)"
+              "correcta": 3,
+              "ayuda": "Los paréntesis siempre tienen prioridad sobre multiplicaciones, divisiones, sumas y restas.",
+              "resultado": "Cálculo parcial: (15 - 7) ="
             },
             {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
+              "pregunta": "¿Cuál es el resultado de (15 - 7)?",
               "opciones": [
+                "22",
+                "7",
                 "18",
-                "28",
-                "16",
-                "11"
+                "8"
               ],
-              "correcta": 2,
-              "ayuda": "Suma 7 + 9.",
-              "resultado": "16 x 3 - 19"
+              "correcta": 3,
+              "ayuda": "Resuelve la operación del interior del paréntesis: 15 - 7.",
+              "resultado": "8 x 7 + 24"
             },
             {
               "pregunta": "¿Qué operación harás ahora?",
               "opciones": [
-                "La resta: 3 - 19",
-                "La multiplicación: 16 x 3",
+                "La resta: 8 - 24",
+                "La multiplicación: 8 x 7",
                 "No se puede seguir",
-                "La resta: 16 - 19"
+                "La suma: 7 + 24"
               ],
               "correcta": 1,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "48 - 19"
+              "ayuda": "Recuerda: primero paréntesis, luego multiplicaciones y divisiones, y después sumas y restas. ",
+              "resultado": "Cálculo parcial: 8 x 7 ="
             },
             {
-              "pregunta": "¿Cuál es el resultado final?",
+              "pregunta": "¿Cuál es el resultado de 8 x 7?",
               "opciones": [
-                "29",
-                "25",
-                "30",
-                "37"
+                "66",
+                "15",
+                "46",
+                "56"
+              ],
+              "correcta": 3,
+              "ayuda": "Calcula paso a paso 8 x 7.",
+              "resultado": "56 + 24"
+            },
+            {
+              "pregunta": "¿Qué operación harás ahora?",
+              "opciones": [
+                "El ejercicio ya ha terminado",
+                "La suma: 56 + 24",
+                "La multiplicación: 56 x 24",
+                "La resta: 24 - 56"
+              ],
+              "correcta": 1,
+              "ayuda": "Ya solo queda una operación por hacer: 56 + 24.",
+              "resultado": "Cálculo parcial: 56 + 24 ="
+            },
+            {
+              "pregunta": "¿Cuál es el resultado de 56 + 24?",
+              "opciones": [
+                "80",
+                "1344",
+                "79",
+                "32"
               ],
               "correcta": 0,
-              "ayuda": "Calcula 48 - 19.",
-              "resultado": "(7 + 9) x 3 - 19 = 29"
-            }
-          ]
-        },
-        {
-          "id": 71,
-          "enunciado": "Calcula (4 + 2) x 6 - 11",
-          "pasos": [
-            {
-              "pregunta": "¿Qué operación harás en primer lugar?",
-              "opciones": [
-                "La resta: 6 - 11",
-                "El paréntesis: (4 + 2)",
-                "La multiplicación: 2 x 6",
-                "Cualquiera en cualquier orden"
-              ],
-              "correcta": 1,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (4 + 2)"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
-              "opciones": [
-                "12",
-                "4",
-                "2",
-                "6"
-              ],
-              "correcta": 3,
-              "ayuda": "Suma 4 + 2.",
-              "resultado": "6 x 6 - 11"
-            },
-            {
-              "pregunta": "¿Qué operación harás ahora?",
-              "opciones": [
-                "La resta: 6 - 11",
-                "La resta: 6 - 11",
-                "No se puede seguir",
-                "La multiplicación: 6 x 6"
-              ],
-              "correcta": 3,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "36 - 11"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado final?",
-              "opciones": [
-                "25",
-                "37",
-                "33",
-                "30"
-              ],
-              "correcta": 0,
-              "ayuda": "Calcula 36 - 11.",
-              "resultado": "(4 + 2) x 6 - 11 = 25"
-            }
-          ]
-        },
-        {
-          "id": 72,
-          "enunciado": "Calcula (2 + 3) x 6 - 19",
-          "pasos": [
-            {
-              "pregunta": "¿Qué operación harás en primer lugar?",
-              "opciones": [
-                "Cualquiera en cualquier orden",
-                "La resta: 6 - 19",
-                "La multiplicación: 3 x 6",
-                "El paréntesis: (2 + 3)"
-              ],
-              "correcta": 3,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (2 + 3)"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
-              "opciones": [
-                "4",
-                "7",
-                "5",
-                "0"
-              ],
-              "correcta": 2,
-              "ayuda": "Suma 2 + 3.",
-              "resultado": "5 x 6 - 19"
-            },
-            {
-              "pregunta": "¿Qué operación harás ahora?",
-              "opciones": [
-                "La multiplicación: 5 x 6",
-                "La resta: 6 - 19",
-                "No se puede seguir",
-                "La resta: 5 - 19"
-              ],
-              "correcta": 0,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "30 - 19"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado final?",
-              "opciones": [
-                "10",
-                "21",
-                "7",
-                "11"
-              ],
-              "correcta": 3,
-              "ayuda": "Calcula 30 - 19.",
-              "resultado": "(2 + 3) x 6 - 19 = 11"
-            }
-          ]
-        },
-        {
-          "id": 73,
-          "enunciado": "Calcula (8 + 5) x 7 - 63",
-          "pasos": [
-            {
-              "pregunta": "¿Qué operación harás en primer lugar?",
-              "opciones": [
-                "La multiplicación: 5 x 7",
-                "Cualquiera en cualquier orden",
-                "El paréntesis: (8 + 5)",
-                "La resta: 7 - 63"
-              ],
-              "correcta": 2,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (8 + 5)"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
-              "opciones": [
-                "19",
-                "13",
-                "3",
-                "18"
-              ],
-              "correcta": 1,
-              "ayuda": "Suma 8 + 5.",
-              "resultado": "13 x 7 - 63"
-            },
-            {
-              "pregunta": "¿Qué operación harás ahora?",
-              "opciones": [
-                "La resta: 13 - 63",
-                "No se puede seguir",
-                "La multiplicación: 13 x 7",
-                "La resta: 7 - 63"
-              ],
-              "correcta": 2,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "91 - 63"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado final?",
-              "opciones": [
-                "31",
-                "27",
-                "25",
-                "28"
-              ],
-              "correcta": 3,
-              "ayuda": "Calcula 91 - 63.",
-              "resultado": "(8 + 5) x 7 - 63 = 28"
-            }
-          ]
-        },
-        {
-          "id": 74,
-          "enunciado": "Calcula (2 + 2) x 3 - 5",
-          "pasos": [
-            {
-              "pregunta": "¿Qué operación harás en primer lugar?",
-              "opciones": [
-                "La multiplicación: 2 x 3",
-                "El paréntesis: (2 + 2)",
-                "Cualquiera en cualquier orden",
-                "La resta: 3 - 5"
-              ],
-              "correcta": 1,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (2 + 2)"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
-              "opciones": [
-                "8",
-                "10",
-                "12",
-                "4"
-              ],
-              "correcta": 3,
-              "ayuda": "Suma 2 + 2.",
-              "resultado": "4 x 3 - 5"
-            },
-            {
-              "pregunta": "¿Qué operación harás ahora?",
-              "opciones": [
-                "No se puede seguir",
-                "La resta: 3 - 5",
-                "La multiplicación: 4 x 3",
-                "La resta: 4 - 5"
-              ],
-              "correcta": 2,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "12 - 5"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado final?",
-              "opciones": [
-                "9",
-                "5",
-                "3",
-                "7"
-              ],
-              "correcta": 3,
-              "ayuda": "Calcula 12 - 5.",
-              "resultado": "(2 + 2) x 3 - 5 = 7"
-            }
-          ]
-        },
-        {
-          "id": 75,
-          "enunciado": "Calcula (2 + 3) x 3 - 8",
-          "pasos": [
-            {
-              "pregunta": "¿Qué operación harás en primer lugar?",
-              "opciones": [
-                "La resta: 3 - 8",
-                "Cualquiera en cualquier orden",
-                "El paréntesis: (2 + 3)",
-                "La multiplicación: 3 x 3"
-              ],
-              "correcta": 2,
-              "ayuda": "Los paréntesis siempre tienen prioridad sobre cualquier otra operación.",
-              "resultado": "Primero (2 + 3)"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado del paréntesis?",
-              "opciones": [
-                "6",
-                "2",
-                "17",
-                "5"
-              ],
-              "correcta": 3,
-              "ayuda": "Suma 2 + 3.",
-              "resultado": "5 x 3 - 8"
-            },
-            {
-              "pregunta": "¿Qué operación harás ahora?",
-              "opciones": [
-                "La resta: 5 - 8",
-                "La multiplicación: 5 x 3",
-                "No se puede seguir",
-                "La resta: 3 - 8"
-              ],
-              "correcta": 1,
-              "ayuda": "La multiplicación se realiza antes que la resta.",
-              "resultado": "15 - 8"
-            },
-            {
-              "pregunta": "¿Cuál es el resultado final?",
-              "opciones": [
-                "3",
-                "7",
-                "19",
-                "15"
-              ],
-              "correcta": 1,
-              "ayuda": "Calcula 15 - 8.",
-              "resultado": "(2 + 3) x 3 - 8 = 7"
+              "ayuda": "Realiza la operación final: 56 + 24.",
+              "resultado": "(15 - 7) x 7 + 24 = 80"
             }
           ]
         }
