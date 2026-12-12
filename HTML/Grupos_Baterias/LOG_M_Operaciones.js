@@ -26,6 +26,12 @@ window.CONFIG_EXAMENES = {
       titulo: "PEP8-Múltiplos de 5",
       archivo: "LOG_M_multiplos_de_5.js",
       ruta: "Baterias"
+    },
+    {
+      id: "Secuencia_05",
+      titulo: "PEP8-Múltiplos de 10",
+      archivo: "LOG_M_multiplos_de_10.js",
+      ruta: "Baterias"
     }
   ]
 };
