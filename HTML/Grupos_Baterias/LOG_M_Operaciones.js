@@ -8,6 +8,18 @@ window.CONFIG_EXAMENES = {
       titulo: "PEP8-Operaciones combinadas",
       archivo: "LOG_M_operaciones_combinadas.js",
       ruta: "Baterias"
+    },
+    {
+      id: "Secuencia_02",
+      titulo: "PEP8-Múltiplos de 2",
+      archivo: "LOG_M_multiplos_de_2.js",
+      ruta: "Baterias"
+    },
+    {
+      id: "Secuencia_03",
+      titulo: "PEP8-Múltiplos de 3",
+      archivo: "LOG_M_multiplos_de_3.js",
+      ruta: "Baterias"
     }
   ]
 };
