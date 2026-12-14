@@ -20,6 +20,12 @@ window.CONFIG_EXAMENES = {
       titulo: "Ordenar de Menor a Mayor (0 - 10000)",
       archivo: "Ord_Menor_Mayor_0_10000.js",
       ruta: "Baterias"
+    },
+    {
+      id: "Secuencia_04",
+      titulo: "Ordenar de Menor a Mayor (decimales)",
+      archivo: "Ord_Menor_Mayor_Decimales_200.js",
+      ruta: "Baterias"
     }
   ]
 };
