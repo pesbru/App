@@ -19,6 +19,12 @@ var CONFIG_EXAMENES = {
             titulo: "Selecciona los múltiplos de 5",
             archivo: "CL_M_Multiplos5.js", // ¡CORREGIDO! Añadido el .js al final
             ruta: "Baterias" 
+        },
+        {
+            id: "LG_004",
+            titulo: "Clasifica números primos (1 - 100)",
+            archivo: "CL_M_N_Primos.js", // ¡CORREGIDO! Añadido el .js al final
+            ruta: "Baterias" 
         }
     ]
 };
