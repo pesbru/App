@@ -41,7 +41,7 @@ window.CONFIG_EXAMENES = {
     },
     {
       id: "Secuencia_07",
-      titulo: "PEP8-Potencias,
+      titulo: "PEP8-Potencias",
       archivo: "LOG_M_Potencias.js",
       ruta: "Baterias"
     }
